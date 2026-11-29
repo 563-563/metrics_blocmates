@@ -1,6 +1,6 @@
 # Holder Multiple — Cohort Snapshot
 
-**Generated:** 2026-11-29T13:20:30.091Z
+**Generated:** 2026-11-29T22:44:30.655Z
 **As-of:** 2026-11-29
 **Mode:** live
 
@@ -8,42 +8,42 @@
 
 | Protocol | Phase | Adj MCap | Real Capture | HM | Band |
 |---|---|---|---|---|---|
-| Morpho (MORPHO) | `proposed` | $1.08B | $0/yr | **∞×** | no real capture |
-| Aave (AAVE) | `current` | $1.37B | $0/yr | **∞×** | no real capture |
-| Maple Finance (SYRUP) | `none` | $77.26M | $0/yr | **∞×** | no real capture |
-| Hyperliquid (HYPE) | `current` | $31.19B | $228.66M/yr | **136.4×** | speculative |
-| Uniswap (UNI) | `executing` | $2.80B | $84.03M/yr | **33.3×** | fair value |
+| Morpho (MORPHO) | `proposed` | $1.07B | $0/yr | **∞×** | no real capture |
+| Aave (AAVE) | `current` | $1.36B | $0/yr | **∞×** | no real capture |
+| Maple Finance (SYRUP) | `none` | $79.06M | $0/yr | **∞×** | no real capture |
+| Hyperliquid (HYPE) | `current` | $31.41B | $227.69M/yr | **138.0×** | speculative |
+| Uniswap (UNI) | `executing` | $2.77B | $84.03M/yr | **33.0×** | fair value |
 | Sky (SKY) | `phase_1` | $1.07B | $24.51M/yr | **43.8×** | expensive |
-| Ethena (ENA) | `none` | $1.33B | $0/yr | **∞×** | no real capture |
-| Meteora (MET) | `proposed` | $92.41M | $0/yr | **∞×** | no real capture |
+| Ethena (ENA) | `none` | $1.31B | $0/yr | **∞×** | no real capture |
+| Meteora (MET) | `proposed` | $89.27M | $0/yr | **∞×** | no real capture |
 | Raydium (RAY) | `executing` | $340.15M | $13.05M/yr | **26.1×** | fair value |
-| Jito (JTO) | `paused` | $121.14M | $0/yr | **∞×** | no real capture |
-| Aerodrome (AERO) | `executing` | $84.10M | $0/yr | **∞×** | no real capture |
-| Sanctum (CLOUD) | `none` | $22.41M | $0/yr | **∞×** | no real capture |
-| Kamino (KMNO) | `none` | $137.27M | $0/yr | **∞×** | no real capture |
-| Ondo Finance (ONDO) | `proposed` | $1.34B | $0/yr | **∞×** | no real capture |
+| Jito (JTO) | `paused` | $119.97M | $0/yr | **∞×** | no real capture |
+| Aerodrome (AERO) | `executing` | $84.35M | $0/yr | **∞×** | no real capture |
+| Sanctum (CLOUD) | `none` | $22.73M | $0/yr | **∞×** | no real capture |
+| Kamino (KMNO) | `none` | $137.12M | $0/yr | **∞×** | no real capture |
+| Ondo Finance (ONDO) | `proposed` | $1.33B | $0/yr | **∞×** | no real capture |
 | Fluid (FLUID) | `executing` | $119.69M | $2.20M/yr | **54.3×** | speculative |
-| Euler (EUL) | `executing` | $15.84M | $0.96/yr | **16495852.2×** | speculative |
-| Collector Crypt (CARDS) | `executing` | $138.32M | $94.73M/yr | **1.5×** | exceptional |
-| Drift (DRIFT) | `none` | $6.27M | $0/yr | **∞×** | no real capture |
-| Dolomite (DOLO) | `executing` | $8.99M | $0/yr | **∞×** | no real capture |
-| Pendle (PENDLE) | `executing` | $198.58M | $4.57M/yr | **43.4×** | expensive |
-| Lido DAO (LDO) | `conditional` | $196.71M | $0/yr | **∞×** | no real capture |
-| GMX (GMX) | `paused` | $91.06M | $0/yr | **∞×** | no real capture |
-| dYdX (DYDX) | `executing` | $56.46M | $2.65M/yr | **21.3×** | fair value |
-| Gains Network (GNS) | `executing` | $6.04M | $498.66K/yr | **12.1×** | strong |
-| ether.fi (ETHFI) | `executing` | $411.41M | $4.30M/yr | **95.7×** | speculative |
-| Curve Finance (CRV) | `executing` | $266.80M | $6.42M/yr | **41.5×** | expensive |
-| Orca (ORCA) | `executing` | $71.13M | $804.72K/yr | **88.4×** | speculative |
-| CoW Protocol (COW) | `executing` | $53.30M | $8.30M/yr | **6.4×** | exceptional |
-| LayerZero (ZRO) | `executing` | $427.17M | $2.58M/yr | **165.8×** | speculative |
-| Synthetix (SNX) | `unverified` | $80.00M | $0/yr | **∞×** | no real capture |
-| Usual Money (USUAL) | `executing` | $22.98M | $8.04M/yr | **2.9×** | exceptional |
-| pump.fun (PUMP) | `executing` | $896.79M | $203.55M/yr | **4.4×** | exceptional |
-| Rollbit (RLB) | `executing` | $100.71M | $0/yr | **∞×** | no real capture |
-| Jupiter Exchange (JUP) | `executing` | $786.28M | $49.50M/yr | **15.9×** | strong |
-| Marinade Finance (MNDE) | `executing` | $10.29M | $0/yr | **∞×** | no real capture |
-| Lighter (LIT) | `current` | $1.24B | $46.17M/yr | **26.9×** | fair value |
+| Euler (EUL) | `executing` | $16.18M | $0.96/yr | **16859202.5×** | speculative |
+| Collector Crypt (CARDS) | `executing` | $141.24M | $94.73M/yr | **1.5×** | exceptional |
+| Drift (DRIFT) | `none` | $6.83M | $0/yr | **∞×** | no real capture |
+| Dolomite (DOLO) | `executing` | $9.08M | $0/yr | **∞×** | no real capture |
+| Pendle (PENDLE) | `executing` | $200.32M | $4.57M/yr | **43.8×** | expensive |
+| Lido DAO (LDO) | `conditional` | $188.54M | $0/yr | **∞×** | no real capture |
+| GMX (GMX) | `paused` | $90.95M | $0/yr | **∞×** | no real capture |
+| dYdX (DYDX) | `executing` | $57.31M | $2.65M/yr | **21.6×** | fair value |
+| Gains Network (GNS) | `executing` | $6.26M | $498.66K/yr | **12.6×** | strong |
+| ether.fi (ETHFI) | `executing` | $411.05M | $4.30M/yr | **95.6×** | speculative |
+| Curve Finance (CRV) | `executing` | $264.30M | $6.42M/yr | **41.1×** | expensive |
+| Orca (ORCA) | `executing` | $72.96M | $804.72K/yr | **90.7×** | speculative |
+| CoW Protocol (COW) | `executing` | $54.44M | $8.30M/yr | **6.6×** | exceptional |
+| LayerZero (ZRO) | `executing` | $443.97M | $2.58M/yr | **172.4×** | speculative |
+| Synthetix (SNX) | `unverified` | $80.18M | $0/yr | **∞×** | no real capture |
+| Usual Money (USUAL) | `executing` | $22.69M | $8.04M/yr | **2.8×** | exceptional |
+| pump.fun (PUMP) | `executing` | $917.82M | $203.55M/yr | **4.5×** | exceptional |
+| Rollbit (RLB) | `executing` | $100.76M | $0/yr | **∞×** | no real capture |
+| Jupiter Exchange (JUP) | `executing` | $815.27M | $49.50M/yr | **16.5×** | strong |
+| Marinade Finance (MNDE) | `executing` | $10.36M | $0/yr | **∞×** | no real capture |
+| Lighter (LIT) | `current` | $1.31B | $46.17M/yr | **28.3×** | fair value |
 
 ## Per-protocol breakdown
 
@@ -53,12 +53,12 @@ Phase: `proposed` — Fee switch exists but not yet activated. Governance vote n
 
 | # | Metric | Value | Notes |
 |---|---|---|---|
-| 1 | Token price | $1.53 | source: live |
-| 2 | Current float market cap | $1.08B | 706,091,357 MORPHO × $1.53 (circ source: live) |
+| 1 | Token price | $1.52 | source: live |
+| 2 | Current float market cap | $1.07B | 706,106,722 MORPHO × $1.52 (circ source: live) |
 | 3 | + 24mo unlocks | $0 | no editorial schedule — Adj MCap reflects float only |
 | 4 | + 24mo emissions | $0 |  |
 | 5 | − 24mo buybacks | $0 |  (verification: governance_stated) |
-| 6 | **Adjusted MCap** | **$1.08B** | Lines 2 + 3 + 4 − 5 |
+| 6 | **Adjusted MCap** | **$1.07B** | Lines 2 + 3 + 4 − 5 |
 | 7 | Annual buyback (Category A) | $0 | verification: governance_stated |
 | 8 | Annual external cashflow yield to MORPHO (Category B) | $0 | fee-share (proposed): Fee switch exists but not yet activated. Governance vote needed. Est. ~$20M/yr when live. (verification: governance_stated) |
 | 9 | **Total Real Capture** | **$0/yr** | Lines 7 + 8 |
@@ -74,12 +74,12 @@ Phase: `current` — ARFC $30M/yr buyback budget (cut from original $50M). AWW F
 
 | # | Metric | Value | Notes |
 |---|---|---|---|
-| 1 | Token price | $91.1 | source: live |
-| 2 | Current float market cap | $1.41B | 15,441,774 AAVE × $91.1 (circ source: live) |
+| 1 | Token price | $90.16 | source: live |
+| 2 | Current float market cap | $1.39B | 15,441,792 AAVE × $90.16 (circ source: live) |
 | 3 | + 24mo unlocks | $0 | No team vesting; 99.9% circulating |
-| 4 | + 24mo emissions | +$25.96M | Safety Module + Service Provider compensation (285K AAVE over 24mo) |
+| 4 | + 24mo emissions | +$25.70M | Safety Module + Service Provider compensation (285K AAVE over 24mo) |
 | 5 | − 24mo buybacks | −$60.00M | ARFC $30M/yr budget; seed value — overridden by onchain feed when present (verification: onchain_aggregate) |
-| 6 | **Adjusted MCap** | **$1.37B** | Lines 2 + 3 + 4 − 5 |
+| 6 | **Adjusted MCap** | **$1.36B** | Lines 2 + 3 + 4 − 5 |
 | 7 | Annual buyback (Category A) | $0 | last 60d annualized — verification: onchain |
 | 8 | Annual external cashflow yield to AAVE (Category B) | $0 | No Category B yield — Safety Module rewards are stkAAVE emissions (Category C, dilution rebate) (verification: governance_stated) |
 | 9 | **Total Real Capture** | **$0/yr** | Lines 7 + 8 |
@@ -97,12 +97,12 @@ Phase: `none` — No documented mechanism routing institutional lending revenue 
 
 | # | Metric | Value | Notes |
 |---|---|---|---|
-| 1 | Token price | $0.0662 | source: live |
-| 2 | Current float market cap | $77.26M | 1,167,271,959 SYRUP × $0.066185 (circ source: live) |
+| 1 | Token price | $0.0677 | source: live |
+| 2 | Current float market cap | $79.06M | 1,167,271,959 SYRUP × $0.067728 (circ source: live) |
 | 3 | + 24mo unlocks | $0 | no editorial schedule — Adj MCap reflects float only |
 | 4 | + 24mo emissions | $0 |  |
 | 5 | − 24mo buybacks | $0 |  (verification: governance_stated) |
-| 6 | **Adjusted MCap** | **$77.26M** | Lines 2 + 3 + 4 − 5 |
+| 6 | **Adjusted MCap** | **$79.06M** | Lines 2 + 3 + 4 − 5 |
 | 7 | Annual buyback (Category A) | $0 | verification: governance_stated |
 | 8 | Annual external cashflow yield to SYRUP (Category B) | $0 |  (verification: governance_stated) |
 | 9 | **Total Real Capture** | **$0/yr** | Lines 7 + 8 |
@@ -112,45 +112,45 @@ Phase: `none` — No documented mechanism routing institutional lending revenue 
 
 ---
 
-### Hyperliquid (HYPE) — HM 136.4× _(speculative)_
+### Hyperliquid (HYPE) — HM 138.0× _(speculative)_
 
 Phase: `current` — Assistance Fund captures ~99% of revenue for HYPE buybacks. Team vesting cliff active.
 
 | # | Metric | Value | Notes |
 |---|---|---|---|
-| 1 | Token price | $63.12 | source: live |
-| 2 | Current float market cap | $18.85B | 298,649,468 HYPE × $63.12 (circ source: onchain_feed) |
-| 3 | + 24mo unlocks | +$13.15B | Y1 119M + Y2 89.3M team unlocks (Tokenomist scheduled rate) |
-| 4 | + 24mo emissions | +$429.22M | Staking emissions paid from Future Emissions allocation (Category C — added to dilution side) |
+| 1 | Token price | $63.56 | source: live |
+| 2 | Current float market cap | $18.98B | 298,649,468 HYPE × $63.56 (circ source: onchain_feed) |
+| 3 | + 24mo unlocks | +$13.24B | Y1 119M + Y2 89.3M team unlocks (Tokenomist scheduled rate) |
+| 4 | + 24mo emissions | +$432.21M | Staking emissions paid from Future Emissions allocation (Category C — added to dilution side) |
 | 5 | − 24mo buybacks | −$1.24B | 30d revenue × 12 × 99% AF capture rate (seed value — overridden by onchain feed when present) (verification: onchain) |
-| 6 | **Adjusted MCap** | **$31.19B** | Lines 2 + 3 + 4 − 5 |
-| 7 | Annual buyback (Category A) | $228.66M | last 60d annualized — verification: onchain |
+| 6 | **Adjusted MCap** | **$31.41B** | Lines 2 + 3 + 4 − 5 |
+| 7 | Annual buyback (Category A) | $227.69M | last 60d annualized — verification: onchain |
 | 8 | Annual external cashflow yield to HYPE (Category B) | $0 | No Category B — staking rewards are HYPE-denominated dilution rebate (Category C) (verification: governance_stated) |
-| 9 | **Total Real Capture** | **$228.66M/yr** | Lines 7 + 8 |
-| 10 | **Holder Multiple (HM)** | **136.4×** | Line 6 ÷ Line 9 |
+| 9 | **Total Real Capture** | **$227.69M/yr** | Lines 7 + 8 |
+| 10 | **Holder Multiple (HM)** | **138.0×** | Line 6 ÷ Line 9 |
 
-**Buyback rate lens:** recent 60d annualized = **$228.66M/yr** (HM input). Lifetime annualized (619d, cumulative $977.81M) = **$576.57M/yr**. Recent rate is **-60.3%** below lifetime average.
+**Buyback rate lens:** recent 60d annualized = **$227.69M/yr** (HM input). Lifetime annualized (619d, cumulative $977.65M) = **$576.48M/yr**. Recent rate is **-60.5%** below lifetime average.
 
 [Sources: DefiLlama, Hyperliquid Info API, Tokenomist, Hyperliquid docs]
 
 ---
 
-### Uniswap (UNI) — HM 33.3× _(fair value)_
+### Uniswap (UNI) — HM 33.0× _(fair value)_
 
 Phase: `executing` — 17% of LP fees → TokenJar → Firepit burn. Active since Dec 2025. DL revenue_1y = protocol's share of fees. 100% of that goes to Firepit.
 
 | # | Metric | Value | Notes |
 |---|---|---|---|
-| 1 | Token price | $4.61 | source: live |
-| 2 | Current float market cap | $2.80B | 606,987,896 UNI × $4.61 (circ source: live) |
+| 1 | Token price | $4.57 | source: live |
+| 2 | Current float market cap | $2.77B | 606,983,896 UNI × $4.57 (circ source: live) |
 | 3 | + 24mo unlocks | $0 | no editorial schedule — Adj MCap reflects float only |
 | 4 | + 24mo emissions | $0 |  |
 | 5 | − 24mo buybacks | $0 | buyback-burn (executing): 17% of LP fees → TokenJar → Firepit burn. Active since Dec 2025. DL revenue_1y = protocol's share of fees. 100% of that goes to Firepit. (verification: proxy) |
-| 6 | **Adjusted MCap** | **$2.80B** | Lines 2 + 3 + 4 − 5 |
+| 6 | **Adjusted MCap** | **$2.77B** | Lines 2 + 3 + 4 − 5 |
 | 7 | Annual buyback (Category A) | $84.03M | verification: proxy |
 | 8 | Annual external cashflow yield to UNI (Category B) | $0 |  (verification: proxy) |
 | 9 | **Total Real Capture** | **$84.03M/yr** | Lines 7 + 8 |
-| 10 | **Holder Multiple (HM)** | **33.3×** | Line 6 ÷ Line 9 |
+| 10 | **Holder Multiple (HM)** | **33.0×** | Line 6 ÷ Line 9 |
 
 [Sources: DefiLlama (revenue/holders revenue), CoinGecko (price/supply), data/config.json (mechanism/status)]
 
@@ -162,8 +162,8 @@ Phase: `phase_1` — Phase 1 of TMF framework. SBE bypassed during ABC fill (~15
 
 | # | Metric | Value | Notes |
 |---|---|---|---|
-| 1 | Token price | $0.0461 | source: live |
-| 2 | Current float market cap | $1.07B | 23,272,763,340 SKY × $0.04611143 (circ source: live) |
+| 1 | Token price | $0.0462 | source: live |
+| 2 | Current float market cap | $1.07B | 23,271,710,210 SKY × $0.04616596 (circ source: live) |
 | 3 | + 24mo unlocks | $0 | 98.9% circulating; no remaining schedule |
 | 4 | + 24mo emissions | $0 | Staking yield paid in USDS, not new SKY |
 | 5 | − 24mo buybacks | $0 | SBE bypassed during Phase 1; verified on-chain — MCD_FLAP + MCD_SPLIT have zero activity 90d (verification: governance_stated) |
@@ -183,12 +183,12 @@ Phase: `none` — 99% of gross revenue passes to sUSDe holders by design. ENA ca
 
 | # | Metric | Value | Notes |
 |---|---|---|---|
-| 1 | Token price | $0.0989 | source: live |
-| 2 | Current float market cap | $1.33B | 13,500,000,000 ENA × $0.098854 (circ source: live) |
+| 1 | Token price | $0.097 | source: live |
+| 2 | Current float market cap | $1.31B | 13,500,000,000 ENA × $0.096995 (circ source: live) |
 | 3 | + 24mo unlocks | $0 | no editorial schedule — Adj MCap reflects float only |
 | 4 | + 24mo emissions | $0 |  |
 | 5 | − 24mo buybacks | $0 |  (verification: governance_stated) |
-| 6 | **Adjusted MCap** | **$1.33B** | Lines 2 + 3 + 4 − 5 |
+| 6 | **Adjusted MCap** | **$1.31B** | Lines 2 + 3 + 4 − 5 |
 | 7 | Annual buyback (Category A) | $0 | verification: governance_stated |
 | 8 | Annual external cashflow yield to ENA (Category B) | $0 |  (verification: governance_stated) |
 | 9 | **Total Real Capture** | **$0/yr** | Lines 7 + 8 |
@@ -204,12 +204,12 @@ Phase: `proposed` — Fee-sharing proposed but not yet live. MET staking with pr
 
 | # | Metric | Value | Notes |
 |---|---|---|---|
-| 1 | Token price | $0.1617 | source: live |
-| 2 | Current float market cap | $92.41M | 571,550,132 MET × $0.161687 (circ source: live) |
+| 1 | Token price | $0.1562 | source: live |
+| 2 | Current float market cap | $89.27M | 571,550,132 MET × $0.15619 (circ source: live) |
 | 3 | + 24mo unlocks | $0 | no editorial schedule — Adj MCap reflects float only |
 | 4 | + 24mo emissions | $0 |  |
 | 5 | − 24mo buybacks | $0 |  (verification: governance_stated) |
-| 6 | **Adjusted MCap** | **$92.41M** | Lines 2 + 3 + 4 − 5 |
+| 6 | **Adjusted MCap** | **$89.27M** | Lines 2 + 3 + 4 − 5 |
 | 7 | Annual buyback (Category A) | $0 | verification: governance_stated |
 | 8 | Annual external cashflow yield to MET (Category B) | $0 | fee-share (proposed): Fee-sharing proposed but not yet live. MET staking with protocol fee-share in development. (verification: governance_stated) |
 | 9 | **Total Real Capture** | **$0/yr** | Lines 7 + 8 |
@@ -246,12 +246,12 @@ Phase: `paused` — CSD sub-DAO committed to 100% of network revenue. $3.2M exec
 
 | # | Metric | Value | Notes |
 |---|---|---|---|
-| 1 | Token price | $0.2206 | source: live |
-| 2 | Current float market cap | $121.14M | 549,247,890 JTO × $0.220553 (circ source: live) |
+| 1 | Token price | $0.2184 | source: live |
+| 2 | Current float market cap | $119.97M | 549,247,862 JTO × $0.218423 (circ source: live) |
 | 3 | + 24mo unlocks | $0 | no editorial schedule — Adj MCap reflects float only |
 | 4 | + 24mo emissions | $0 |  |
 | 5 | − 24mo buybacks | $0 | buyback (paused): CSD sub-DAO committed to 100% of network revenue. $3.2M executed via TWAP as of Oct 2025. 4/6 multisig. JIP-24 routes all Block Engine + BAM fees to DAO. (verification: onchain_dormant) |
-| 6 | **Adjusted MCap** | **$121.14M** | Lines 2 + 3 + 4 − 5 |
+| 6 | **Adjusted MCap** | **$119.97M** | Lines 2 + 3 + 4 − 5 |
 | 7 | Annual buyback (Category A) | $0 | verification: onchain_dormant |
 | 8 | Annual external cashflow yield to JTO (Category B) | $0 |  (verification: onchain_dormant) |
 | 9 | **Total Real Capture** | **$0/yr** | Lines 7 + 8 |
@@ -267,12 +267,12 @@ Phase: `executing` — 100% of trading fees → veAERO lockers. No protocol trea
 
 | # | Metric | Value | Notes |
 |---|---|---|---|
-| 1 | Token price | $0.3733 | source: live |
-| 2 | Current float market cap | $84.10M | 225,288,021 AERO × $0.3733 (circ source: live) |
+| 1 | Token price | $0.3744 | source: live |
+| 2 | Current float market cap | $84.35M | 225,267,045 AERO × $0.374432 (circ source: live) |
 | 3 | + 24mo unlocks | $0 | no editorial schedule — Adj MCap reflects float only |
 | 4 | + 24mo emissions | $0 |  |
 | 5 | − 24mo buybacks | $0 |  (verification: proxy) |
-| 6 | **Adjusted MCap** | **$84.10M** | Lines 2 + 3 + 4 − 5 |
+| 6 | **Adjusted MCap** | **$84.35M** | Lines 2 + 3 + 4 − 5 |
 | 7 | Annual buyback (Category A) | $0 | verification: proxy |
 | 8 | Annual external cashflow yield to AERO (Category B) | $0 | fee-share-lockers (executing): 100% of trading fees → veAERO lockers. No protocol treasury take. Algorithmic, structural. Revenue exceeded emissions Oct 2025. $295M+ cumulative distributed. (verification: proxy) |
 | 9 | **Total Real Capture** | **$0/yr** | Lines 7 + 8 |
@@ -288,12 +288,12 @@ Phase: `none` — Zero protocol revenue flows to CLOUD. Protocol earns ~$6M/yr, 
 
 | # | Metric | Value | Notes |
 |---|---|---|---|
-| 1 | Token price | $0.0459 | source: live |
-| 2 | Current float market cap | $22.41M | 488,091,124 CLOUD × $0.0459051 (circ source: live) |
+| 1 | Token price | $0.0466 | source: live |
+| 2 | Current float market cap | $22.73M | 488,091,123 CLOUD × $0.04657574 (circ source: live) |
 | 3 | + 24mo unlocks | $0 | no editorial schedule — Adj MCap reflects float only |
 | 4 | + 24mo emissions | $0 |  |
 | 5 | − 24mo buybacks | $0 |  (verification: governance_stated) |
-| 6 | **Adjusted MCap** | **$22.41M** | Lines 2 + 3 + 4 − 5 |
+| 6 | **Adjusted MCap** | **$22.73M** | Lines 2 + 3 + 4 − 5 |
 | 7 | Annual buyback (Category A) | $0 | verification: governance_stated |
 | 8 | Annual external cashflow yield to CLOUD (Category B) | $0 |  (verification: governance_stated) |
 | 9 | **Total Real Capture** | **$0/yr** | Lines 7 + 8 |
@@ -310,11 +310,11 @@ Phase: `none` — Protocol captures ~18% of fees (~$10M revenue) to treasury. No
 | # | Metric | Value | Notes |
 |---|---|---|---|
 | 1 | Token price | $0.0225 | source: live |
-| 2 | Current float market cap | $137.27M | 6,104,794,911 KMNO × $0.02248489 (circ source: live) |
+| 2 | Current float market cap | $137.12M | 6,104,794,911 KMNO × $0.02246055 (circ source: live) |
 | 3 | + 24mo unlocks | $0 | no editorial schedule — Adj MCap reflects float only |
 | 4 | + 24mo emissions | $0 |  |
 | 5 | − 24mo buybacks | $0 |  (verification: governance_stated) |
-| 6 | **Adjusted MCap** | **$137.27M** | Lines 2 + 3 + 4 − 5 |
+| 6 | **Adjusted MCap** | **$137.12M** | Lines 2 + 3 + 4 − 5 |
 | 7 | Annual buyback (Category A) | $0 | verification: governance_stated |
 | 8 | Annual external cashflow yield to KMNO (Category B) | $0 |  (verification: governance_stated) |
 | 9 | **Total Real Capture** | **$0/yr** | Lines 7 + 8 |
@@ -330,12 +330,12 @@ Phase: `proposed` — Governance-only token today. Fee switch scheduled H2 2026.
 
 | # | Metric | Value | Notes |
 |---|---|---|---|
-| 1 | Token price | $0.2751 | source: live |
-| 2 | Current float market cap | $1.34B | 4,869,330,647 ONDO × $0.275109 (circ source: live) |
+| 1 | Token price | $0.2733 | source: live |
+| 2 | Current float market cap | $1.33B | 4,869,330,647 ONDO × $0.273295 (circ source: live) |
 | 3 | + 24mo unlocks | $0 | no editorial schedule — Adj MCap reflects float only |
 | 4 | + 24mo emissions | $0 |  |
 | 5 | − 24mo buybacks | $0 |  (verification: governance_stated) |
-| 6 | **Adjusted MCap** | **$1.34B** | Lines 2 + 3 + 4 − 5 |
+| 6 | **Adjusted MCap** | **$1.33B** | Lines 2 + 3 + 4 − 5 |
 | 7 | Annual buyback (Category A) | $0 | verification: governance_stated |
 | 8 | Annual external cashflow yield to ONDO (Category B) | $0 | fee-share (proposed): Governance-only token today. Fee switch scheduled H2 2026. Ondo Chain mainnet may add gas/staking role. Zero confirmed accrual currently. (verification: governance_stated) |
 | 9 | **Total Real Capture** | **$0/yr** | Lines 7 + 8 |
@@ -366,22 +366,22 @@ Phase: `executing` — 100% of mainnet revenue → FLUID buybacks. Approved and 
 
 ---
 
-### Euler (EUL) — HM 16495852.2× _(speculative)_
+### Euler (EUL) — HM 16859202.5× _(speculative)_
 
 Phase: `executing` — FeeFlow automated on-chain buyback mechanism. ~$1.82M annualized. ~1.5% supply repurchased annually.
 
 | # | Metric | Value | Notes |
 |---|---|---|---|
-| 1 | Token price | $0.6589 | source: live |
-| 2 | Current float market cap | $15.84M | 24,034,753 EUL × $0.65888 (circ source: live) |
+| 1 | Token price | $0.6734 | source: live |
+| 2 | Current float market cap | $16.18M | 24,034,753 EUL × $0.673393 (circ source: live) |
 | 3 | + 24mo unlocks | $0 | no editorial schedule — Adj MCap reflects float only |
 | 4 | + 24mo emissions | $0 |  |
 | 5 | − 24mo buybacks | $0 | buyback (executing): FeeFlow automated on-chain buyback mechanism. ~$1.82M annualized. ~1.5% supply repurchased annually. (verification: proxy) |
-| 6 | **Adjusted MCap** | **$15.84M** | Lines 2 + 3 + 4 − 5 |
+| 6 | **Adjusted MCap** | **$16.18M** | Lines 2 + 3 + 4 − 5 |
 | 7 | Annual buyback (Category A) | $0.96 | verification: proxy |
 | 8 | Annual external cashflow yield to EUL (Category B) | $0 |  (verification: proxy) |
 | 9 | **Total Real Capture** | **$0.96/yr** | Lines 7 + 8 |
-| 10 | **Holder Multiple (HM)** | **16495852.2×** | Line 6 ÷ Line 9 |
+| 10 | **Holder Multiple (HM)** | **16859202.5×** | Line 6 ÷ Line 9 |
 
 [Sources: DefiLlama (revenue/holders revenue), CoinGecko (price/supply), data/config.json (mechanism/status)]
 
@@ -393,12 +393,12 @@ Phase: `executing` — 85-90% of pack revenue → CARDS buyback & burn at market
 
 | # | Metric | Value | Notes |
 |---|---|---|---|
-| 1 | Token price | $0.1553 | source: live |
-| 2 | Current float market cap | $138.32M | 890,481,490 CARDS × $0.155331 (circ source: live) |
+| 1 | Token price | $0.1586 | source: live |
+| 2 | Current float market cap | $141.24M | 890,481,483 CARDS × $0.158609 (circ source: live) |
 | 3 | + 24mo unlocks | $0 | no editorial schedule — Adj MCap reflects float only |
 | 4 | + 24mo emissions | $0 |  |
 | 5 | − 24mo buybacks | $0 | buyback-burn (executing): 85-90% of pack revenue → CARDS buyback & burn at market. Built into every pack purchase on Solana. Most aggressive mechanism in portfolio. (verification: proxy) |
-| 6 | **Adjusted MCap** | **$138.32M** | Lines 2 + 3 + 4 − 5 |
+| 6 | **Adjusted MCap** | **$141.24M** | Lines 2 + 3 + 4 − 5 |
 | 7 | Annual buyback (Category A) | $94.73M | verification: proxy |
 | 8 | Annual external cashflow yield to CARDS (Category B) | $0 |  (verification: proxy) |
 | 9 | **Total Real Capture** | **$94.73M/yr** | Lines 7 + 8 |
@@ -414,12 +414,12 @@ Phase: `none` — $285M exploit April 2026, operations paused. DRIFT staking = f
 
 | # | Metric | Value | Notes |
 |---|---|---|---|
-| 1 | Token price | $0.0085 | source: live |
-| 2 | Current float market cap | $6.27M | 734,094,013 DRIFT × $0.00854429 (circ source: live) |
+| 1 | Token price | $0.0093 | source: live |
+| 2 | Current float market cap | $6.83M | 734,094,013 DRIFT × $0.00930888 (circ source: live) |
 | 3 | + 24mo unlocks | $0 | no editorial schedule — Adj MCap reflects float only |
 | 4 | + 24mo emissions | $0 |  |
 | 5 | − 24mo buybacks | $0 |  (verification: governance_stated) |
-| 6 | **Adjusted MCap** | **$6.27M** | Lines 2 + 3 + 4 − 5 |
+| 6 | **Adjusted MCap** | **$6.83M** | Lines 2 + 3 + 4 − 5 |
 | 7 | Annual buyback (Category A) | $0 | verification: governance_stated |
 | 8 | Annual external cashflow yield to DRIFT (Category B) | $0 |  (verification: governance_stated) |
 | 9 | **Total Real Capture** | **$0/yr** | Lines 7 + 8 |
@@ -435,12 +435,12 @@ Phase: `executing` — Fee-share mechanism exists but entirely WLFI-partnership 
 
 | # | Metric | Value | Notes |
 |---|---|---|---|
-| 1 | Token price | $0.0174 | source: live |
-| 2 | Current float market cap | $8.99M | 517,595,132 DOLO × $0.01736728 (circ source: live) |
+| 1 | Token price | $0.0175 | source: live |
+| 2 | Current float market cap | $9.08M | 517,754,178 DOLO × $0.0175449 (circ source: live) |
 | 3 | + 24mo unlocks | $0 | no editorial schedule — Adj MCap reflects float only |
 | 4 | + 24mo emissions | $0 |  |
 | 5 | − 24mo buybacks | $0 |  (verification: proxy) |
-| 6 | **Adjusted MCap** | **$8.99M** | Lines 2 + 3 + 4 − 5 |
+| 6 | **Adjusted MCap** | **$9.08M** | Lines 2 + 3 + 4 − 5 |
 | 7 | Annual buyback (Category A) | $0 | verification: proxy |
 | 8 | Annual external cashflow yield to DOLO (Category B) | $0 | fee-share (executing): Fee-share mechanism exists but entirely WLFI-partnership dependent. Flow to DOLO token holders unconfirmed. TVL impaired ($399M→$140M). accrual_pct=0 pending confirmation. (verification: proxy) |
 | 9 | **Total Real Capture** | **$0/yr** | Lines 7 + 8 |
@@ -450,22 +450,22 @@ Phase: `executing` — Fee-share mechanism exists but entirely WLFI-partnership 
 
 ---
 
-### Pendle (PENDLE) — HM 43.4× _(expensive)_
+### Pendle (PENDLE) — HM 43.8× _(expensive)_
 
 Phase: `executing` — 80% of swap fees + all YT yield → vePENDLE. Smart contract enforced, no governance discretion. sPENDLE provides liquid staking alternative.
 
 | # | Metric | Value | Notes |
 |---|---|---|---|
-| 1 | Token price | $1.14 | source: live |
-| 2 | Current float market cap | $198.58M | 174,189,986 PENDLE × $1.14 (circ source: live) |
+| 1 | Token price | $1.15 | source: live |
+| 2 | Current float market cap | $200.32M | 174,190,296 PENDLE × $1.15 (circ source: live) |
 | 3 | + 24mo unlocks | $0 | no editorial schedule — Adj MCap reflects float only |
 | 4 | + 24mo emissions | $0 |  |
 | 5 | − 24mo buybacks | $0 |  (verification: proxy) |
-| 6 | **Adjusted MCap** | **$198.58M** | Lines 2 + 3 + 4 − 5 |
+| 6 | **Adjusted MCap** | **$200.32M** | Lines 2 + 3 + 4 − 5 |
 | 7 | Annual buyback (Category A) | $0 | verification: proxy |
 | 8 | Annual external cashflow yield to PENDLE (Category B) | $4.57M | fee-share-lockers (executing): 80% of swap fees + all YT yield → vePENDLE. Smart contract enforced, no governance discretion. sPENDLE provides liquid staking alternative. (verification: proxy) |
 | 9 | **Total Real Capture** | **$4.57M/yr** | Lines 7 + 8 |
-| 10 | **Holder Multiple (HM)** | **43.4×** | Line 6 ÷ Line 9 |
+| 10 | **Holder Multiple (HM)** | **43.8×** | Line 6 ÷ Line 9 |
 
 [Sources: DefiLlama (revenue/holders revenue), CoinGecko (price/supply), data/config.json (mechanism/status)]
 
@@ -477,12 +477,12 @@ Phase: `conditional` — $20M discretionary buyback approved Apr 13 2026, not ex
 
 | # | Metric | Value | Notes |
 |---|---|---|---|
-| 1 | Token price | $0.239 | source: live |
-| 2 | Current float market cap | $196.71M | 822,979,145 LDO × $0.239022 (circ source: live) |
+| 1 | Token price | $0.2291 | source: live |
+| 2 | Current float market cap | $188.54M | 822,979,145 LDO × $0.229094 (circ source: live) |
 | 3 | + 24mo unlocks | $0 | no editorial schedule — Adj MCap reflects float only |
 | 4 | + 24mo emissions | $0 |  |
 | 5 | − 24mo buybacks | $0 | buyback (conditional): $20M discretionary buyback approved Apr 13 2026, not executing yet. NEST automated buybacks conditional on ETH >$3K. Zero accrual until first tranche executes. (verification: governance_stated) |
-| 6 | **Adjusted MCap** | **$196.71M** | Lines 2 + 3 + 4 − 5 |
+| 6 | **Adjusted MCap** | **$188.54M** | Lines 2 + 3 + 4 − 5 |
 | 7 | Annual buyback (Category A) | $0 | verification: governance_stated |
 | 8 | Annual external cashflow yield to LDO (Category B) | $0 |  (verification: governance_stated) |
 | 9 | **Total Real Capture** | **$0/yr** | Lines 7 + 8 |
@@ -498,12 +498,12 @@ Phase: `paused` — 27% of V2 fees (30% V1) → algorithmic weekly Deposit-Buy-W
 
 | # | Metric | Value | Notes |
 |---|---|---|---|
-| 1 | Token price | $8.47 | source: live |
-| 2 | Current float market cap | $91.06M | 10,750,795 GMX × $8.47 (circ source: live) |
+| 1 | Token price | $8.46 | source: live |
+| 2 | Current float market cap | $90.95M | 10,750,795 GMX × $8.46 (circ source: live) |
 | 3 | + 24mo unlocks | $0 | no editorial schedule — Adj MCap reflects float only |
 | 4 | + 24mo emissions | $0 |  |
 | 5 | − 24mo buybacks | $0 | buyback (paused): 27% of V2 fees (30% V1) → algorithmic weekly Deposit-Buy-Withdraw cycle. Buybacks ARE executing on-chain (2M+ GMX repurchased since end-2024, verified in GMX dApp). PAUSED status = distribution suspended until GMX >= $90 (March 2026 DAO vot… (verification: onchain_dormant) |
-| 6 | **Adjusted MCap** | **$91.06M** | Lines 2 + 3 + 4 − 5 |
+| 6 | **Adjusted MCap** | **$90.95M** | Lines 2 + 3 + 4 − 5 |
 | 7 | Annual buyback (Category A) | $0 | verification: onchain_dormant |
 | 8 | Annual external cashflow yield to GMX (Category B) | $0 |  (verification: onchain_dormant) |
 | 9 | **Total Real Capture** | **$0/yr** | Lines 7 + 8 |
@@ -513,148 +513,148 @@ Phase: `paused` — 27% of V2 fees (30% V1) → algorithmic weekly Deposit-Buy-W
 
 ---
 
-### dYdX (DYDX) — HM 21.3× _(fair value)_
+### dYdX (DYDX) — HM 21.6× _(fair value)_
 
 Phase: `executing` — 75% of fees → TWAP buyback by Treasury SubDAO (on-chain, verifiable). 8.46M DYDX repurchased through Jan 2026. Stakers earn 15% of fees in USDC. WARNING: forward fee run rate $3.9M/yr (84% YoY collapse). Bought tokens are staked to validato…
 
 | # | Metric | Value | Notes |
 |---|---|---|---|
-| 1 | Token price | $0.0667 | source: live |
-| 2 | Current float market cap | $56.46M | 846,094,216 DYDX × $0.066735 (circ source: live) |
+| 1 | Token price | $0.0677 | source: live |
+| 2 | Current float market cap | $57.31M | 846,094,216 DYDX × $0.067739 (circ source: live) |
 | 3 | + 24mo unlocks | $0 | no editorial schedule — Adj MCap reflects float only |
 | 4 | + 24mo emissions | $0 |  |
 | 5 | − 24mo buybacks | $0 | buyback (executing): 75% of fees → TWAP buyback by Treasury SubDAO (on-chain, verifiable). 8.46M DYDX repurchased through Jan 2026. Stakers earn 15% of fees in USDC. WARNING: forward fee run rate $3.9M/yr (84% YoY collapse). Bought tokens are staked to validato… (verification: proxy) |
-| 6 | **Adjusted MCap** | **$56.46M** | Lines 2 + 3 + 4 − 5 |
+| 6 | **Adjusted MCap** | **$57.31M** | Lines 2 + 3 + 4 − 5 |
 | 7 | Annual buyback (Category A) | $2.65M | verification: proxy |
 | 8 | Annual external cashflow yield to DYDX (Category B) | $0 |  (verification: proxy) |
 | 9 | **Total Real Capture** | **$2.65M/yr** | Lines 7 + 8 |
-| 10 | **Holder Multiple (HM)** | **21.3×** | Line 6 ÷ Line 9 |
+| 10 | **Holder Multiple (HM)** | **21.6×** | Line 6 ÷ Line 9 |
 
 [Sources: DefiLlama (revenue/holders revenue), CoinGecko (price/supply), data/config.json (mechanism/status)]
 
 ---
 
-### Gains Network (GNS) — HM 12.1× _(strong)_
+### Gains Network (GNS) — HM 12.6× _(strong)_
 
 Phase: `executing` — MODEL CHANGED LATE 2024: SSS (real yield in DAI) discontinued. Now pure BB&B: algorithmic GNS buyback at 1hr TWAP +1% premium, then permanent burn. Stakers earn ZERO cash yield. DeFi Llama confirmed (2026-04-16): fees_1y $5.19M, revenue_1y …
 
 | # | Metric | Value | Notes |
 |---|---|---|---|
-| 1 | Token price | $0.2517 | source: live |
-| 2 | Current float market cap | $6.04M | 24,010,673 GNS × $0.251651 (circ source: live) |
+| 1 | Token price | $0.2606 | source: live |
+| 2 | Current float market cap | $6.26M | 24,012,642 GNS × $0.260645 (circ source: live) |
 | 3 | + 24mo unlocks | $0 | no editorial schedule — Adj MCap reflects float only |
 | 4 | + 24mo emissions | $0 |  |
 | 5 | − 24mo buybacks | $0 | buyback-burn (executing): MODEL CHANGED LATE 2024: SSS (real yield in DAI) discontinued. Now pure BB&B: algorithmic GNS buyback at 1hr TWAP +1% premium, then permanent burn. Stakers earn ZERO cash yield. DeFi Llama confirmed (2026-04-16): fees_1y $5.19M, revenue_1y … (verification: proxy) |
-| 6 | **Adjusted MCap** | **$6.04M** | Lines 2 + 3 + 4 − 5 |
+| 6 | **Adjusted MCap** | **$6.26M** | Lines 2 + 3 + 4 − 5 |
 | 7 | Annual buyback (Category A) | $498.66K | verification: proxy |
 | 8 | Annual external cashflow yield to GNS (Category B) | $0 |  (verification: proxy) |
 | 9 | **Total Real Capture** | **$498.66K/yr** | Lines 7 + 8 |
-| 10 | **Holder Multiple (HM)** | **12.1×** | Line 6 ÷ Line 9 |
+| 10 | **Holder Multiple (HM)** | **12.6×** | Line 6 ÷ Line 9 |
 
 [Sources: DefiLlama (revenue/holders revenue), CoinGecko (price/supply), data/config.json (mechanism/status)]
 
 ---
 
-### ether.fi (ETHFI) — HM 95.7× _(speculative)_
+### ether.fi (ETHFI) — HM 95.6× _(speculative)_
 
 Phase: `executing` — 10% of protocol revenue allocated to ETHFI value accrual: 5% → buyback+burn (open market), 5% → sETHFI staker distributions (DAO Proposal #8). Additional $50M treasury buyback approved Nov 2025 (triggers at price < $3 — ACTIVE at $0.45). $6…
 
 | # | Metric | Value | Notes |
 |---|---|---|---|
-| 1 | Token price | $0.412 | source: live |
-| 2 | Current float market cap | $411.41M | 998,535,999 ETHFI × $0.412011 (circ source: live) |
+| 1 | Token price | $0.4116 | source: live |
+| 2 | Current float market cap | $411.05M | 998,535,999 ETHFI × $0.411649 (circ source: live) |
 | 3 | + 24mo unlocks | $0 | no editorial schedule — Adj MCap reflects float only |
 | 4 | + 24mo emissions | $0 |  |
 | 5 | − 24mo buybacks | $0 | buyback (executing): 10% of protocol revenue allocated to ETHFI value accrual: 5% → buyback+burn (open market), 5% → sETHFI staker distributions (DAO Proposal #8). Additional $50M treasury buyback approved Nov 2025 (triggers at price < $3 — ACTIVE at $0.45). $6… (verification: proxy) |
-| 6 | **Adjusted MCap** | **$411.41M** | Lines 2 + 3 + 4 − 5 |
+| 6 | **Adjusted MCap** | **$411.05M** | Lines 2 + 3 + 4 − 5 |
 | 7 | Annual buyback (Category A) | $4.30M | verification: proxy |
 | 8 | Annual external cashflow yield to ETHFI (Category B) | $0 |  (verification: proxy) |
 | 9 | **Total Real Capture** | **$4.30M/yr** | Lines 7 + 8 |
-| 10 | **Holder Multiple (HM)** | **95.7×** | Line 6 ÷ Line 9 |
+| 10 | **Holder Multiple (HM)** | **95.6×** | Line 6 ÷ Line 9 |
 
 [Sources: DefiLlama (revenue/holders revenue), CoinGecko (price/supply), data/config.json (mechanism/status)]
 
 ---
 
-### Curve Finance (CRV) — HM 41.5× _(expensive)_
+### Curve Finance (CRV) — HM 41.1× _(expensive)_
 
 Phase: `executing` — 50% of admin fee (not 50% of total trading fees) → veCRV weekly, swapped to crvUSD. Effective rate: 12.3% of gross user fees (DL holdersRevenue $4.8M / gross fees $39M). Plus crvUSD borrow fees ~$1.35M/yr fwd. Combined veCRV income ~$6M/yr.…
 
 | # | Metric | Value | Notes |
 |---|---|---|---|
-| 1 | Token price | $0.1677 | source: live |
-| 2 | Current float market cap | $266.80M | 1,590,712,966 CRV × $0.167722 (circ source: live) |
+| 1 | Token price | $0.1661 | source: live |
+| 2 | Current float market cap | $264.30M | 1,590,774,987 CRV × $0.166144 (circ source: live) |
 | 3 | + 24mo unlocks | $0 | no editorial schedule — Adj MCap reflects float only |
 | 4 | + 24mo emissions | $0 |  |
 | 5 | − 24mo buybacks | $0 |  (verification: proxy) |
-| 6 | **Adjusted MCap** | **$266.80M** | Lines 2 + 3 + 4 − 5 |
+| 6 | **Adjusted MCap** | **$264.30M** | Lines 2 + 3 + 4 − 5 |
 | 7 | Annual buyback (Category A) | $0 | verification: proxy |
 | 8 | Annual external cashflow yield to CRV (Category B) | $6.42M | fee-share-lockers (executing): 50% of admin fee (not 50% of total trading fees) → veCRV weekly, swapped to crvUSD. Effective rate: 12.3% of gross user fees (DL holdersRevenue $4.8M / gross fees $39M). Plus crvUSD borrow fees ~$1.35M/yr fwd. Combined veCRV income ~$6M/yr.… (verification: proxy) |
 | 9 | **Total Real Capture** | **$6.42M/yr** | Lines 7 + 8 |
-| 10 | **Holder Multiple (HM)** | **41.5×** | Line 6 ÷ Line 9 |
+| 10 | **Holder Multiple (HM)** | **41.1×** | Line 6 ÷ Line 9 |
 
 [Sources: DefiLlama (revenue/holders revenue), CoinGecko (price/supply), data/config.json (mechanism/status)]
 
 ---
 
-### Orca (ORCA) — HM 88.4× _(speculative)_
+### Orca (ORCA) — HM 90.7× _(speculative)_
 
 Phase: `executing` — 40% of Whirlpool protocol fees → algorithmic xORCA buybacks (increased from 20% in Jan 2026). DL holdersRevenue confirms execution: $77.8K/30d → $933K/yr. 24-month program approved Aug 2025 with ~55K SOL treasury backstop + 30% ongoing fees…
 
 | # | Metric | Value | Notes |
 |---|---|---|---|
-| 1 | Token price | $1.17 | source: live |
-| 2 | Current float market cap | $71.13M | 60,798,728 ORCA × $1.17 (circ source: live) |
+| 1 | Token price | $1.2 | source: live |
+| 2 | Current float market cap | $72.96M | 60,798,728 ORCA × $1.2 (circ source: live) |
 | 3 | + 24mo unlocks | $0 | no editorial schedule — Adj MCap reflects float only |
 | 4 | + 24mo emissions | $0 |  |
 | 5 | − 24mo buybacks | $0 | buyback (executing): 40% of Whirlpool protocol fees → algorithmic xORCA buybacks (increased from 20% in Jan 2026). DL holdersRevenue confirms execution: $77.8K/30d → $933K/yr. 24-month program approved Aug 2025 with ~55K SOL treasury backstop + 30% ongoing fees… (verification: proxy) |
-| 6 | **Adjusted MCap** | **$71.13M** | Lines 2 + 3 + 4 − 5 |
+| 6 | **Adjusted MCap** | **$72.96M** | Lines 2 + 3 + 4 − 5 |
 | 7 | Annual buyback (Category A) | $804.72K | verification: proxy |
 | 8 | Annual external cashflow yield to ORCA (Category B) | $0 |  (verification: proxy) |
 | 9 | **Total Real Capture** | **$804.72K/yr** | Lines 7 + 8 |
-| 10 | **Holder Multiple (HM)** | **88.4×** | Line 6 ÷ Line 9 |
+| 10 | **Holder Multiple (HM)** | **90.7×** | Line 6 ÷ Line 9 |
 
 [Sources: DefiLlama (revenue/holders revenue), CoinGecko (price/supply), data/config.json (mechanism/status)]
 
 ---
 
-### CoW Protocol (COW) — HM 6.4× _(exceptional)_
+### CoW Protocol (COW) — HM 6.6× _(exceptional)_
 
 Phase: `executing` — Net-negative emissions buyback: CIP mandates buybacks ≥ 1.2× weekly token emissions, making supply deflationary. ~80% of DAO revenue estimated to buybacks to maintain the ratio. DL holdersRevenue = $0 (DL does not categorize DAO treasury bu…
 
 | # | Metric | Value | Notes |
 |---|---|---|---|
-| 1 | Token price | $0.0928 | source: live |
-| 2 | Current float market cap | $53.30M | 574,488,169 COW × $0.092779 (circ source: live) |
+| 1 | Token price | $0.0948 | source: live |
+| 2 | Current float market cap | $54.44M | 574,488,169 COW × $0.094764 (circ source: live) |
 | 3 | + 24mo unlocks | $0 | no editorial schedule — Adj MCap reflects float only |
 | 4 | + 24mo emissions | $0 |  |
 | 5 | − 24mo buybacks | $0 | buyback (executing): Net-negative emissions buyback: CIP mandates buybacks ≥ 1.2× weekly token emissions, making supply deflationary. ~80% of DAO revenue estimated to buybacks to maintain the ratio. DL holdersRevenue = $0 (DL does not categorize DAO treasury bu… (verification: governance_stated) |
-| 6 | **Adjusted MCap** | **$53.30M** | Lines 2 + 3 + 4 − 5 |
+| 6 | **Adjusted MCap** | **$54.44M** | Lines 2 + 3 + 4 − 5 |
 | 7 | Annual buyback (Category A) | $8.30M | verification: governance_stated |
 | 8 | Annual external cashflow yield to COW (Category B) | $0 |  (verification: governance_stated) |
 | 9 | **Total Real Capture** | **$8.30M/yr** | Lines 7 + 8 |
-| 10 | **Holder Multiple (HM)** | **6.4×** | Line 6 ÷ Line 9 |
+| 10 | **Holder Multiple (HM)** | **6.6×** | Line 6 ÷ Line 9 |
 
 [Sources: DefiLlama (revenue/holders revenue), CoinGecko (price/supply), data/config.json (mechanism/status)]
 
 ---
 
-### LayerZero (ZRO) — HM 165.8× _(speculative)_
+### LayerZero (ZRO) — HM 172.4× _(speculative)_
 
 Phase: `executing` — Fee switch activated Dec 2025 (97% community vote) — 100% of LZ fees → ZRO burn (DL confirmed: holdersRevenue = fees = $249K/30d). Stargate V2 50% of bridge fees → ZRO buybacks (unverified by DL holdersRevenue). Total ZRO-attributable ~$4.0…
 
 | # | Metric | Value | Notes |
 |---|---|---|---|
-| 1 | Token price | $1.068 | source: live |
-| 2 | Current float market cap | $427.17M | 399,976,128 ZRO × $1.068 (circ source: live) |
+| 1 | Token price | $1.11 | source: live |
+| 2 | Current float market cap | $443.97M | 399,976,128 ZRO × $1.11 (circ source: live) |
 | 3 | + 24mo unlocks | $0 | no editorial schedule — Adj MCap reflects float only |
 | 4 | + 24mo emissions | $0 |  |
 | 5 | − 24mo buybacks | $0 | buyback-burn (executing): Fee switch activated Dec 2025 (97% community vote) — 100% of LZ fees → ZRO burn (DL confirmed: holdersRevenue = fees = $249K/30d). Stargate V2 50% of bridge fees → ZRO buybacks (unverified by DL holdersRevenue). Total ZRO-attributable ~$4.0… (verification: proxy) |
-| 6 | **Adjusted MCap** | **$427.17M** | Lines 2 + 3 + 4 − 5 |
+| 6 | **Adjusted MCap** | **$443.97M** | Lines 2 + 3 + 4 − 5 |
 | 7 | Annual buyback (Category A) | $2.58M | verification: proxy |
 | 8 | Annual external cashflow yield to ZRO (Category B) | $0 |  (verification: proxy) |
 | 9 | **Total Real Capture** | **$2.58M/yr** | Lines 7 + 8 |
-| 10 | **Holder Multiple (HM)** | **165.8×** | Line 6 ÷ Line 9 |
+| 10 | **Holder Multiple (HM)** | **172.4×** | Line 6 ÷ Line 9 |
 
 [Sources: DefiLlama (revenue/holders revenue), CoinGecko (price/supply), data/config.json (mechanism/status)]
 
@@ -666,12 +666,12 @@ Phase: `unverified` — Q1 2026 tokenomics reset (SIP-2043): SNX inflation ended
 
 | # | Metric | Value | Notes |
 |---|---|---|---|
-| 1 | Token price | $0.1377 | source: live |
-| 2 | Current float market cap | $80.00M | 580,980,590 SNX × $0.137693 (circ source: live) |
+| 1 | Token price | $0.138 | source: live |
+| 2 | Current float market cap | $80.18M | 580,980,590 SNX × $0.138005 (circ source: live) |
 | 3 | + 24mo unlocks | $0 | no editorial schedule — Adj MCap reflects float only |
 | 4 | + 24mo emissions | $0 |  |
 | 5 | − 24mo buybacks | $0 | buyback (unverified): Q1 2026 tokenomics reset (SIP-2043): SNX inflation ended, 100% of perps trading fees → SNX buybacks (50/50 split with sUSD stability until peg restored, then 100%). DL shows $0 fees/revenue all recent periods under all slugs (synthetix, syn… (verification: governance_stated) |
-| 6 | **Adjusted MCap** | **$80.00M** | Lines 2 + 3 + 4 − 5 |
+| 6 | **Adjusted MCap** | **$80.18M** | Lines 2 + 3 + 4 − 5 |
 | 7 | Annual buyback (Category A) | $0 | verification: governance_stated |
 | 8 | Annual external cashflow yield to SNX (Category B) | $0 |  (verification: governance_stated) |
 | 9 | **Total Real Capture** | **$0/yr** | Lines 7 + 8 |
@@ -681,43 +681,43 @@ Phase: `unverified` — Q1 2026 tokenomics reset (SIP-2043): SNX inflation ended
 
 ---
 
-### Usual Money (USUAL) — HM 2.9× _(exceptional)_
+### Usual Money (USUAL) — HM 2.8× _(exceptional)_
 
 Phase: `executing` — Fee switch Jan 7 2025 — up to 100% of protocol revenue to USUALx stakers in USD0. DL holdersRevenue shows near-zero execution: $3.6K/30d (0.16% of $2.22M/30d revenue). TTM distribution rate was 8.4% at peak TVL. TVL collapsed -94% from $1.7…
 
 | # | Metric | Value | Notes |
 |---|---|---|---|
-| 1 | Token price | $0.0116 | source: live |
-| 2 | Current float market cap | $22.98M | 1,984,816,776 USUAL × $0.01157647 (circ source: live) |
+| 1 | Token price | $0.0114 | source: live |
+| 2 | Current float market cap | $22.69M | 1,984,816,776 USUAL × $0.01143325 (circ source: live) |
 | 3 | + 24mo unlocks | $0 | no editorial schedule — Adj MCap reflects float only |
 | 4 | + 24mo emissions | $0 |  |
 | 5 | − 24mo buybacks | $0 |  (verification: proxy) |
-| 6 | **Adjusted MCap** | **$22.98M** | Lines 2 + 3 + 4 − 5 |
+| 6 | **Adjusted MCap** | **$22.69M** | Lines 2 + 3 + 4 − 5 |
 | 7 | Annual buyback (Category A) | $0 | verification: proxy |
 | 8 | Annual external cashflow yield to USUAL (Category B) | $8.04M | fee-share (executing): Fee switch Jan 7 2025 — up to 100% of protocol revenue to USUALx stakers in USD0. DL holdersRevenue shows near-zero execution: $3.6K/30d (0.16% of $2.22M/30d revenue). TTM distribution rate was 8.4% at peak TVL. TVL collapsed -94% from $1.7… (verification: proxy) |
 | 9 | **Total Real Capture** | **$8.04M/yr** | Lines 7 + 8 |
-| 10 | **Holder Multiple (HM)** | **2.9×** | Line 6 ÷ Line 9 |
+| 10 | **Holder Multiple (HM)** | **2.8×** | Line 6 ÷ Line 9 |
 
 [Sources: DefiLlama (revenue/holders revenue), CoinGecko (price/supply), data/config.json (mechanism/status)]
 
 ---
 
-### pump.fun (PUMP) — HM 4.4× _(exceptional)_
+### pump.fun (PUMP) — HM 4.5× _(exceptional)_
 
 Phase: `executing` — DL confirmed: holdersRevenue $29.1M/30d ≈ fees $22.1M/30d (near-100% of revenue to PUMP buybacks). Protocol revenue = gross fees (100% retention — no LP share). $264.8M/yr fwd (TTM $391.7M, -32%). 23.2% annual buyback yield on Mcap $1.14B. …
 
 | # | Metric | Value | Notes |
 |---|---|---|---|
-| 1 | Token price | $0.0025 | source: live |
-| 2 | Current float market cap | $896.79M | 351,889,313,072 PUMP × $0.00254849 (circ source: live) |
+| 1 | Token price | $0.0026 | source: live |
+| 2 | Current float market cap | $917.82M | 351,833,955,578 PUMP × $0.00260866 (circ source: live) |
 | 3 | + 24mo unlocks | $0 | no editorial schedule — Adj MCap reflects float only |
 | 4 | + 24mo emissions | $0 |  |
 | 5 | − 24mo buybacks | $0 | buyback (executing): DL confirmed: holdersRevenue $29.1M/30d ≈ fees $22.1M/30d (near-100% of revenue to PUMP buybacks). Protocol revenue = gross fees (100% retention — no LP share). $264.8M/yr fwd (TTM $391.7M, -32%). 23.2% annual buyback yield on Mcap $1.14B. … (verification: proxy) |
-| 6 | **Adjusted MCap** | **$896.79M** | Lines 2 + 3 + 4 − 5 |
+| 6 | **Adjusted MCap** | **$917.82M** | Lines 2 + 3 + 4 − 5 |
 | 7 | Annual buyback (Category A) | $203.55M | verification: proxy |
 | 8 | Annual external cashflow yield to PUMP (Category B) | $0 |  (verification: proxy) |
 | 9 | **Total Real Capture** | **$203.55M/yr** | Lines 7 + 8 |
-| 10 | **Holder Multiple (HM)** | **4.4×** | Line 6 ÷ Line 9 |
+| 10 | **Holder Multiple (HM)** | **4.5×** | Line 6 ÷ Line 9 |
 
 [Sources: DefiLlama (revenue/holders revenue), CoinGecko (price/supply), data/config.json (mechanism/status)]
 
@@ -729,12 +729,12 @@ Phase: `executing` — Hourly buyback-and-burn: ~10% casino + ~20% sportsbook + 
 
 | # | Metric | Value | Notes |
 |---|---|---|---|
-| 1 | Token price | $0.0659 | source: live |
-| 2 | Current float market cap | $100.71M | 1,527,494,598 RLB × $0.065929 (circ source: live) |
+| 1 | Token price | $0.066 | source: live |
+| 2 | Current float market cap | $100.76M | 1,527,311,779 RLB × $0.06597 (circ source: live) |
 | 3 | + 24mo unlocks | $0 | no editorial schedule — Adj MCap reflects float only |
 | 4 | + 24mo emissions | $0 |  |
 | 5 | − 24mo buybacks | $0 | buyback-burn (executing): Hourly buyback-and-burn: ~10% casino + ~20% sportsbook + ~30% trading fees (blended ~20%). 3.296B RLB burned (65.9% of max supply 5B → current total 1.704B). No DL entry (centralized casino). Config revenue estimate: $18-30M/month GGR → $43… (verification: proxy) |
-| 6 | **Adjusted MCap** | **$100.71M** | Lines 2 + 3 + 4 − 5 |
+| 6 | **Adjusted MCap** | **$100.76M** | Lines 2 + 3 + 4 − 5 |
 | 7 | Annual buyback (Category A) | $0 | verification: proxy |
 | 8 | Annual external cashflow yield to RLB (Category B) | $0 |  (verification: proxy) |
 | 9 | **Total Real Capture** | **$0/yr** | Lines 7 + 8 |
@@ -744,22 +744,22 @@ Phase: `executing` — Hourly buyback-and-burn: ~10% casino + ~20% sportsbook + 
 
 ---
 
-### Jupiter Exchange (JUP) — HM 15.9× _(strong)_
+### Jupiter Exchange (JUP) — HM 16.5× _(strong)_
 
 Phase: `executing` — DL confirmed executing: 30d holdersRevenue $2.44M → $29.3M/yr (50% of protocol revenue). New mechanism active from 2025-02-17 (revenue-funded, not treasury-funded). All-time buybacks $90.9M. Original $70M treasury program exhausted 2024; Fe…
 
 | # | Metric | Value | Notes |
 |---|---|---|---|
-| 1 | Token price | $0.2369 | source: live |
-| 2 | Current float market cap | $786.28M | 3,319,369,204 JUP × $0.236876 (circ source: live) |
+| 1 | Token price | $0.2456 | source: live |
+| 2 | Current float market cap | $815.27M | 3,319,369,204 JUP × $0.245609 (circ source: live) |
 | 3 | + 24mo unlocks | $0 | no editorial schedule — Adj MCap reflects float only |
 | 4 | + 24mo emissions | $0 |  |
 | 5 | − 24mo buybacks | $0 | buyback (executing): DL confirmed executing: 30d holdersRevenue $2.44M → $29.3M/yr (50% of protocol revenue). New mechanism active from 2025-02-17 (revenue-funded, not treasury-funded). All-time buybacks $90.9M. Original $70M treasury program exhausted 2024; Fe… (verification: proxy) |
-| 6 | **Adjusted MCap** | **$786.28M** | Lines 2 + 3 + 4 − 5 |
+| 6 | **Adjusted MCap** | **$815.27M** | Lines 2 + 3 + 4 − 5 |
 | 7 | Annual buyback (Category A) | $49.50M | verification: proxy |
 | 8 | Annual external cashflow yield to JUP (Category B) | $0 |  (verification: proxy) |
 | 9 | **Total Real Capture** | **$49.50M/yr** | Lines 7 + 8 |
-| 10 | **Holder Multiple (HM)** | **15.9×** | Line 6 ÷ Line 9 |
+| 10 | **Holder Multiple (HM)** | **16.5×** | Line 6 ÷ Line 9 |
 
 [Sources: DefiLlama (revenue/holders revenue), CoinGecko (price/supply), data/config.json (mechanism/status)]
 
@@ -771,12 +771,12 @@ Phase: `executing` — DL confirmed executing: holdersRevenue $171K/30d → $2.0
 
 | # | Metric | Value | Notes |
 |---|---|---|---|
-| 1 | Token price | $0.0188 | source: live |
-| 2 | Current float market cap | $10.29M | 546,399,977 MNDE × $0.01883156 (circ source: live) |
+| 1 | Token price | $0.019 | source: live |
+| 2 | Current float market cap | $10.36M | 546,399,977 MNDE × $0.01896896 (circ source: live) |
 | 3 | + 24mo unlocks | $0 | no editorial schedule — Adj MCap reflects float only |
 | 4 | + 24mo emissions | $0 |  |
 | 5 | − 24mo buybacks | $0 | buyback (executing): DL confirmed executing: holdersRevenue $171K/30d → $2.05M/yr (3× TTM $675K — buyback was paused Dec 2025, has since resumed at higher rate). 50% of protocol revenue to MNDE buybacks. Protocol revenue $4.11M/yr fwd (TTM $7.15M, -43%). TVL $6… (verification: proxy) |
-| 6 | **Adjusted MCap** | **$10.29M** | Lines 2 + 3 + 4 − 5 |
+| 6 | **Adjusted MCap** | **$10.36M** | Lines 2 + 3 + 4 − 5 |
 | 7 | Annual buyback (Category A) | $0 | verification: proxy |
 | 8 | Annual external cashflow yield to MNDE (Category B) | $0 |  (verification: proxy) |
 | 9 | **Total Real Capture** | **$0/yr** | Lines 7 + 8 |
@@ -786,22 +786,22 @@ Phase: `executing` — DL confirmed executing: holdersRevenue $171K/30d → $2.0
 
 ---
 
-### Lighter (LIT) — HM 26.9× _(fair value)_
+### Lighter (LIT) — HM 28.3× _(fair value)_
 
 Phase: `current` — TGE float. 99.5% of post-LLP revenue used to algorithmically buy back LIT. Team/investor cliff Dec 22 2026.
 
 | # | Metric | Value | Notes |
 |---|---|---|---|
-| 1 | Token price | $2.65 | source: live |
-| 2 | Current float market cap | $662.50M | 250,000,000 LIT × $2.65 (circ source: live) |
-| 3 | + 24mo unlocks | +$572.40M | 54M Y1 + 162M Y2; cliff Dec 22 2026 unlocks 13.5M/mo across 36mo linear |
-| 4 | + 24mo emissions | +$59.02M | Staking emissions over 24mo (Category C) |
+| 1 | Token price | $2.78 | source: live |
+| 2 | Current float market cap | $695.00M | 250,000,000 LIT × $2.78 (circ source: live) |
+| 3 | + 24mo unlocks | +$600.48M | 54M Y1 + 162M Y2; cliff Dec 22 2026 unlocks 13.5M/mo across 36mo linear |
+| 4 | + 24mo emissions | +$61.91M | Staking emissions over 24mo (Category C) |
 | 5 | − 24mo buybacks | −$51.06M | 99.5% × post-LLP revenue. Proxy via DL holdersRevenue ($25.6M/yr, matches stated rate within 0.3%) until Lighter API key unlocks direct trade-level verification. (verification: proxy) |
-| 6 | **Adjusted MCap** | **$1.24B** | Lines 2 + 3 + 4 − 5 |
+| 6 | **Adjusted MCap** | **$1.31B** | Lines 2 + 3 + 4 − 5 |
 | 7 | Annual buyback (Category A) | $46.17M | last 60d annualized — verification: onchain |
 | 8 | Annual external cashflow yield to LIT (Category B) | $0 | No Category B — staking yield is LIT-denominated (Category C) (verification: governance_stated) |
 | 9 | **Total Real Capture** | **$46.17M/yr** | Lines 7 + 8 |
-| 10 | **Holder Multiple (HM)** | **26.9×** | Line 6 ÷ Line 9 |
+| 10 | **Holder Multiple (HM)** | **28.3×** | Line 6 ÷ Line 9 |
 
 **Buyback rate lens:** recent 60d annualized = **$46.17M/yr** (HM input). Lifetime annualized (327d, cumulative $36.58M) = **$40.83M/yr**. Recent rate is **+13.1%** above lifetime average.
 

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T03:46:10.224Z",
+  "updated_at": "2026-12-16T15:25:02.505Z",
   "tokens": [
     {
       "symbol": "MORPHO",
@@ -8,19 +8,19 @@
       "coingecko_id": "morpho",
       "defillama_slug": "morpho",
       "image": "https://coin-images.coingecko.com/coins/images/29837/large/Morpho-token-icon.png?1726771230",
-      "price": 1.35,
-      "price_change_24h_pct": 6.78112,
-      "volume_24h": 16191391,
-      "market_cap": 951431882,
-      "fdv": 1345591753,
-      "circulating_supply": 707073211.0650505,
+      "price": 1.32,
+      "price_change_24h_pct": 3.76268,
+      "volume_24h": 15124557,
+      "market_cap": 931629086,
+      "fdv": 1317543527,
+      "circulating_supply": 707095489.812631,
       "total_supply": 1000000000,
       "ath": 4.17,
-      "ath_change_pct": -67.73328,
-      "tvl": 8432104916,
+      "ath_change_pct": -68.4088,
+      "tvl": 8340212976,
       "tvl_change_1d": null,
       "tvl_change_7d": null,
-      "tvl_days_bd": 5354.090114857998,
+      "tvl_days_bd": 5353.953109255997,
       "fees_24h": 527605,
       "fees_7d": 3574394,
       "fees_30d": 44221571.62,
@@ -35,11 +35,11 @@
       "holders_revenue_30d": null,
       "holders_revenue_1y": null,
       "holders_revenue_annualized": null,
-      "mcap_to_fees": 1.792925652846046,
-      "fdv_to_fees": 2.5357001566316866,
+      "mcap_to_fees": 1.755608277195524,
+      "fdv_to_fees": 2.482844681779916,
       "mcap_to_revenue": null,
       "fdv_to_revenue": null,
-      "mcap_to_tvl": 0.11283444542947382,
+      "mcap_to_tvl": 0.11170327288774022,
       "tvl_history": [
         {
           "date": 1789776000,
@@ -391,22 +391,18 @@
         },
         {
           "date": 1797292800,
-          "value": 8428676564
+          "value": 8428675869
         },
         {
           "date": 1797379200,
-          "value": 8428676423
+          "value": 8383504892
         },
         {
-          "date": 1797390959,
-          "value": 8423539052
+          "date": 1797430331,
+          "value": 8331705676
         }
       ],
       "fees_history": [
-        {
-          "date": 1789603200,
-          "value": 624598.83
-        },
         {
           "date": 1789689600,
           "value": 644883
@@ -762,92 +758,96 @@
         {
           "date": 1797292800,
           "value": 527605
+        },
+        {
+          "date": 1797379200,
+          "value": 561826
         }
       ],
       "token_breakdown": [
         {
           "symbol": "CBBTC",
-          "usd": 2259649379.06059,
-          "pct": 0.2682541583000601
+          "usd": 2221545554.1283503,
+          "pct": 0.2666375457361947
         },
         {
           "symbol": "USDE",
-          "usd": 620008569.66387,
-          "pct": 0.07360428504317348
+          "usd": 619831819.25388,
+          "pct": 0.07439434890179465
         },
         {
           "symbol": "RLUSD",
-          "usd": 610890050.13917,
-          "pct": 0.07252178047290339
+          "usd": 604279565.03291,
+          "pct": 0.07252771380694426
         },
         {
           "symbol": "USDC",
-          "usd": 500705536.30279,
-          "pct": 0.059441231653790824
+          "usd": 492751012.79972005,
+          "pct": 0.05914167299778485
         },
         {
           "symbol": "WSTETH",
-          "usd": 483621573.86458,
-          "pct": 0.057413109943069
+          "usd": 474812475.92617005,
+          "pct": 0.05698862804348576
         },
         {
           "symbol": "WEETH",
-          "usd": 424385438.00794,
-          "pct": 0.05038089516124426
+          "usd": 416696443.75908005,
+          "pct": 0.05001334178110766
         },
         {
           "symbol": "WBTC",
-          "usd": 307768575.92469,
-          "pct": 0.03653673045515089
+          "usd": 301989574.46404004,
+          "pct": 0.0362458284158855
         },
         {
           "symbol": "KBTC",
-          "usd": 273069914.77455,
-          "pct": 0.032417480704625676
+          "usd": 267634305.72866,
+          "pct": 0.03212239078405924
         },
         {
           "symbol": "MGLO",
           "usd": 202889748.44872,
-          "pct": 0.0240860459158708
+          "pct": 0.02435152611697248
         },
         {
           "symbol": "USDG",
-          "usd": 188646635.09645,
-          "pct": 0.02239517545636882
+          "usd": 191739428.10953,
+          "pct": 0.02301322628157679
         },
         {
           "symbol": "SYRUPUSDG",
-          "usd": 188330326.49591,
-          "pct": 0.022357624897336427
+          "usd": 188338370.32338,
+          "pct": 0.022605019616932533
         },
         {
           "symbol": "PYUSD",
-          "usd": 166450807.00305,
-          "pct": 0.019760198880736025
+          "usd": 166477056.21318,
+          "pct": 0.01998114943336618
         },
         {
           "symbol": "WETH",
-          "usd": 161402514.46859,
-          "pct": 0.019160891095540148
-        },
-        {
-          "symbol": "CIRBTC",
-          "usd": 123398057.59368,
-          "pct": 0.01464919397779162
+          "usd": 159622160.2341,
+          "pct": 0.01915840121794372
         },
         {
           "symbol": "PST",
-          "usd": 123159768.31301,
-          "pct": 0.014620905478252533
+          "usd": 123170976.23963,
+          "pct": 0.01478340462091134
+        },
+        {
+          "symbol": "EURCV",
+          "usd": 122168841.94222,
+          "pct": 0.014663125012391537
         }
       ],
       "concentration": {
-        "top1_pct": 0.2682541583000601,
-        "top3_pct": 0.41438022381613693,
-        "top5_pct": 0.5312345654129969,
-        "hhi": 0.09828242753244083,
+        "top1_pct": 0.2666375457361947,
+        "top3_pct": 0.4135596084449336,
+        "top5_pct": 0.5296899094862042,
+        "hhi": 0.09745787922450304,
         "token_count": 617,
-        "snapshot_date": 1797390959
+        "snapshot_date": 1797430331
       },
       "va_mechanism": "fee-share",
       "va_status": "proposed",
@@ -859,7 +859,7 @@
       "accrual_annual_est": null,
       "accrual_yield_mcap": null,
       "accrual_yield_fdv": null,
-      "dilution_pct": 29.29267889349495
+      "dilution_pct": 29.290451018736896
     },
     {
       "symbol": "AAVE",
@@ -868,25 +868,25 @@
       "coingecko_id": "aave",
       "defillama_slug": "aave",
       "image": "https://coin-images.coingecko.com/coins/images/12645/large/aave-token-round.png?1720472354",
-      "price": 86.91,
-      "price_change_24h_pct": 2.30972,
-      "volume_24h": 147119722,
-      "market_cap": 1342404481,
-      "fdv": 1390488961,
-      "circulating_supply": 15446704.209388517,
+      "price": 84.45,
+      "price_change_24h_pct": -2.82055,
+      "volume_24h": 102640671,
+      "market_cap": 1304537472,
+      "fdv": 1351265415,
+      "circulating_supply": 15446705.962572474,
       "total_supply": 16000000,
       "ath": 661.69,
-      "ath_change_pct": -86.86553,
-      "tvl": 12912020837,
+      "ath_change_pct": -87.23655,
+      "tvl": 12824652781,
       "tvl_change_1d": null,
       "tvl_change_7d": null,
-      "tvl_days_bd": 30423.856604160017,
+      "tvl_days_bd": 30423.385124973018,
       "fees_24h": 4237292,
       "fees_7d": 12009814,
       "fees_30d": 85148247,
       "fees_1y": 615324501.26,
       "fees_change_1d": 53.98,
-      "revenue_24h": 806317,
+      "revenue_24h": 297360,
       "revenue_7d": 3474324,
       "revenue_30d": 20479876,
       "revenue_1y": 98502053.43,
@@ -895,11 +895,11 @@
       "holders_revenue_30d": null,
       "holders_revenue_1y": 14043272,
       "holders_revenue_annualized": 14043272,
-      "mcap_to_fees": 1.3137914640019932,
-      "fdv_to_fees": 1.3608510352929912,
-      "mcap_to_revenue": 5.462290889033378,
-      "fdv_to_revenue": 5.657948323678001,
-      "mcap_to_tvl": 0.10396548285867671,
+      "mcap_to_fees": 1.2767315808627275,
+      "fdv_to_fees": 1.3224635294018443,
+      "mcap_to_revenue": 5.308208702044876,
+      "fdv_to_revenue": 5.498346340085262,
+      "mcap_to_tvl": 0.10172107535984916,
       "tvl_history": [
         {
           "date": 1789776000,
@@ -1255,18 +1255,14 @@
         },
         {
           "date": 1797379200,
-          "value": 13262535898
+          "value": 12878424766
         },
         {
-          "date": 1797390731,
-          "value": 12912020850
+          "date": 1797432419,
+          "value": 12824652795
         }
       ],
       "fees_history": [
-        {
-          "date": 1789603200,
-          "value": 1211787
-        },
         {
           "date": 1789689600,
           "value": 1190574
@@ -1622,92 +1618,96 @@
         {
           "date": 1797292800,
           "value": 4237292
+        },
+        {
+          "date": 1797379200,
+          "value": 1715759
         }
       ],
       "token_breakdown": [
         {
           "symbol": "WEETH",
-          "usd": 2150272724.77535,
-          "pct": 0.16605439441323133
+          "usd": 2113188519.8691401,
+          "pct": 0.16430555977430913
         },
         {
           "symbol": "WSTETH",
-          "usd": 2103269472.92769,
-          "pct": 0.1624245773992843
+          "usd": 2066315180.24152,
+          "pct": 0.1606610433321678
         },
         {
           "symbol": "WBTC",
-          "usd": 1929723920.94263,
-          "pct": 0.1490225557831659
+          "usd": 1896068856.85368,
+          "pct": 0.14742397659593107
         },
         {
           "symbol": "CBBTC",
-          "usd": 1409680844.30579,
-          "pct": 0.10886232998262417
+          "usd": 1418320960.02001,
+          "pct": 0.11027791277711192
         },
         {
           "symbol": "USDE",
-          "usd": 968358679.89437,
-          "pct": 0.07478131137130772
+          "usd": 974819209.88356,
+          "pct": 0.07579457036260377
         },
         {
           "symbol": "USDT",
-          "usd": 578195558.68447,
-          "pct": 0.044651039955780715
-        },
-        {
-          "symbol": "WETH",
-          "usd": 549005564.08284,
-          "pct": 0.042396848280161714
+          "usd": 600463895.73286,
+          "pct": 0.046687531938115714
         },
         {
           "symbol": "USDC",
-          "usd": 539482184.0585401,
-          "pct": 0.04166140710356985
+          "usd": 563663866.88923,
+          "pct": 0.0438262399700722
+        },
+        {
+          "symbol": "WETH",
+          "usd": 541944955.9738901,
+          "pct": 0.04213754169157963
         },
         {
           "symbol": "SUSDE",
-          "usd": 373252675.26627994,
-          "pct": 0.0288243655050482
+          "usd": 373351349.33005995,
+          "pct": 0.029028977711826612
         },
         {
           "symbol": "RSETH",
-          "usd": 363148321.23088,
-          "pct": 0.02804405872305127
+          "usd": 350736147.09413004,
+          "pct": 0.027270590597829904
         },
         {
           "symbol": "SYRUPUSDT",
-          "usd": 163725723.66043,
-          "pct": 0.012643687276990024
+          "usd": 165203027.98313,
+          "pct": 0.01284493822200961
         },
         {
           "symbol": "OSETH",
-          "usd": 157392437.14409,
-          "pct": 0.012154600453258769
+          "usd": 154656287.33669,
+          "pct": 0.012024903421794486
         },
         {
           "symbol": "SYRUPUSDC",
-          "usd": 131728206.08847,
-          "pct": 0.010172685184130543
-        },
-        {
-          "symbol": "CBETH",
-          "usd": 100189331.87984,
-          "pct": 0.00773710173611174
+          "usd": 131721890.31697,
+          "pct": 0.010241698135100665
         },
         {
           "symbol": "GHO",
-          "usd": 99263210.06633,
-          "pct": 0.007665582158560779
+          "usd": 100002051.4544,
+          "pct": 0.007775403324551445
+        },
+        {
+          "symbol": "CBETH",
+          "usd": 98483709.55948,
+          "pct": 0.007657348540215845
         }
       ],
       "concentration": {
-        "top1_pct": 0.16605439441323133,
-        "top3_pct": 0.4775015275956815,
-        "top5_pct": 0.6611451689496134,
-        "hhi": 0.10165705950722269,
+        "top1_pct": 0.16430555977430913,
+        "top3_pct": 0.472390579702408,
+        "top5_pct": 0.6584630628421237,
+        "hhi": 0.10081800847263504,
         "token_count": 161,
-        "snapshot_date": 1797390731
+        "snapshot_date": 1797432419
       },
       "va_mechanism": "buyback",
       "va_status": "executing",
@@ -1717,9 +1717,9 @@
       "va_last_verified": "2026-04-19",
       "va_notes": "AFC/TokenLogic TWAP buybacks, $30M/yr budget (cut from $50M). AWW Framework commits 100% product rev. $42M executed over 10mo. ~21% of revenue at current budget.",
       "accrual_annual_est": 14043272,
-      "accrual_yield_mcap": 1.0461282123804234,
-      "accrual_yield_fdv": 1.0099520667823554,
-      "dilution_pct": 3.458098691321765
+      "accrual_yield_mcap": 1.0764943362240191,
+      "accrual_yield_fdv": 1.0392682180798656,
+      "dilution_pct": 3.458087733922033
     },
     {
       "symbol": "SYRUP",
@@ -1728,19 +1728,19 @@
       "coingecko_id": "syrup",
       "defillama_slug": "maple",
       "image": "https://coin-images.coingecko.com/coins/images/51232/large/_SYRUP.png?1790835983",
-      "price": 0.064902,
-      "price_change_24h_pct": 2.11085,
-      "volume_24h": 5027468,
-      "market_cap": 75834642,
-      "fdv": 82370561,
+      "price": 0.062887,
+      "price_change_24h_pct": -0.36276,
+      "volume_24h": 3850713,
+      "market_cap": 73406476,
+      "fdv": 79733120,
       "circulating_supply": 1167271959.1810675,
       "total_supply": 1267875000.0000002,
       "ath": 0.653229,
-      "ath_change_pct": -90.06449,
-      "tvl": 1607575505.9253001,
+      "ath_change_pct": -90.37287,
+      "tvl": 1552946412.76857,
       "tvl_change_1d": null,
       "tvl_change_7d": null,
-      "tvl_days_bd": 1459.2800350019995,
+      "tvl_days_bd": 1459.2254059089994,
       "fees_24h": 326107,
       "fees_7d": 1347636,
       "fees_30d": 9833200,
@@ -1755,11 +1755,11 @@
       "holders_revenue_30d": 289416,
       "holders_revenue_1y": 2920270,
       "holders_revenue_annualized": 3472992,
-      "mcap_to_fees": 0.6426751718667372,
-      "fdv_to_fees": 0.6980650669839591,
-      "mcap_to_revenue": 4.252247054168842,
-      "fdv_to_revenue": 4.61873315578499,
-      "mcap_to_tvl": 0.04717330024032093,
+      "mcap_to_fees": 0.6220972148774898,
+      "fdv_to_fees": 0.6757135689975458,
+      "mcap_to_revenue": 4.116093425059168,
+      "fdv_to_revenue": 4.470844929151124,
+      "mcap_to_tvl": 0.047269162281737734,
       "tvl_history": [
         {
           "date": 1789776000,
@@ -2118,8 +2118,8 @@
           "value": 1599982401
         },
         {
-          "date": 1797388211,
-          "value": 1607575505
+          "date": 1797429899,
+          "value": 1552946412
         }
       ],
       "fees_history": [
@@ -2487,47 +2487,47 @@
       "token_breakdown": [
         {
           "symbol": "BTC",
-          "usd": 684214657.315,
-          "pct": 0.4256189863512377
+          "usd": 506409258.80815,
+          "pct": 0.3260957716534025
         },
         {
           "symbol": "USDC",
-          "usd": 343670387.99339,
-          "pct": 0.21378180168002736
+          "usd": 468613413.05399,
+          "pct": 0.30175761970984755
         },
         {
           "symbol": "XRP",
-          "usd": 189743129.52908,
-          "pct": 0.11803061742961021
+          "usd": 187498838.30591,
+          "pct": 0.12073748119333999
         },
         {
           "symbol": "USDG",
-          "usd": 131706856.11303,
-          "pct": 0.08192887713676754
+          "usd": 132082480.48514,
+          "pct": 0.08505282564751562
         },
         {
           "symbol": "USDT",
-          "usd": 109789147.27832,
-          "pct": 0.06829486196676494
+          "usd": 111151231.68199,
+          "pct": 0.07157441542611329
         },
         {
           "symbol": "WETH",
-          "usd": 88483485.4619,
-          "pct": 0.05504157355953901
+          "usd": 87206846.98381,
+          "pct": 0.056155734844925476
         },
         {
           "symbol": "PYUSD",
-          "usd": 59967842.23457,
-          "pct": 0.037303281876053244
+          "usd": 59984343.44958,
+          "pct": 0.038626151524855774
         }
       ],
       "concentration": {
-        "top1_pct": 0.4256189863512377,
-        "top3_pct": 0.7574314054608753,
-        "top5_pct": 0.9076551445644078,
-        "hhi": 0.25658304566161405,
+        "top1_pct": 0.3260957716534025,
+        "top3_pct": 0.7485908725565898,
+        "top5_pct": 0.9052181136302188,
+        "hhi": 0.2289759789399043,
         "token_count": 7,
-        "snapshot_date": 1797388211
+        "snapshot_date": 1797429899
       },
       "va_mechanism": "none",
       "va_status": "none",
@@ -2548,19 +2548,19 @@
       "coingecko_id": "hyperliquid",
       "defillama_slug": "hyperliquid",
       "image": "https://coin-images.coingecko.com/coins/images/50882/large/hyperliquid.jpg?1729431300",
-      "price": 63.18,
-      "price_change_24h_pct": 4.34546,
-      "volume_24h": 1057083347,
-      "market_cap": 15004769397,
-      "fdv": 59988631825,
+      "price": 61.74,
+      "price_change_24h_pct": 0.73526,
+      "volume_24h": 970651971,
+      "market_cap": 14666270586,
+      "fdv": 58635323419,
       "circulating_supply": 237537813.3246051,
       "total_supply": 949669271.8646051,
       "ath": 97.96,
-      "ath_change_pct": -35.50566,
-      "tvl": 7035575487,
+      "ath_change_pct": -36.97319,
+      "tvl": 7039071691,
       "tvl_change_1d": null,
       "tvl_change_7d": null,
-      "tvl_days_bd": 3706.4149506560025,
+      "tvl_days_bd": 3706.3955975150025,
       "fees_24h": 3674513,
       "fees_7d": 20661509,
       "fees_30d": 121959549,
@@ -2575,11 +2575,11 @@
       "holders_revenue_30d": 92637276,
       "holders_revenue_1y": 724818571,
       "holders_revenue_annualized": 1111647312,
-      "mcap_to_fees": 10.252558819728007,
-      "fdv_to_fees": 40.98943209509026,
-      "mcap_to_revenue": 13.497778688462299,
-      "fdv_to_revenue": 53.96372678405757,
-      "mcap_to_tvl": 2.132699652604836,
+      "mcap_to_fees": 10.021267096519027,
+      "fdv_to_fees": 40.064734509499814,
+      "mcap_to_revenue": 13.1932767053729,
+      "fdv_to_revenue": 52.746336707734514,
+      "mcap_to_tvl": 2.0835518133381092,
       "tvl_history": [
         {
           "date": 1789776000,
@@ -2935,11 +2935,11 @@
         },
         {
           "date": 1797379200,
-          "value": 7056047297
+          "value": 7033197953
         },
         {
-          "date": 1797389207,
-          "value": 7035575488
+          "date": 1797432443,
+          "value": 7039071691
         }
       ],
       "fees_history": [
@@ -3307,37 +3307,37 @@
       "token_breakdown": [
         {
           "symbol": "USDC",
-          "usd": 5831242386.313979,
-          "pct": 0.8291253240028726
+          "usd": 5809859715.00144,
+          "pct": 0.8253228879246892
         },
         {
           "symbol": "HYPE",
-          "usd": 1014629729.00535,
-          "pct": 0.14426688981047114
+          "usd": 1044799020.61269,
+          "pct": 0.1484195122244425
         },
         {
           "symbol": "UBTC",
-          "usd": 184932055.98225,
-          "pct": 0.026294885493813935
+          "usd": 182644030.58549,
+          "pct": 0.02594560044122933
         },
         {
           "symbol": "USDT0",
-          "usd": 2077614.88663,
-          "pct": 0.0002954092802030092
+          "usd": 2073355.50018,
+          "pct": 0.00029453168114966646
         },
         {
           "symbol": "USDH",
-          "usd": 123017.18911,
-          "pct": 0.000017491412639292655
+          "usd": 122964.05873,
+          "pct": 0.000017467728489199768
         }
       ],
       "concentration": {
-        "top1_pct": 0.8291253240028726,
-        "top3_pct": 0.9996870993071577,
+        "top1_pct": 0.8253228879246892,
+        "top3_pct": 0.9996880005903611,
         "top5_pct": 1,
-        "hhi": 0.7089532469741803,
+        "hhi": 0.7038594821775791,
         "token_count": 5,
-        "snapshot_date": 1797389207
+        "snapshot_date": 1797432443
       },
       "va_mechanism": "buyback",
       "va_status": "executing",
@@ -3347,8 +3347,8 @@
       "va_last_verified": "2026-04-19",
       "va_notes": "97% of all protocol fees to AF address 0xfefe...fefe which buys back HYPE. Tokens accumulate in AF (not burned — protocol-owned treasury). L1-embedded, daily, automatic. Hyperliquid L1 not on Dune — using DeFi Llama revenue as proxy.",
       "accrual_annual_est": 1111647312,
-      "accrual_yield_mcap": 7.408626434620573,
-      "accrual_yield_fdv": 1.8530966254454995,
+      "accrual_yield_mcap": 7.579618182287913,
+      "accrual_yield_fdv": 1.8958662580511758,
       "dilution_pct": 74.9873118608737
     },
     {
@@ -3358,38 +3358,38 @@
       "coingecko_id": "uniswap",
       "defillama_slug": "uniswap",
       "image": "https://coin-images.coingecko.com/coins/images/12504/large/uniswap-logo.png?1720676669",
-      "price": 3.86,
-      "price_change_24h_pct": 2.45605,
-      "volume_24h": 238035083,
-      "market_cap": 2340634140,
-      "fdv": 3415630991,
-      "circulating_supply": 605867895.875979,
-      "total_supply": 884128418.7861971,
+      "price": 3.74,
+      "price_change_24h_pct": -2.14358,
+      "volume_24h": 154202620,
+      "market_cap": 2268066010,
+      "fdv": 3309951769,
+      "circulating_supply": 605793785.383995,
+      "total_supply": 884078418.7861971,
       "ath": 44.92,
-      "ath_change_pct": -91.40306,
-      "tvl": 2447691059,
+      "ath_change_pct": -91.66465,
+      "tvl": 2431631795,
       "tvl_change_1d": null,
       "tvl_change_7d": null,
-      "tvl_days_bd": 11116.243677800045,
+      "tvl_days_bd": 11116.191252999044,
       "fees_24h": 1401093,
       "fees_7d": 8033259.890000001,
       "fees_30d": 53029947.88,
       "fees_1y": 904809501.5599998,
       "fees_change_1d": 11.48,
-      "revenue_24h": 168223,
+      "revenue_24h": 153442,
       "revenue_7d": 978635,
       "revenue_30d": 6816923,
       "revenue_1y": 71547419,
-      "holders_revenue_24h": 168223,
+      "holders_revenue_24h": 153442,
       "holders_revenue_7d": 978635,
       "holders_revenue_30d": 6816923,
       "holders_revenue_1y": 71547419,
       "holders_revenue_annualized": 81803076,
-      "mcap_to_fees": 3.678163995962803,
-      "fdv_to_fees": 5.367456075211716,
-      "mcap_to_revenue": 28.61303332896675,
-      "fdv_to_revenue": 41.75430996017803,
-      "mcap_to_tvl": 0.9562620786612923,
+      "mcap_to_fees": 3.564127599390228,
+      "fdv_to_fees": 5.201387614174161,
+      "mcap_to_revenue": 27.72592573413743,
+      "fdv_to_revenue": 40.46243651033367,
+      "mcap_to_tvl": 0.9327341477700986,
       "tvl_history": [
         {
           "date": 1789776000,
@@ -3745,18 +3745,14 @@
         },
         {
           "date": 1797379200,
-          "value": 2484028593
+          "value": 2447663055
         },
         {
-          "date": 1797390887,
-          "value": 2447691095
+          "date": 1797429551,
+          "value": 2431631832
         }
       ],
       "fees_history": [
-        {
-          "date": 1789603200,
-          "value": 6919498.41
-        },
         {
           "date": 1789689600,
           "value": 5570457
@@ -4112,6 +4108,10 @@
         {
           "date": 1797292800,
           "value": 1401093
+        },
+        {
+          "date": 1797379200,
+          "value": 1331984
         }
       ],
       "token_breakdown": null,
@@ -4124,9 +4124,9 @@
       "va_last_verified": "2026-04-19",
       "va_notes": "17% of LP fees → TokenJar → Firepit burn. Active since Dec 2025. DL revenue_1y = protocol's share of fees. 100% of that goes to Firepit.",
       "accrual_annual_est": 81803076,
-      "accrual_yield_mcap": 3.494910827883592,
-      "accrual_yield_fdv": 2.394962342698805,
-      "dilution_pct": 31.47286265181213
+      "accrual_yield_mcap": 3.6067325924081017,
+      "accrual_yield_fdv": 2.4714280360862864,
+      "dilution_pct": 31.477369822495525
     },
     {
       "symbol": "SKY",
@@ -4135,19 +4135,19 @@
       "coingecko_id": "sky",
       "defillama_slug": "sky-lending",
       "image": "https://coin-images.coingecko.com/coins/images/39925/large/sky.jpg?1724827980",
-      "price": 0.04218061,
-      "price_change_24h_pct": 1.65794,
-      "volume_24h": 11795593,
-      "market_cap": 980633425,
-      "fdv": 988932413,
-      "circulating_supply": 23247917248.705296,
+      "price": 0.04134924,
+      "price_change_24h_pct": -2.3016,
+      "volume_24h": 8054247,
+      "market_cap": 961219411,
+      "fdv": 969419045,
+      "circulating_supply": 23246359807.495975,
       "total_supply": 23444661704.60597,
       "ath": 0.10087,
-      "ath_change_pct": -58.18329,
-      "tvl": 4105604811.20769,
+      "ath_change_pct": -59.00748,
+      "tvl": 4213503431.21502,
       "tvl_change_1d": null,
       "tvl_change_7d": null,
-      "tvl_days_bd": 17118.442033463,
+      "tvl_days_bd": 17122.628681221002,
       "fees_24h": 947627,
       "fees_7d": 6291072,
       "fees_30d": 26909329,
@@ -4162,16 +4162,12 @@
       "holders_revenue_30d": 11961334,
       "holders_revenue_1y": 57613548,
       "holders_revenue_annualized": 143536008,
-      "mcap_to_fees": 3.0368446602043973,
-      "fdv_to_fees": 3.062545127627176,
-      "mcap_to_revenue": 5.504731196173805,
-      "fdv_to_revenue": 5.551317103787826,
-      "mcap_to_tvl": 0.2388523664827693,
+      "mcap_to_fees": 2.976722964118999,
+      "fdv_to_fees": 3.0021157501425124,
+      "mcap_to_revenue": 5.395751708238489,
+      "fdv_to_revenue": 5.441779897698793,
+      "mcap_to_tvl": 0.22812830858970476,
       "tvl_history": [
-        {
-          "date": 1789689600,
-          "value": 5627568737
-        },
         {
           "date": 1789776000,
           "value": 5756996559
@@ -4525,8 +4521,12 @@
           "value": 3871921989
         },
         {
-          "date": 1797387959,
-          "value": 4105604811
+          "date": 1797379200,
+          "value": 4078749138
+        },
+        {
+          "date": 1797432155,
+          "value": 4213503431
         }
       ],
       "fees_history": [
@@ -4894,87 +4894,87 @@
       "token_breakdown": [
         {
           "symbol": "USDC",
-          "usd": 3332322534.49924,
-          "pct": 0.8116520434218354
+          "usd": 3466556447.16651,
+          "pct": 0.8227254359128129
         },
         {
           "symbol": "WETH",
-          "usd": 735920729.14388,
-          "pct": 0.17924782412932827
+          "usd": 710709976.95561,
+          "pct": 0.1686743558081469
         },
         {
           "symbol": "WSTETH",
-          "usd": 22999346.08166,
-          "pct": 0.005601938603266249
+          "usd": 22230372.11765,
+          "pct": 0.005275982915537718
         },
         {
           "symbol": "WBTC",
-          "usd": 14064254.39658,
-          "pct": 0.003425623030786275
+          "usd": 13714201.72082,
+          "pct": 0.003254821538584894
         },
         {
           "symbol": "RETH",
-          "usd": 148312.17738,
-          "pct": 0.00003612431887626638
+          "usd": 144531.81852,
+          "pct": 0.000034302053120275334
         },
         {
           "symbol": "UNI",
-          "usd": 47753.19207,
-          "pct": 0.000011631219824090447
+          "usd": 47166.42239,
+          "pct": 0.000011194110354954412
         },
         {
           "symbol": "LINK",
-          "usd": 22938.33479,
-          "pct": 0.000005587078115112726
+          "usd": 22563.43042,
+          "pct": 0.000005355028372076947
         },
         {
           "symbol": "COMP",
-          "usd": 20738.70244,
-          "pct": 0.000005051314822943122
+          "usd": 20655.12611,
+          "pct": 0.000004902126329595469
         },
         {
           "symbol": "DAI",
-          "usd": 20325.32205,
-          "pct": 0.000004950627979223645
+          "usd": 20161.92826,
+          "pct": 0.000004785074603389143
         },
         {
           "symbol": "RENBTC",
-          "usd": 9905.164,
-          "pct": 0.0000024125955749468086
+          "usd": 9693.10973,
+          "pct": 0.0000023004869672563347
         },
         {
           "symbol": "AAVE",
-          "usd": 6618.74221,
-          "pct": 0.0000016121235516705894
+          "usd": 6520.13897,
+          "pct": 0.0000015474388656472107
         },
         {
           "symbol": "BAT",
-          "usd": 5637.86853,
-          "pct": 0.0000013732126664040968
+          "usd": 5607.28199,
+          "pct": 0.0000013307885187560096
         },
         {
           "symbol": "YFI",
-          "usd": 4530.70336,
-          "pct": 0.0000011035410294804447
+          "usd": 4456.43761,
+          "pct": 0.0000010576561008554648
         },
         {
           "symbol": "GUSD",
-          "usd": 3515.14367,
-          "pct": 8.561816910395714e-7
+          "usd": 3514.76752,
+          "pct": 8.341674754460731e-7
         },
         {
-          "symbol": "ZRX",
-          "usd": 1543.50443,
-          "pct": 3.759505605085182e-7
+          "symbol": "BAL",
+          "usd": 1540.14475,
+          "pct": 3.655259275666185e-7
         }
       ],
       "concentration": {
-        "top1_pct": 0.8116520434218354,
-        "top3_pct": 0.9965018061544298,
-        "top5_pct": 0.9999635535040924,
-        "hhi": 0.6909519401894617,
+        "top1_pct": 0.8227254359128129,
+        "top3_pct": 0.9966757746364975,
+        "top5_pct": 0.9999648982282027,
+        "hhi": 0.7053666124534773,
         "token_count": 23,
-        "snapshot_date": 1797387959
+        "snapshot_date": 1797432155
       },
       "va_mechanism": "buyback",
       "va_status": "paused",
@@ -4984,9 +4984,9 @@
       "va_last_verified": "2026-04-19",
       "va_notes": "$20.6M executed Q1 2026, then paused in Q2. Margin-dependent. ~30% of revenue when active. Watch for resumption.",
       "accrual_annual_est": 143536008,
-      "accrual_yield_mcap": 14.63707072803479,
-      "accrual_yield_fdv": 14.514238396188558,
-      "dilution_pct": 0.839186584901841
+      "accrual_yield_mcap": 14.93269968931162,
+      "accrual_yield_fdv": 14.806394483409392,
+      "dilution_pct": 0.8458296375035146
     },
     {
       "symbol": "ENA",
@@ -4995,25 +4995,25 @@
       "coingecko_id": "ethena",
       "defillama_slug": "ethena",
       "image": "https://coin-images.coingecko.com/coins/images/36530/large/ethena.png?1711701436",
-      "price": 0.096965,
-      "price_change_24h_pct": -2.90343,
-      "volume_24h": 301765577,
-      "market_cap": 1319077576,
-      "fdv": 1455533877,
+      "price": 0.099995,
+      "price_change_24h_pct": 0.52437,
+      "volume_24h": 258329770,
+      "market_cap": 1359313379,
+      "fdv": 1499932004,
       "circulating_supply": 13593750000,
       "total_supply": 15000000000,
       "ath": 1.52,
-      "ath_change_pct": -93.61108,
-      "tvl": 5062475559.19513,
+      "ath_change_pct": -93.41139,
+      "tvl": 5068715779.11308,
       "tvl_change_1d": null,
       "tvl_change_7d": null,
-      "tvl_days_bd": 5642.965508167408,
+      "tvl_days_bd": 5642.971748107327,
       "fees_24h": 70578,
       "fees_7d": 4427299.25,
       "fees_30d": 19191640.25,
       "fees_1y": 226106217.17,
       "fees_change_1d": 313.27,
-      "revenue_24h": 579,
+      "revenue_24h": 211,
       "revenue_7d": 60161.45,
       "revenue_30d": 415940.45,
       "revenue_1y": 4148852.37,
@@ -5022,11 +5022,11 @@
       "holders_revenue_30d": null,
       "holders_revenue_1y": null,
       "holders_revenue_annualized": null,
-      "mcap_to_fees": 5.727656932988483,
-      "fdv_to_fees": 6.320173167585298,
-      "mcap_to_revenue": 264.27612734787715,
-      "fdv_to_revenue": 291.6150370804282,
-      "mcap_to_tvl": 0.26055979146489283,
+      "mcap_to_fees": 5.902367564266252,
+      "fdv_to_fees": 6.512957310497036,
+      "mcap_to_revenue": 272.33733799313495,
+      "fdv_to_revenue": 300.5101659784872,
+      "mcap_to_tvl": 0.26817707645029004,
       "tvl_history": [
         {
           "date": 1789776000,
@@ -5382,18 +5382,14 @@
         },
         {
           "date": 1797379200,
-          "value": 5070009701.63912
+          "value": 5070009420.63912
         },
         {
-          "date": 1797391019,
-          "value": 5062475559.19513
+          "date": 1797432707,
+          "value": 5068715780.11308
         }
       ],
       "fees_history": [
-        {
-          "date": 1789603200,
-          "value": 4146396
-        },
         {
           "date": 1789689600,
           "value": 5591
@@ -5749,47 +5745,51 @@
         {
           "date": 1797292800,
           "value": 70578
+        },
+        {
+          "date": 1797379200,
+          "value": 196
         }
       ],
       "token_breakdown": [
         {
           "symbol": "USDE",
-          "usd": 4679397783.64952,
-          "pct": 0.9243299502103629
+          "usd": 4716601475.85763,
+          "pct": 0.9305318503659729
         },
         {
           "symbol": "USDTB",
-          "usd": 350345382.79872,
-          "pct": 0.06920436030685313
-        },
-        {
-          "symbol": "USDC",
-          "usd": 30999190.43565,
-          "pct": 0.006123326435736078
+          "usd": 350380537.52306,
+          "pct": 0.0691260967419921
         },
         {
           "symbol": "USDT",
-          "usd": 1580540.1268900002,
-          "pct": 0.00031220696430178435
+          "usd": 1581459.20068,
+          "pct": 0.0003120039214293527
         },
         {
           "symbol": "AVAX",
-          "usd": 102682.65847,
-          "pct": 0.000020283092179656342
+          "usd": 102316.37488,
+          "pct": 0.000020185857577147317
         },
         {
           "symbol": "AVALANCHEUSDC",
-          "usd": 49981.77346,
-          "pct": 0.000009872990566250976
+          "usd": 49978.30484,
+          "pct": 0.000009860151365123232
+        },
+        {
+          "symbol": "USDC",
+          "usd": 15.01183,
+          "pct": 2.9616633965750547e-9
         }
       ],
       "concentration": {
-        "top1_pct": 0.9243299502103629,
-        "top3_pct": 0.9996576369529522,
-        "top5_pct": 0.9999901270094337,
-        "hhi": 0.8592126934500794,
+        "top1_pct": 0.9305318503659729,
+        "top3_pct": 0.9999699510293942,
+        "top5_pct": 0.9999999970383365,
+        "hhi": 0.8706680396474429,
         "token_count": 6,
-        "snapshot_date": 1797391019
+        "snapshot_date": 1797432707
       },
       "va_mechanism": "none",
       "va_status": "none",
@@ -5810,38 +5810,38 @@
       "coingecko_id": "meteora",
       "defillama_slug": "meteora",
       "image": "https://coin-images.coingecko.com/coins/images/69110/large/meteora.png?1757517561",
-      "price": 0.149377,
-      "price_change_24h_pct": -1.63364,
-      "volume_24h": 6780508,
-      "market_cap": 85490351,
-      "fdv": 148893123,
-      "circulating_supply": 572865061.62432,
-      "total_supply": 997722747.60653,
+      "price": 0.142572,
+      "price_change_24h_pct": -5.15108,
+      "volume_24h": 4858260,
+      "market_cap": 81686265,
+      "fdv": 142247377,
+      "circulating_supply": 572947252.936871,
+      "total_supply": 997722745.471791,
       "ath": 0.686913,
-      "ath_change_pct": -78.25385,
-      "tvl": 180692162,
+      "ath_change_pct": -79.24451,
+      "tvl": 180256722,
       "tvl_change_1d": null,
       "tvl_change_7d": null,
-      "tvl_days_bd": 558.2691865639998,
-      "fees_24h": 95824,
-      "fees_7d": 2061372,
-      "fees_30d": 12769464,
-      "fees_1y": 409484850,
-      "fees_change_1d": -74.65,
-      "revenue_24h": 47227,
-      "revenue_7d": 260074,
-      "revenue_30d": 1513429,
-      "revenue_1y": 50430512,
-      "holders_revenue_24h": 214,
-      "holders_revenue_7d": 4091,
-      "holders_revenue_30d": 358507,
-      "holders_revenue_1y": 4178718,
-      "holders_revenue_annualized": 4302084,
-      "mcap_to_fees": 0.5579087670920774,
-      "fdv_to_fees": 0.9716743200810934,
-      "mcap_to_revenue": 4.707320869804046,
-      "fdv_to_revenue": 8.198442246051847,
-      "mcap_to_tvl": 0.47312705794067594,
+      "tvl_days_bd": 558.2682601369997,
+      "fees_24h": 368839,
+      "fees_7d": 2334387,
+      "fees_30d": 13042479,
+      "fees_1y": 409757865,
+      "fees_change_1d": -2.44,
+      "revenue_24h": 46778,
+      "revenue_7d": 287148,
+      "revenue_30d": 1540503,
+      "revenue_1y": 50457586,
+      "holders_revenue_24h": 4279,
+      "holders_revenue_7d": 8370,
+      "holders_revenue_30d": 362786,
+      "holders_revenue_1y": 4182997,
+      "holders_revenue_annualized": 4353432,
+      "mcap_to_fees": 0.5219244554658665,
+      "fdv_to_fees": 0.9088723150969484,
+      "mcap_to_revenue": 4.418809148700133,
+      "fdv_to_revenue": 7.694855565573929,
+      "mcap_to_tvl": 0.4531662625042078,
       "tvl_history": [
         {
           "date": 1789776000,
@@ -6197,18 +6197,14 @@
         },
         {
           "date": 1797379200,
-          "value": 180892213
+          "value": 180401226
         },
         {
-          "date": 1797390803,
-          "value": 180692162
+          "date": 1797432131,
+          "value": 180256722
         }
       ],
       "fees_history": [
-        {
-          "date": 1789603200,
-          "value": 1945770
-        },
         {
           "date": 1789689600,
           "value": 2171879
@@ -6563,7 +6559,11 @@
         },
         {
           "date": 1797292800,
-          "value": 95824
+          "value": 368839
+        },
+        {
+          "date": 1797379200,
+          "value": 75589
         }
       ],
       "token_breakdown": null,
@@ -6578,7 +6578,7 @@
       "accrual_annual_est": null,
       "accrual_yield_mcap": null,
       "accrual_yield_fdv": null,
-      "dilution_pct": 42.58274024536526
+      "dilution_pct": 42.57450223148489
     },
     {
       "symbol": "RAY",
@@ -6587,38 +6587,38 @@
       "coingecko_id": "raydium",
       "defillama_slug": "raydium",
       "image": "https://coin-images.coingecko.com/coins/images/13928/large/PSigc4ie_400x400.jpg?1696513668",
-      "price": 1.072,
-      "price_change_24h_pct": 3.59163,
-      "volume_24h": 16464167,
-      "market_cap": 289415251,
-      "fdv": 594711362,
+      "price": 1.062,
+      "price_change_24h_pct": 0.40809,
+      "volume_24h": 12894344,
+      "market_cap": 286837945,
+      "fdv": 589415328,
       "circulating_supply": 270088442.858644,
-      "total_supply": 554997241.664767,
+      "total_supply": 554997241.571497,
       "ath": 16.83,
-      "ath_change_pct": -93.63307,
-      "tvl": 627911148,
+      "ath_change_pct": -93.69081,
+      "tvl": 628912523,
       "tvl_change_1d": null,
       "tvl_change_7d": null,
-      "tvl_days_bd": 1833.3132093560007,
-      "fees_24h": 252588,
-      "fees_7d": 1506935,
-      "fees_30d": 8379161,
-      "fees_1y": 159684418,
-      "fees_change_1d": 35.58,
-      "revenue_24h": 39644,
-      "revenue_7d": 233226,
-      "revenue_30d": 1318340,
-      "revenue_1y": 27659363,
-      "holders_revenue_24h": 24909,
+      "tvl_days_bd": 1833.3114681420006,
+      "fees_24h": 253513,
+      "fees_7d": 1507860,
+      "fees_30d": 8380086,
+      "fees_1y": 159685343,
+      "fees_change_1d": 36.08,
+      "revenue_24h": 34262,
+      "revenue_7d": 234151,
+      "revenue_30d": 1319265,
+      "revenue_1y": 27660288,
+      "holders_revenue_24h": 20919,
       "holders_revenue_7d": 153430,
       "holders_revenue_30d": 871245,
       "holders_revenue_1y": 16501812,
       "holders_revenue_annualized": 10454940,
-      "mcap_to_fees": 2.878323686981708,
-      "fdv_to_fees": 5.91458741115807,
-      "mcap_to_revenue": 18.294171141991697,
-      "fdv_to_revenue": 37.59218423674216,
-      "mcap_to_tvl": 0.4609175229996076,
+      "mcap_to_fees": 2.852376703930405,
+      "fdv_to_fees": 5.861269681480596,
+      "mcap_to_revenue": 18.118544858942922,
+      "fdv_to_revenue": 37.231294698184215,
+      "mcap_to_tvl": 0.4560855993640311,
       "tvl_history": [
         {
           "date": 1789776000,
@@ -6974,11 +6974,11 @@
         },
         {
           "date": 1797379200,
-          "value": 630653737
+          "value": 627911148
         },
         {
-          "date": 1797385247,
-          "value": 627911148
+          "date": 1797429479,
+          "value": 628912523
         }
       ],
       "fees_history": [
@@ -7336,11 +7336,11 @@
         },
         {
           "date": 1797292800,
-          "value": 252588
+          "value": 253513
         },
         {
           "date": 1797379200,
-          "value": 185555
+          "value": 159861
         }
       ],
       "token_breakdown": null,
@@ -7353,9 +7353,9 @@
       "va_last_verified": "2026-04-16",
       "va_notes": "12% of all trading fees → automatic RAY buyback & burn. 71M RAY burned to date. Note: uses fees_1y as base (not revenue_1y).",
       "accrual_annual_est": 10454940,
-      "accrual_yield_mcap": 3.61243575239233,
-      "accrual_yield_fdv": 1.7579855822562878,
-      "dilution_pct": 51.335173838254036
+      "accrual_yield_mcap": 3.6448943322334846,
+      "accrual_yield_fdv": 1.7737814921569193,
+      "dilution_pct": 51.33517383007566
     },
     {
       "symbol": "JTO",
@@ -7364,38 +7364,38 @@
       "coingecko_id": "jito-governance-token",
       "defillama_slug": "jito",
       "image": "https://coin-images.coingecko.com/coins/images/33228/large/jto.png?1701137022",
-      "price": 0.152246,
-      "price_change_24h_pct": 1.40649,
-      "volume_24h": 15173889,
-      "market_cap": 84073329,
-      "fdv": 152223214,
+      "price": 0.146683,
+      "price_change_24h_pct": -1.4866,
+      "volume_24h": 10200007,
+      "market_cap": 81013234,
+      "fdv": 146682604,
       "circulating_supply": 552302945,
       "total_supply": 1000000000,
       "ath": 6.01,
-      "ath_change_pct": -97.46828,
-      "tvl": 551690910.91468,
+      "ath_change_pct": -97.5608,
+      "tvl": 547189211.40975,
       "tvl_change_1d": null,
       "tvl_change_7d": null,
-      "tvl_days_bd": 2025.7341080359433,
-      "fees_24h": 165604,
-      "fees_7d": 1149370,
-      "fees_30d": 5977674,
-      "fees_1y": 118504070,
-      "fees_change_1d": -7.38,
-      "revenue_24h": 8331,
-      "revenue_7d": 44043,
-      "revenue_30d": 283822,
-      "revenue_1y": 6408705,
-      "holders_revenue_24h": 27,
-      "holders_revenue_7d": 543,
-      "holders_revenue_30d": 7079,
-      "holders_revenue_1y": 336634.67,
-      "holders_revenue_annualized": 84948,
-      "mcap_to_fees": 1.1720463093169684,
-      "fdv_to_fees": 2.122107668188886,
-      "mcap_to_revenue": 24.684875555806105,
-      "fdv_to_revenue": 44.694448750742836,
-      "mcap_to_tvl": 0.15239208646850824,
+      "tvl_days_bd": 2025.7216986893623,
+      "fees_24h": 174699,
+      "fees_7d": 1158465,
+      "fees_30d": 5986769,
+      "fees_1y": 118513165,
+      "fees_change_1d": -2.3,
+      "revenue_24h": 9095,
+      "revenue_7d": 53138,
+      "revenue_30d": 292917,
+      "revenue_1y": 6417800,
+      "holders_revenue_24h": 75,
+      "holders_revenue_7d": 618,
+      "holders_revenue_30d": 7154,
+      "holders_revenue_1y": 336709.67,
+      "holders_revenue_annualized": 85848,
+      "mcap_to_fees": 1.1276705069685056,
+      "fdv_to_fees": 2.0417608117723156,
+      "mcap_to_revenue": 23.047835507441814,
+      "fdv_to_revenue": 41.73042306637489,
+      "mcap_to_tvl": 0.14805341975087866,
       "tvl_history": [
         {
           "date": 1789776000,
@@ -7751,18 +7751,14 @@
         },
         {
           "date": 1797379200,
-          "value": 557256835.57988
+          "value": 549349188.50392
         },
         {
-          "date": 1797390743,
-          "value": 551690910.91468
+          "date": 1797432143,
+          "value": 547189211.40975
         }
       ],
       "fees_history": [
-        {
-          "date": 1789603200,
-          "value": 188977
-        },
         {
           "date": 1789689600,
           "value": 468687
@@ -8117,53 +8113,57 @@
         },
         {
           "date": 1797292800,
-          "value": 165604
+          "value": 174699
+        },
+        {
+          "date": 1797379200,
+          "value": 91439
         }
       ],
       "token_breakdown": [
         {
           "symbol": "SOL",
-          "usd": 550907487.70544,
-          "pct": 0.9985799573819596
+          "usd": 546420163.06814,
+          "pct": 0.9985945470334228
         },
         {
           "symbol": "JTO",
-          "usd": 653242.57154,
-          "pct": 0.0011840734675170645
+          "usd": 639313.56297,
+          "pct": 0.0011683592242307842
         },
         {
           "symbol": "KYROS",
-          "usd": 65166.31612,
-          "pct": 0.00011812106138706658
+          "usd": 66318.74813,
+          "pct": 0.00012119893211269093
         },
         {
           "symbol": "BNSOL",
-          "usd": 52355.10253,
-          "pct": 0.00009489933830975459
+          "usd": 51222.65626,
+          "pct": 0.00009361050100822286
         },
         {
           "symbol": "PIPE",
-          "usd": 7128.01199,
-          "pct": 0.00001292029981084247
+          "usd": 6762.60925,
+          "pct": 0.00001235881319395173
         },
         {
           "symbol": "BBSOL",
-          "usd": 5532.26456,
-          "pct": 0.000010027833405496066
+          "usd": 5430.78779,
+          "pct": 0.000009924880961088201
         },
         {
           "symbol": "NOMU",
-          "usd": 0.34073,
-          "pct": 6.176103183783161e-10
+          "usd": 0.33656,
+          "pct": 6.150706058547439e-10
         }
       ],
       "concentration": {
-        "top1_pct": 0.9985799573819596,
-        "top3_pct": 0.9998821519108638,
-        "top5_pct": 0.9999899715489843,
-        "hhi": 0.9971633565408938,
+        "top1_pct": 0.9985945470334228,
+        "top3_pct": 0.9998841051897663,
+        "top5_pct": 0.9999900745039684,
+        "hhi": 0.9971924581315142,
         "token_count": 7,
-        "snapshot_date": 1797390743
+        "snapshot_date": 1797432143
       },
       "va_mechanism": "buyback",
       "va_status": "executing",
@@ -8172,9 +8172,9 @@
       "va_tracking_source": "dune",
       "va_last_verified": "2026-04-16",
       "va_notes": "CSD sub-DAO committed to 100% of network revenue. $3.2M executed via TWAP as of Oct 2025. 4/6 multisig. JIP-24 routes all Block Engine + BAM fees to DAO.",
-      "accrual_annual_est": 6408705,
-      "accrual_yield_mcap": 7.622756320259424,
-      "accrual_yield_fdv": 4.210070745188707,
+      "accrual_annual_est": 6417800,
+      "accrual_yield_mcap": 7.921915572460668,
+      "accrual_yield_fdv": 4.375297291558854,
       "dilution_pct": 44.7697055
     },
     {
@@ -8184,19 +8184,19 @@
       "coingecko_id": "aerodrome-finance",
       "defillama_slug": "aerodrome",
       "image": "https://coin-images.coingecko.com/coins/images/31745/large/token.png?1696530564",
-      "price": 0.323136,
-      "price_change_24h_pct": 2.05274,
-      "volume_24h": 4989494,
-      "market_cap": 54175871,
-      "fdv": 866660568,
-      "circulating_supply": 167659563.54748726,
-      "total_supply": 2682078407.4636993,
+      "price": 0.318287,
+      "price_change_24h_pct": -0.39027,
+      "volume_24h": 3296776,
+      "market_cap": 53359960,
+      "fdv": 853670647,
+      "circulating_supply": 167647453.16314936,
+      "total_supply": 2682080540.663719,
       "ath": 2.32,
-      "ath_change_pct": -86.05329,
-      "tvl": 236744114,
+      "ath_change_pct": -86.2626,
+      "tvl": 230853524,
       "tvl_change_1d": null,
       "tvl_change_7d": null,
-      "tvl_days_bd": 723.0653310509992,
+      "tvl_days_bd": 723.0606228029992,
       "fees_24h": 322381.89,
       "fees_7d": 1904084.7899999996,
       "fees_30d": 10592711.010000002,
@@ -8211,11 +8211,11 @@
       "holders_revenue_30d": null,
       "holders_revenue_1y": null,
       "holders_revenue_annualized": null,
-      "mcap_to_fees": 0.4262040107017576,
-      "fdv_to_fees": 6.818057618282932,
+      "mcap_to_fees": 0.41978520221456816,
+      "fdv_to_fees": 6.715865326277161,
       "mcap_to_revenue": null,
       "fdv_to_revenue": null,
-      "mcap_to_tvl": 0.22883724576992018,
+      "mcap_to_tvl": 0.23114206391755146,
       "tvl_history": [
         {
           "date": 1789776000,
@@ -8571,18 +8571,14 @@
         },
         {
           "date": 1797379200,
-          "value": 231064152
+          "value": 232246492
         },
         {
-          "date": 1797391091,
-          "value": 236744125
+          "date": 1797432551,
+          "value": 230853537
         }
       ],
       "fees_history": [
-        {
-          "date": 1789603200,
-          "value": 375687.91000000003
-        },
         {
           "date": 1789689600,
           "value": 442491.9
@@ -8938,92 +8934,96 @@
         {
           "date": 1797292800,
           "value": 322381.89
+        },
+        {
+          "date": 1797379200,
+          "value": 317520.06
         }
       ],
       "token_breakdown": [
         {
           "symbol": "USDC",
-          "usd": 64649393.41642,
-          "pct": 0.2732771690849388
+          "usd": 65085688.28008,
+          "pct": 0.2816565839180619
         },
         {
           "symbol": "WETH",
-          "usd": 52783855.175519995,
-          "pct": 0.22312077118564053
+          "usd": 52421051.63332,
+          "pct": 0.2268507058709575
         },
         {
           "symbol": "CBBTC",
-          "usd": 18168656.142890003,
-          "pct": 0.07680008511179018
-        },
-        {
-          "symbol": "AERO",
-          "usd": 7690016.949380001,
-          "pct": 0.032506199224570174
+          "usd": 18357296.40994,
+          "pct": 0.07944071167451204
         },
         {
           "symbol": "DIEM",
-          "usd": 7190234.861179999,
-          "pct": 0.0303935879995441
+          "usd": 7419455.915199999,
+          "pct": 0.032107498020351594
+        },
+        {
+          "symbol": "AERO",
+          "usd": 6753106.767170001,
+          "pct": 0.029223889815684554
         },
         {
           "symbol": "VVV",
-          "usd": 6575538.767279999,
-          "pct": 0.02779522783695831
-        },
-        {
-          "symbol": "USDT",
-          "usd": 5209365.4787,
-          "pct": 0.022020324948422012
-        },
-        {
-          "symbol": "NVDAC",
-          "usd": 4161345.93755,
-          "pct": 0.017590278536286193
+          "usd": 4461533.56003,
+          "pct": 0.019307167747021247
         },
         {
           "symbol": "UTY",
-          "usd": 4032012.89362,
-          "pct": 0.01704357939115003
+          "usd": 4032118.05436,
+          "pct": 0.017448883574193712
+        },
+        {
+          "symbol": "NVDAC",
+          "usd": 3934320.93265,
+          "pct": 0.0170256691326513
+        },
+        {
+          "symbol": "USDT",
+          "usd": 3751993.91419,
+          "pct": 0.016236653812502548
         },
         {
           "symbol": "APXUSD",
-          "usd": 3380334.73319,
-          "pct": 0.014288893640431769
+          "usd": 3365892.50807,
+          "pct": 0.014565810252767118
         },
         {
           "symbol": "BTCUSD",
-          "usd": 2759729.13377,
-          "pct": 0.011665553615640695
+          "usd": 2765411.13265,
+          "pct": 0.011967243081142387
         },
         {
           "symbol": "USDG",
-          "usd": 2373011.9841500004,
-          "pct": 0.010030875201814947
+          "usd": 2115953.96871,
+          "pct": 0.009156734488081407
         },
         {
           "symbol": "USDT0",
-          "usd": 2296522.78076,
-          "pct": 0.009707550389881407
-        },
-        {
-          "symbol": "GOOGLC",
-          "usd": 1623491.9857700001,
-          "pct": 0.006862605671264155
+          "usd": 1981136.55148,
+          "pct": 0.008573315702890813
         },
         {
           "symbol": "WBTC",
-          "usd": 1585567.4634999998,
-          "pct": 0.006702296261737474
+          "usd": 1631458.16309,
+          "pct": 0.007060091783062588
+        },
+        {
+          "symbol": "GOOGLC",
+          "usd": 1619591.65423,
+          "pct": 0.007008739781772253
         }
       ],
       "concentration": {
-        "top1_pct": 0.2732771690849388,
-        "top3_pct": 0.5731980253823695,
-        "top5_pct": 0.6360978126064839,
-        "hhi": 0.13537309238561998,
-        "token_count": 823,
-        "snapshot_date": 1797391091
+        "top1_pct": 0.2816565839180619,
+        "top3_pct": 0.5879480014635314,
+        "top5_pct": 0.6492793892995676,
+        "hhi": 0.14137805837902903,
+        "token_count": 828,
+        "snapshot_date": 1797432551
       },
       "va_mechanism": "fee-share-lockers",
       "va_status": "executing",
@@ -9035,7 +9035,7 @@
       "accrual_annual_est": null,
       "accrual_yield_mcap": null,
       "accrual_yield_fdv": null,
-      "dilution_pct": 93.7488940263296
+      "dilution_pct": 93.74935052764438
     },
     {
       "symbol": "CLOUD",
@@ -9044,19 +9044,19 @@
       "coingecko_id": "sanctum-2",
       "defillama_slug": "sanctum",
       "image": "https://coin-images.coingecko.com/coins/images/38485/large/CLOUD_128x128.png?1721331750",
-      "price": 0.04608661,
-      "price_change_24h_pct": -3.70949,
-      "volume_24h": 780146,
-      "market_cap": 22498022,
-      "fdv": 33641760,
+      "price": 0.0453876,
+      "price_change_24h_pct": -4.52228,
+      "volume_24h": 286131,
+      "market_cap": 22156560,
+      "fdv": 33131165,
       "circulating_supply": 488163293.54809594,
       "total_supply": 729960724.7703182,
       "ath": 0.625172,
-      "ath_change_pct": -92.62817,
-      "tvl": 846365671,
+      "ath_change_pct": -92.73998,
+      "tvl": 836364309,
       "tvl_change_1d": null,
       "tvl_change_7d": null,
-      "tvl_days_bd": 1506.0410349549995,
+      "tvl_days_bd": 1506.0288491389992,
       "fees_24h": 132026,
       "fees_7d": 1096752,
       "fees_30d": 6082997.86,
@@ -9071,11 +9071,11 @@
       "holders_revenue_30d": null,
       "holders_revenue_1y": null,
       "holders_revenue_annualized": null,
-      "mcap_to_fees": 0.30820907878252424,
-      "fdv_to_fees": 0.460871442752735,
-      "mcap_to_revenue": 2.43692110940412,
-      "fdv_to_revenue": 3.6439787951806224,
-      "mcap_to_tvl": 0.026581916978530195,
+      "mcap_to_fees": 0.3035312591742388,
+      "fdv_to_fees": 0.45387660495850746,
+      "mcap_to_revenue": 2.3999349265361616,
+      "fdv_to_revenue": 3.588672611647857,
+      "mcap_to_tvl": 0.026491517824919524,
       "tvl_history": [
         {
           "date": 1789776000,
@@ -9431,11 +9431,11 @@
         },
         {
           "date": 1797379200,
-          "value": 837056556
+          "value": 834872102
         },
         {
-          "date": 1797390743,
-          "value": 846365671
+          "date": 1797430571,
+          "value": 836364309
         }
       ],
       "fees_history": [
@@ -9803,7 +9803,7 @@
       "token_breakdown": [
         {
           "symbol": "SOL",
-          "usd": 846365673.05996,
+          "usd": 836364310.02656,
           "pct": 1
         }
       ],
@@ -9813,7 +9813,7 @@
         "top5_pct": 1,
         "hhi": 1,
         "token_count": 1,
-        "snapshot_date": 1797390743
+        "snapshot_date": 1797430571
       },
       "va_mechanism": "none",
       "va_status": "none",
@@ -9834,23 +9834,23 @@
       "coingecko_id": "kamino",
       "defillama_slug": "kamino",
       "image": "https://coin-images.coingecko.com/coins/images/35801/large/Kamino_200x200.png?1767944671",
-      "price": 0.01790988,
-      "price_change_24h_pct": 0.77296,
-      "volume_24h": 3858850,
-      "market_cap": 111557083,
-      "fdv": 179197475,
-      "circulating_supply": 6225342866.5,
-      "total_supply": 9999954216.77953,
+      "price": 0.01684875,
+      "price_change_24h_pct": -6.66676,
+      "volume_24h": 4120794,
+      "market_cap": 105016198,
+      "fdv": 168486743,
+      "circulating_supply": 6232877113.75,
+      "total_supply": 9999954215.580576,
       "ath": 0.247842,
-      "ath_change_pct": -92.77368,
-      "tvl": 907441666,
+      "ath_change_pct": -93.20183,
+      "tvl": 896653987,
       "tvl_change_1d": null,
       "tvl_change_7d": null,
-      "tvl_days_bd": 1938.0418157169972,
-      "fees_24h": null,
-      "fees_7d": 374631,
-      "fees_30d": 3340010,
-      "fees_1y": 58075287,
+      "tvl_days_bd": 1938.0050724939972,
+      "fees_24h": 99566,
+      "fees_7d": 474197,
+      "fees_30d": 3439576,
+      "fees_1y": 58174853,
       "fees_change_1d": null,
       "revenue_24h": null,
       "revenue_7d": null,
@@ -9861,11 +9861,11 @@
       "holders_revenue_30d": null,
       "holders_revenue_1y": null,
       "holders_revenue_annualized": null,
-      "mcap_to_fees": 2.783352020902133,
-      "fdv_to_fees": 4.470981499057388,
+      "mcap_to_fees": 2.544310645653224,
+      "fdv_to_fees": 4.082061834559453,
       "mcap_to_revenue": null,
       "fdv_to_revenue": null,
-      "mcap_to_tvl": 0.12293581745231434,
+      "mcap_to_tvl": 0.11712009261383009,
       "tvl_history": [
         {
           "date": 1789776000,
@@ -10221,18 +10221,14 @@
         },
         {
           "date": 1797379200,
-          "value": 927832649
+          "value": 901877105
         },
         {
-          "date": 1797390923,
-          "value": 907441666
+          "date": 1797432155,
+          "value": 896653987
         }
       ],
       "fees_history": [
-        {
-          "date": 1789257600,
-          "value": 141114
-        },
         {
           "date": 1789344000,
           "value": 144642
@@ -10588,92 +10584,96 @@
         {
           "date": 1796947200,
           "value": 133076
+        },
+        {
+          "date": 1797292800,
+          "value": 99566
         }
       ],
       "token_breakdown": [
         {
           "symbol": "ONYC",
-          "usd": 146557056.72172,
-          "pct": 0.16150204396889045
+          "usd": 146132706.89125,
+          "pct": 0.16296243775735955
         },
         {
           "symbol": "DSOL",
-          "usd": 83436911.58835,
-          "pct": 0.091945294654468
+          "usd": 83620883.68345,
+          "pct": 0.09325128742479738
         },
         {
           "symbol": "PRIME",
-          "usd": 74171848.84327,
-          "pct": 0.08173543779529514
+          "usd": 74241623.40735,
+          "pct": 0.08279184168215822
         },
         {
           "symbol": "JITOSOL",
-          "usd": 72274954.37505,
-          "pct": 0.07964510969603132
+          "usd": 70927888.86433,
+          "pct": 0.07909647278973647
         },
         {
           "symbol": "AUTO",
-          "usd": 67019926.4648,
-          "pct": 0.07385420636047627
+          "usd": 64758702.99154,
+          "pct": 0.07221679752609898
         },
         {
           "symbol": "USDT",
-          "usd": 53564986.14971,
-          "pct": 0.05902721398649241
+          "usd": 53145822.25696,
+          "pct": 0.05926649095783033
         },
         {
           "symbol": "SYRUPUSDC",
-          "usd": 38971386.44191,
-          "pct": 0.04294544873824008
+          "usd": 38969988.49489,
+          "pct": 0.04345806260353196
         },
         {
           "symbol": "PST",
-          "usd": 34086373.57207,
-          "pct": 0.03756229230114323
+          "usd": 34068773.25723,
+          "pct": 0.03799238691672639
         },
         {
           "symbol": "DFDVSOL",
-          "usd": 32023612.23448,
-          "pct": 0.03528918324933313
-        },
-        {
-          "symbol": "CBBTC",
-          "usd": 28078573.22593,
-          "pct": 0.030941853426603376
+          "usd": 31340689.35993,
+          "pct": 0.0349501165600878
         },
         {
           "symbol": "JLP",
-          "usd": 27975465.20473,
-          "pct": 0.030828231083565968
+          "usd": 27630600.47761,
+          "pct": 0.030812746210756737
+        },
+        {
+          "symbol": "CBBTC",
+          "usd": 27142145.49706,
+          "pct": 0.030268037116820714
         },
         {
           "symbol": "SOL",
-          "usd": 27731290.52624,
-          "pct": 0.030559156973156806
+          "usd": 27067515.16333,
+          "pct": 0.03018481179804018
         },
         {
           "symbol": "JUPSOL",
-          "usd": 25765687.11968,
-          "pct": 0.02839311342061453
+          "usd": 25388748.68431,
+          "pct": 0.02831270606848554
         },
         {
           "symbol": "USDC",
-          "usd": 18270706.34499,
-          "pct": 0.020133840604305432
+          "usd": 17019741.85528,
+          "pct": 0.018979862083862268
         },
         {
           "symbol": "PYUSD",
-          "usd": 16545371.38479,
-          "pct": 0.018232566596514933
+          "usd": 16470266.03148,
+          "pct": 0.018367104531907666
         }
       ],
       "concentration": {
-        "top1_pct": 0.16150204396889045,
-        "top3_pct": 0.33518277641865357,
-        "top5_pct": 0.4886820924751612,
-        "hhi": 0.06689002738885777,
+        "top1_pct": 0.16296243775735955,
+        "top3_pct": 0.33900556686431516,
+        "top5_pct": 0.4903188371801506,
+        "hhi": 0.06746439527408973,
         "token_count": 129,
-        "snapshot_date": 1797390923
+        "snapshot_date": 1797432155
       },
       "va_mechanism": "none",
       "va_status": "none",
@@ -10685,7 +10685,7 @@
       "accrual_annual_est": null,
       "accrual_yield_mcap": null,
       "accrual_yield_fdv": null,
-      "dilution_pct": 37.74628631745014
+      "dilution_pct": 37.67094349253346
     },
     {
       "symbol": "ONDO",
@@ -10694,15 +10694,15 @@
       "coingecko_id": "ondo-finance",
       "defillama_slug": "ondo-finance",
       "image": "https://coin-images.coingecko.com/coins/images/26580/large/ONDO.png?1696525656",
-      "price": 0.202789,
-      "price_change_24h_pct": 0.72576,
-      "volume_24h": 63178601,
-      "market_cap": 988777759,
-      "fdv": 2030623572,
+      "price": 0.195994,
+      "price_change_24h_pct": -2.03044,
+      "volume_24h": 55009213,
+      "market_cap": 954357707,
+      "fdv": 1959936131,
       "circulating_supply": 4869330647,
       "total_supply": 10000000000,
       "ath": 2.14,
-      "ath_change_pct": -90.52458,
+      "ath_change_pct": -90.84209,
       "tvl": null,
       "tvl_change_1d": null,
       "tvl_change_7d": null,
@@ -10721,17 +10721,13 @@
       "holders_revenue_30d": null,
       "holders_revenue_1y": null,
       "holders_revenue_annualized": null,
-      "mcap_to_fees": 9.062219207402386,
-      "fdv_to_fees": 18.610810942787847,
-      "mcap_to_revenue": 2857.177661615636,
-      "fdv_to_revenue": 5867.70106453067,
+      "mcap_to_fees": 8.746756957655132,
+      "fdv_to_fees": 17.96295546695253,
+      "mcap_to_revenue": 2757.7172896656148,
+      "fdv_to_revenue": 5663.44224545465,
       "mcap_to_tvl": null,
       "tvl_history": [],
       "fees_history": [
-        {
-          "date": 1789603200,
-          "value": 29248
-        },
         {
           "date": 1789689600,
           "value": 247261
@@ -11087,6 +11083,10 @@
         {
           "date": 1797292800,
           "value": 280631
+        },
+        {
+          "date": 1797379200,
+          "value": 277725
         }
       ],
       "token_breakdown": null,
@@ -11110,38 +11110,38 @@
       "coingecko_id": "instadapp",
       "defillama_slug": "fluid",
       "image": "https://coin-images.coingecko.com/coins/images/14688/large/Frame_1686566116_%281%29_%281%29.png?1784708239",
-      "price": 0.973154,
-      "price_change_24h_pct": 6.71318,
-      "volume_24h": 1139391,
-      "market_cap": 81460434,
-      "fdv": 97327786,
+      "price": 0.936658,
+      "price_change_24h_pct": 3.43924,
+      "volume_24h": 9555131,
+      "market_cap": 78395462,
+      "fdv": 93665800,
       "circulating_supply": 83696996.82034639,
       "total_supply": 100000000,
       "ath": 24.4,
-      "ath_change_pct": -96.0118,
-      "tvl": 677639021,
+      "ath_change_pct": -96.16137,
+      "tvl": 673288457,
       "tvl_change_1d": null,
       "tvl_change_7d": null,
-      "tvl_days_bd": 1004.8549760279998,
-      "fees_24h": 31946,
-      "fees_7d": 649758,
-      "fees_30d": 3651312,
-      "fees_1y": 49630395.83999999,
-      "fees_change_1d": -65.84,
-      "revenue_24h": 15321,
-      "revenue_7d": 109166,
-      "revenue_30d": 589710.75,
-      "revenue_1y": 8250365.59,
+      "tvl_days_bd": 1004.8506254639998,
+      "fees_24h": 105256,
+      "fees_7d": 723068,
+      "fees_30d": 3724622,
+      "fees_1y": 49703705.83999999,
+      "fees_change_1d": 12.55,
+      "revenue_24h": 17658,
+      "revenue_7d": 119713,
+      "revenue_30d": 600257.75,
+      "revenue_1y": 8260912.59,
       "holders_revenue_24h": null,
       "holders_revenue_7d": null,
       "holders_revenue_30d": null,
       "holders_revenue_1y": 1532503,
       "holders_revenue_annualized": 1532503,
-      "mcap_to_fees": 1.85915898175779,
-      "fdv_to_fees": 2.221297120961817,
-      "mcap_to_revenue": 11.51135450727327,
-      "fdv_to_revenue": 13.753605192602192,
-      "mcap_to_tvl": 0.12021213577663793,
+      "mcap_to_fees": 1.7539914564932138,
+      "fdv_to_fees": 2.0956444260205016,
+      "mcap_to_revenue": 10.883583205159228,
+      "fdv_to_revenue": 13.003552779340763,
+      "mcap_to_tvl": 0.11643666423349955,
       "tvl_history": [
         {
           "date": 1789776000,
@@ -11500,15 +11500,11 @@
           "value": 675539216
         },
         {
-          "date": 1797390959,
-          "value": 677639024
+          "date": 1797432359,
+          "value": 673288460
         }
       ],
       "fees_history": [
-        {
-          "date": 1789603200,
-          "value": 123353
-        },
         {
           "date": 1789689600,
           "value": 133979
@@ -11863,93 +11859,97 @@
         },
         {
           "date": 1797292800,
-          "value": 31946
+          "value": 105256
+        },
+        {
+          "date": 1797379200,
+          "value": 41275
         }
       ],
       "token_breakdown": [
         {
           "symbol": "SUSDAI",
-          "usd": 193501922.19364,
-          "pct": 0.28555309682955804
+          "usd": 193728664.59179,
+          "pct": 0.28773501410202
         },
         {
           "symbol": "STETH",
-          "usd": 93734689.84515,
-          "pct": 0.1383254009169758
+          "usd": 88996075.92208,
+          "pct": 0.13218119896929978
         },
         {
           "symbol": "USDC",
-          "usd": 76614651.26448,
-          "pct": 0.11306115558477872
+          "usd": 88261263.94005,
+          "pct": 0.1310898213125279
         },
         {
           "symbol": "WSTETH",
-          "usd": 66505924.54231,
-          "pct": 0.09814358687127152
+          "usd": 58641101.86751,
+          "pct": 0.08709654974579867
         },
         {
           "symbol": "PST",
-          "usd": 55801652.39696,
-          "pct": 0.08234716466647166
+          "usd": 55769238.60259,
+          "pct": 0.08283112202103725
         },
         {
           "symbol": "REUSD",
-          "usd": 47103633.49589,
-          "pct": 0.06951139432721347
+          "usd": 50405096.43406,
+          "pct": 0.07486404329389347
         },
         {
           "symbol": "USDT",
-          "usd": 36483910.05728,
-          "pct": 0.05383974165838949
+          "usd": 28571723.71218,
+          "pct": 0.042436081116679174
         },
         {
           "symbol": "HBTC",
-          "usd": 26229398.45366,
-          "pct": 0.038707036454779006
-        },
-        {
-          "symbol": "WEETH",
-          "usd": 14165604.73554,
-          "pct": 0.02090435203351097
+          "usd": 25539780.49973,
+          "pct": 0.03793289505059509
         },
         {
           "symbol": "CBBTC",
-          "usd": 12062842.16083,
-          "pct": 0.017801280196814397
+          "usd": 12004753.05408,
+          "pct": 0.01783002942071259
+        },
+        {
+          "symbol": "WEETH",
+          "usd": 11821446.28372,
+          "pct": 0.017557773498928026
         },
         {
           "symbol": "WBTC",
-          "usd": 11002151.25869,
-          "pct": 0.016236005968779003
+          "usd": 10696868.10317,
+          "pct": 0.01588749657155023
         },
         {
           "symbol": "USDT0",
-          "usd": 10140043.58856,
-          "pct": 0.01496378338713569
+          "usd": 9084752.47408,
+          "pct": 0.013493105869236187
         },
         {
           "symbol": "OSETH",
-          "usd": 8591566.36199,
-          "pct": 0.012678677056385026
+          "usd": 8381670.56736,
+          "pct": 0.012448855227384977
+        },
+        {
+          "symbol": "WETH",
+          "usd": 6741194.33378,
+          "pct": 0.010012342008250477
         },
         {
           "symbol": "GHO",
-          "usd": 5983075.5678,
-          "pct": 0.008829296048236936
-        },
-        {
-          "symbol": "FLUID",
-          "usd": 3138210.10416,
-          "pct": 0.004631094118268928
+          "usd": 5142106.64364,
+          "pct": 0.007637301019647604
         }
       ],
       "concentration": {
-        "top1_pct": 0.28555309682955804,
-        "top3_pct": 0.5369396533313125,
-        "top5_pct": 0.7174304048690557,
-        "hhi": 0.14066129033111274,
+        "top1_pct": 0.28773501410202,
+        "top3_pct": 0.5510060343838478,
+        "top5_pct": 0.7209337061506838,
+        "hhi": 0.14219812462900766,
         "token_count": 61,
-        "snapshot_date": 1797390959
+        "snapshot_date": 1797432359
       },
       "va_mechanism": "buyback",
       "va_status": "executing",
@@ -11959,8 +11959,8 @@
       "va_last_verified": "2026-04-19",
       "va_notes": "100% of mainnet revenue → FLUID buybacks. Approved and active since Oct 2025. Fully algorithmic, no discretion.",
       "accrual_annual_est": 1532503,
-      "accrual_yield_mcap": 1.8812850911155223,
-      "accrual_yield_fdv": 1.5745791237869111,
+      "accrual_yield_mcap": 1.9548363654008445,
+      "accrual_yield_fdv": 1.6361393379440523,
       "dilution_pct": 16.30300317965362
     },
     {
@@ -11970,25 +11970,25 @@
       "coingecko_id": "euler",
       "defillama_slug": "euler",
       "image": "https://coin-images.coingecko.com/coins/images/26149/large/Coingecko_logo_%281%29.png?1706026067",
-      "price": 0.710579,
-      "price_change_24h_pct": -2.72308,
-      "volume_24h": 3893010,
-      "market_cap": 17076375,
-      "fdv": 19313033,
+      "price": 0.69059,
+      "price_change_24h_pct": -0.59648,
+      "volume_24h": 3334160,
+      "market_cap": 16598150,
+      "fdv": 18772171,
       "circulating_supply": 24034753.02484756,
       "total_supply": 27182818.28459,
       "ath": 15.81,
-      "ath_change_pct": -95.5067,
-      "tvl": 169432602,
+      "ath_change_pct": -95.6331,
+      "tvl": 168250479,
       "tvl_change_1d": null,
       "tvl_change_7d": null,
-      "tvl_days_bd": 565.886185622,
+      "tvl_days_bd": 565.886433091,
       "fees_24h": 5585,
       "fees_7d": 43391,
       "fees_30d": 321033,
       "fees_1y": 24014809,
       "fees_change_1d": -6.18,
-      "revenue_24h": 31.19,
+      "revenue_24h": 29.02,
       "revenue_7d": 219.96,
       "revenue_30d": 1249.83,
       "revenue_1y": 1071987.1500000004,
@@ -11997,11 +11997,11 @@
       "holders_revenue_30d": null,
       "holders_revenue_1y": 458668.1400000001,
       "holders_revenue_annualized": 458668.1400000001,
-      "mcap_to_fees": 4.43266346450365,
-      "fdv_to_fees": 5.013252272092485,
-      "mcap_to_revenue": 1138.579846859173,
-      "fdv_to_revenue": 1287.7106619833633,
-      "mcap_to_tvl": 0.10078565044996476,
+      "mcap_to_fees": 4.308526433938774,
+      "fdv_to_fees": 4.872856009610643,
+      "mcap_to_revenue": 1106.693843696076,
+      "fdv_to_revenue": 1251.6482908342202,
+      "mcap_to_tvl": 0.09865142791064506,
       "tvl_history": [
         {
           "date": 1789776000,
@@ -12353,22 +12353,18 @@
         },
         {
           "date": 1797292800,
-          "value": 167654165
+          "value": 167654149
         },
         {
           "date": 1797379200,
-          "value": 167654165
+          "value": 169083770
         },
         {
-          "date": 1797391091,
-          "value": 169432607
+          "date": 1797432839,
+          "value": 168250487
         }
       ],
       "fees_history": [
-        {
-          "date": 1789603200,
-          "value": 21381
-        },
         {
           "date": 1789689600,
           "value": 21620
@@ -12724,92 +12720,96 @@
         {
           "date": 1797292800,
           "value": 5585
+        },
+        {
+          "date": 1797379200,
+          "value": 5357
         }
       ],
       "token_breakdown": [
         {
           "symbol": "VUSD",
-          "usd": 80254881.59297,
-          "pct": 0.4736684546524227
+          "usd": 80259471.87574,
+          "pct": 0.47702371054930254
         },
         {
           "symbol": "GAUSD",
-          "usd": 20487944.76513,
-          "pct": 0.12092090777881595
+          "usd": 20489238.00486,
+          "pct": 0.12177817908568175
         },
         {
           "symbol": "USD0",
-          "usd": 13250610.88625,
-          "pct": 0.07820578956832444
-        },
-        {
-          "symbol": "WEETH",
-          "usd": 7274529.34976,
-          "pct": 0.04293464779999554
-        },
-        {
-          "symbol": "WSTETH",
-          "usd": 5020247.103730001,
-          "pct": 0.029629757597267294
+          "usd": 13244844.37588,
+          "pct": 0.07872098659722317
         },
         {
           "symbol": "WETH",
-          "usd": 4884481.37204,
-          "pct": 0.02882846123936461
+          "usd": 6083778.84327,
+          "pct": 0.036159056247854746
+        },
+        {
+          "symbol": "WEETH",
+          "usd": 5613081.94653,
+          "pct": 0.03336146021364977
+        },
+        {
+          "symbol": "WSTETH",
+          "usd": 4818668.66505,
+          "pct": 0.028639849637543003
         },
         {
           "symbol": "BUSD0",
-          "usd": 4731822.07278,
-          "pct": 0.027927458173463385
+          "usd": 4732032.20608,
+          "pct": 0.02812492418188206
         },
         {
           "symbol": "HYBOND",
           "usd": 4276833.60058,
-          "pct": 0.025242092719874345
+          "pct": 0.025419442538934533
         },
         {
           "symbol": "USDC",
-          "usd": 3701065.58023,
-          "pct": 0.021843880137359502
-        },
-        {
-          "symbol": "AHYPERBTC",
-          "usd": 3366076.42747,
-          "pct": 0.019866756862567298
+          "usd": 3682068.74609,
+          "pct": 0.02188444621809661
         },
         {
           "symbol": "SAVUSD",
-          "usd": 3315979.36471,
-          "pct": 0.019571081411689388
+          "usd": 3315720.54191,
+          "pct": 0.01970704863963284
+        },
+        {
+          "symbol": "AHYPERBTC",
+          "usd": 3191824.05222,
+          "pct": 0.018970667476703437
         },
         {
           "symbol": "FXRP",
-          "usd": 2566061.66575,
-          "pct": 0.015145028434819767
+          "usd": 2503832.7623,
+          "pct": 0.014881578048712315
         },
         {
           "symbol": "CBETH",
-          "usd": 2474436.29936,
-          "pct": 0.014604250791846893
+          "usd": 2349629.4109,
+          "pct": 0.013965067471894022
         },
         {
           "symbol": "AUSD",
-          "usd": 1903839.86296,
-          "pct": 0.0112365611648094
+          "usd": 1863433.73204,
+          "pct": 0.011075354128876887
         },
         {
           "symbol": "PT-USDAT-14JAN2027",
-          "usd": 1756566.69328,
-          "pct": 0.010367347313770583
+          "usd": 1756257.11987,
+          "pct": 0.010438347878691348
         }
       ],
       "concentration": {
-        "top1_pct": 0.4736684546524227,
-        "top3_pct": 0.6727951519995631,
-        "top5_pct": 0.7453595573968259,
-        "hhi": 0.2522246937771694,
+        "top1_pct": 0.47702371054930254,
+        "top3_pct": 0.6775228762322074,
+        "top5_pct": 0.747043392693712,
+        "hhi": 0.2553571440567608,
         "token_count": 298,
-        "snapshot_date": 1797391091
+        "snapshot_date": 1797432839
       },
       "va_mechanism": "buyback",
       "va_status": "executing",
@@ -12819,8 +12819,8 @@
       "va_last_verified": "2026-04-21",
       "va_notes": "FeeFlow automated on-chain buyback mechanism. ~$1.82M annualized. ~1.5% supply repurchased annually.",
       "accrual_annual_est": 458668.1400000001,
-      "accrual_yield_mcap": 2.6859807189757787,
-      "accrual_yield_fdv": 2.374915115611308,
+      "accrual_yield_mcap": 2.7633690501652297,
+      "accrual_yield_fdv": 2.4433409433570583,
       "dilution_pct": 11.58108488525299
     },
     {
@@ -12830,44 +12830,40 @@
       "coingecko_id": "collector-crypt",
       "defillama_slug": "collector-crypt",
       "image": "https://coin-images.coingecko.com/coins/images/68728/large/cards-logo.jpeg?1756534539",
-      "price": 0.135178,
-      "price_change_24h_pct": -0.42096,
-      "volume_24h": 3002569,
-      "market_cap": 121332454,
-      "fdv": 266791528,
-      "circulating_supply": 896453560.393722,
-      "total_supply": 1971164399.564068,
+      "price": 0.13848,
+      "price_change_24h_pct": 4.95691,
+      "volume_24h": 2653062,
+      "market_cap": 124141133,
+      "fdv": 272967383,
+      "circulating_supply": 896453555.566601,
+      "total_supply": 1971164394.736947,
       "ath": 0.382501,
-      "ath_change_pct": -64.65946,
+      "ath_change_pct": -63.79611,
       "tvl": null,
       "tvl_change_1d": null,
       "tvl_change_7d": null,
       "tvl_days_bd": null,
-      "fees_24h": 209512,
-      "fees_7d": 1730319,
-      "fees_30d": 6942381,
-      "fees_1y": 110501102,
-      "fees_change_1d": -6.19,
-      "revenue_24h": 209512,
-      "revenue_7d": 1730319,
-      "revenue_30d": 6942381,
-      "revenue_1y": 110501102,
-      "holders_revenue_24h": 1981,
-      "holders_revenue_7d": 14261,
-      "holders_revenue_30d": 131097,
-      "holders_revenue_1y": 585573,
-      "holders_revenue_annualized": 1573164,
-      "mcap_to_fees": 1.4564222034678496,
-      "fdv_to_fees": 3.2024498991532346,
-      "mcap_to_revenue": 1.4564222034678496,
-      "fdv_to_revenue": 3.2024498991532346,
+      "fees_24h": 203123,
+      "fees_7d": 1730506,
+      "fees_30d": 7431521,
+      "fees_1y": 110990242,
+      "fees_change_1d": -9.05,
+      "revenue_24h": 203123,
+      "revenue_7d": 1730506,
+      "revenue_30d": 7431521,
+      "revenue_1y": 110990242,
+      "holders_revenue_24h": 2243,
+      "holders_revenue_7d": 14610,
+      "holders_revenue_30d": 180394,
+      "holders_revenue_1y": 634870,
+      "holders_revenue_annualized": 2164728,
+      "mcap_to_fees": 1.392056137184658,
+      "fdv_to_fees": 3.0609187428342954,
+      "mcap_to_revenue": 1.392056137184658,
+      "fdv_to_revenue": 3.0609187428342954,
       "mcap_to_tvl": null,
       "tvl_history": [],
       "fees_history": [
-        {
-          "date": 1789603200,
-          "value": 282798
-        },
         {
           "date": 1789689600,
           "value": 370992
@@ -13138,71 +13134,71 @@
         },
         {
           "date": 1795478400,
-          "value": 437409
+          "value": 443624
         },
         {
           "date": 1795564800,
-          "value": 157791
+          "value": 160283
         },
         {
           "date": 1795651200,
-          "value": 194438
+          "value": 196098
         },
         {
           "date": 1795737600,
-          "value": 227323
+          "value": 241607
         },
         {
           "date": 1795824000,
-          "value": 46967
+          "value": 27975
         },
         {
           "date": 1795910400,
-          "value": 36883
+          "value": 470491
         },
         {
           "date": 1795996800,
-          "value": 257638
+          "value": 254246
         },
         {
           "date": 1796083200,
-          "value": 293257
+          "value": 296645
         },
         {
           "date": 1796169600,
-          "value": 213187
+          "value": 217082
         },
         {
           "date": 1796256000,
-          "value": 130660
+          "value": 132670
         },
         {
           "date": 1796342400,
-          "value": 18009
+          "value": 48284
         },
         {
           "date": 1796428800,
-          "value": 234534
+          "value": 239166
         },
         {
           "date": 1796515200,
-          "value": 437543
+          "value": 441064
         },
         {
           "date": 1796601600,
-          "value": 250950
+          "value": 253304
         },
         {
           "date": 1796688000,
-          "value": 253632
+          "value": 256635
         },
         {
           "date": 1796774400,
-          "value": 334464
+          "value": 334654
         },
         {
           "date": 1796860800,
-          "value": 275345
+          "value": 275342
         },
         {
           "date": 1796947200,
@@ -13223,6 +13219,10 @@
         {
           "date": 1797292800,
           "value": 209512
+        },
+        {
+          "date": 1797379200,
+          "value": 203123
         }
       ],
       "token_breakdown": null,
@@ -13234,10 +13234,10 @@
       "va_tracking_source": "dune",
       "va_last_verified": "2026-04-16",
       "va_notes": "85-90% of pack revenue → CARDS buyback & burn at market. Built into every pack purchase on Solana. Most aggressive mechanism in portfolio.",
-      "accrual_annual_est": 96688464.25,
-      "accrual_yield_mcap": 79.6888722369367,
-      "accrual_yield_fdv": 36.24120487439166,
-      "dilution_pct": 54.52162383858106
+      "accrual_annual_est": 97116461.75,
+      "accrual_yield_mcap": 78.23068744668215,
+      "accrual_yield_fdv": 35.578046242250124,
+      "dilution_pct": 54.5216239720973
     },
     {
       "symbol": "DRIFT",
@@ -13246,19 +13246,19 @@
       "coingecko_id": "drift-protocol",
       "defillama_slug": "drift",
       "image": "https://coin-images.coingecko.com/coins/images/37509/large/DRIFT.png?1715842607",
-      "price": 0.0064837,
-      "price_change_24h_pct": 3.79458,
-      "volume_24h": 1942548,
-      "market_cap": 4759186,
-      "fdv": 6483075,
+      "price": 0.00611534,
+      "price_change_24h_pct": 0.35212,
+      "volume_24h": 1769643,
+      "market_cap": 4489232,
+      "fdv": 6115336,
       "circulating_supply": 734094012.56689,
       "total_supply": 1000000000,
       "ath": 2.6,
-      "ath_change_pct": -99.75104,
-      "tvl": 94886783,
+      "ath_change_pct": -99.76518,
+      "tvl": 94676381,
       "tvl_change_1d": null,
       "tvl_change_7d": null,
-      "tvl_days_bd": 653.0661065849999,
+      "tvl_days_bd": 653.0643536389999,
       "fees_24h": 13983,
       "fees_7d": 100578,
       "fees_30d": 673786,
@@ -13273,11 +13273,11 @@
       "holders_revenue_30d": null,
       "holders_revenue_1y": null,
       "holders_revenue_annualized": null,
-      "mcap_to_fees": 0.5886124575656564,
-      "fdv_to_fees": 0.8018217208431163,
-      "mcap_to_revenue": 23.546734904505612,
-      "fdv_to_revenue": 32.07591558536013,
-      "mcap_to_tvl": 0.050156469104869955,
+      "mcap_to_fees": 0.5552247548430312,
+      "fdv_to_fees": 0.7563400446630434,
+      "mcap_to_revenue": 22.21109992944666,
+      "fdv_to_revenue": 30.256475717481884,
+      "mcap_to_tvl": 0.04741659907765169,
       "tvl_history": [
         {
           "date": 1789776000,
@@ -13633,11 +13633,11 @@
         },
         {
           "date": 1797379200,
-          "value": 95916227
+          "value": 94373683
         },
         {
-          "date": 1797386627,
-          "value": 94886783
+          "date": 1797432239,
+          "value": 94676381
         }
       ],
       "fees_history": [
@@ -14005,32 +14005,32 @@
       "token_breakdown": [
         {
           "symbol": "SOL",
-          "usd": 94346549.13861,
-          "pct": 0.9943065384547406
+          "usd": 94136196.82478,
+          "pct": 0.9942943965916358
         },
         {
           "symbol": "USDC",
-          "usd": 540222.52604,
-          "pct": 0.005693337962716101
+          "usd": 540174.24568,
+          "pct": 0.005705480397327416
         },
         {
           "symbol": "SYRUPUSDC",
-          "usd": 7.99928,
-          "pct": 8.43034162833549e-8
+          "usd": 8.0019,
+          "pct": 8.451843818266771e-8
         },
         {
           "symbol": "LBTC",
-          "usd": 3.72707,
-          "pct": 3.92791268373158e-8
+          "usd": 3.64434,
+          "pct": 3.849259863365242e-8
         }
       ],
       "concentration": {
-        "top1_pct": 0.9943065384547406,
-        "top3_pct": 0.9999999607208732,
+        "top1_pct": 0.9942943965916358,
+        "top3_pct": 0.9999999615074014,
         "top5_pct": 1,
-        "hhi": 0.988677906511015,
+        "hhi": 0.988653899600098,
         "token_count": 4,
-        "snapshot_date": 1797386627
+        "snapshot_date": 1797432239
       },
       "va_mechanism": "none",
       "va_status": "none",
@@ -14051,25 +14051,25 @@
       "coingecko_id": "dolomite",
       "defillama_slug": "dolomite",
       "image": "https://coin-images.coingecko.com/coins/images/54710/large/DOLO-small.png?1745398535",
-      "price": 0.01415878,
-      "price_change_24h_pct": 3.02512,
-      "volume_24h": 2927669,
-      "market_cap": 7397007,
-      "fdv": 14120162,
-      "circulating_supply": 522949953.8432014,
+      "price": 0.01369647,
+      "price_change_24h_pct": 2.47266,
+      "volume_24h": 4207221,
+      "market_cap": 7162411,
+      "fdv": 13672645,
+      "circulating_supply": 522938334.12815654,
       "total_supply": 998260245.0116414,
       "ath": 0.366425,
-      "ath_change_pct": -96.13596,
-      "tvl": 17408709.091569997,
+      "ath_change_pct": -96.26213,
+      "tvl": 18231773.82708,
       "tvl_change_1d": null,
       "tvl_change_7d": null,
-      "tvl_days_bd": 188.0123660189997,
-      "fees_24h": 57184,
+      "tvl_days_bd": 188.0313288899997,
+      "fees_24h": 67569,
       "fees_7d": 476538,
       "fees_30d": 1933908,
       "fees_1y": 14645808,
-      "fees_change_1d": -39.62,
-      "revenue_24h": 11437,
+      "fees_change_1d": -28.66,
+      "revenue_24h": 13516,
       "revenue_7d": 95331,
       "revenue_30d": 386850,
       "revenue_1y": 2924703,
@@ -14078,16 +14078,12 @@
       "holders_revenue_30d": null,
       "holders_revenue_1y": null,
       "holders_revenue_annualized": null,
-      "mcap_to_fees": 0.3187417653787047,
-      "fdv_to_fees": 0.6084468168427177,
-      "mcap_to_revenue": 1.593427038903968,
-      "fdv_to_revenue": 3.041696178536039,
-      "mcap_to_tvl": 0.4249026714784918,
+      "mcap_to_fees": 0.3086328736079138,
+      "fdv_to_fees": 0.5891630229221521,
+      "mcap_to_revenue": 1.5428915169531687,
+      "fdv_to_revenue": 2.945294257033303,
+      "mcap_to_tvl": 0.39285321702277454,
       "tvl_history": [
-        {
-          "date": 1789689600,
-          "value": 223232294
-        },
         {
           "date": 1789776000,
           "value": 232888236
@@ -14441,15 +14437,15 @@
           "value": 18310181
         },
         {
-          "date": 1797385487,
-          "value": 17408709
+          "date": 1797379200,
+          "value": 18139807
+        },
+        {
+          "date": 1797429551,
+          "value": 18231773
         }
       ],
       "fees_history": [
-        {
-          "date": 1789603200,
-          "value": 41288
-        },
         {
           "date": 1789689600,
           "value": 41423
@@ -14805,92 +14801,96 @@
         {
           "date": 1797292800,
           "value": 57184
+        },
+        {
+          "date": 1797379200,
+          "value": 67569
         }
       ],
       "token_breakdown": [
         {
           "symbol": "SAVETH",
-          "usd": 2514303.41085,
-          "pct": 0.1444279066083956
+          "usd": 2488074.02214,
+          "pct": 0.1364691140719276
         },
         {
           "symbol": "WBTC",
-          "usd": 2118856.72678,
-          "pct": 0.12171245527941159
-        },
-        {
-          "symbol": "SAVUSD",
-          "usd": 1733466.01999,
-          "pct": 0.09957464455704035
-        },
-        {
-          "symbol": "UNI",
-          "usd": 1396768.5142,
-          "pct": 0.08023389367086221
-        },
-        {
-          "symbol": "WETH",
-          "usd": 1067616.11079,
-          "pct": 0.06132655242696787
+          "usd": 2048622.69721,
+          "pct": 0.11236551729093223
         },
         {
           "symbol": "USDC",
-          "usd": 772684.08226,
-          "pct": 0.044384915515313234
+          "usd": 1775539.83529,
+          "pct": 0.09738711395452541
+        },
+        {
+          "symbol": "SAVUSD",
+          "usd": 1732477.57731,
+          "pct": 0.09502517932389377
+        },
+        {
+          "symbol": "UNI",
+          "usd": 1394300.73754,
+          "pct": 0.0764764169830685
+        },
+        {
+          "symbol": "WETH",
+          "usd": 1039082.68597,
+          "pct": 0.05699295613393364
         },
         {
           "symbol": "GLV [WBTC-USDC]",
-          "usd": 729673.19917,
-          "pct": 0.04191426230008847
+          "usd": 724855.2898,
+          "pct": 0.03975780396769492
         },
         {
           "symbol": "WETH-WETH-GMX-V2",
-          "usd": 708432.90526,
-          "pct": 0.0406941664389723
+          "usd": 700453.73086,
+          "pct": 0.038419395583987936
         },
         {
           "symbol": "WEETH",
-          "usd": 625273.80092,
-          "pct": 0.03591729849876017
+          "usd": 608887.97653,
+          "pct": 0.033397078216599034
         },
         {
           "symbol": "USDT0",
-          "usd": 586728.73701,
-          "pct": 0.03370317316027285
+          "usd": 589290.60257,
+          "pct": 0.03232217600763775
         },
         {
           "symbol": "WBTC-WBTC-GMX-V2",
-          "usd": 577080.34219,
-          "pct": 0.033148945114456846
+          "usd": 568408.52879,
+          "pct": 0.031176808915106425
         },
         {
           "symbol": "GLV [WETH-USDC]",
-          "usd": 565990.7176,
-          "pct": 0.03251192920870137
+          "usd": 563495.37615,
+          "pct": 0.03090732594067938
         },
         {
           "symbol": "SRUSD",
-          "usd": 504363.82157,
-          "pct": 0.02897192542635072
+          "usd": 504360.8135,
+          "pct": 0.027663836677873872
         },
         {
           "symbol": "LINK",
-          "usd": 439228.89779,
-          "pct": 0.025230411714024924
+          "usd": 438905.07812,
+          "pct": 0.02407363552680358
         },
         {
           "symbol": "PENDLE",
-          "usd": 432341.6921,
-          "pct": 0.024834793310973137
+          "usd": 430876.1068,
+          "pct": 0.023633252084350007
         }
       ],
       "concentration": {
-        "top1_pct": 0.1444279066083956,
-        "top3_pct": 0.36571500644484756,
-        "top5_pct": 0.5072754525426777,
-        "hhi": 0.06968567297518302,
-        "token_count": 98,
-        "snapshot_date": 1797385487
+        "top1_pct": 0.1364691140719276,
+        "top3_pct": 0.3462217453173852,
+        "top5_pct": 0.5177233416243475,
+        "hhi": 0.06956755407551805,
+        "token_count": 96,
+        "snapshot_date": 1797429551
       },
       "va_mechanism": "fee-share",
       "va_status": "executing",
@@ -14902,7 +14902,7 @@
       "accrual_annual_est": null,
       "accrual_yield_mcap": null,
       "accrual_yield_fdv": null,
-      "dilution_pct": 47.613865576996616
+      "dilution_pct": 47.61502957356994
     },
     {
       "symbol": "PENDLE",
@@ -14911,38 +14911,38 @@
       "coingecko_id": "pendle",
       "defillama_slug": "pendle",
       "image": "https://coin-images.coingecko.com/coins/images/15069/large/Pendle_Logo_Normal-03.png?1696514728",
-      "price": 0.866372,
-      "price_change_24h_pct": -1.58528,
-      "volume_24h": 39288437,
-      "market_cap": 150924926,
-      "fdv": 243943720,
-      "circulating_supply": 174177508.738244,
+      "price": 0.811804,
+      "price_change_24h_pct": -5.41543,
+      "volume_24h": 30993601,
+      "market_cap": 141366266,
+      "fdv": 228545062,
+      "circulating_supply": 174138455.4874361,
       "total_supply": 281527448.45853144,
       "ath": 7.5,
-      "ath_change_pct": -88.45373,
-      "tvl": 510544034,
+      "ath_change_pct": -89.18096,
+      "tvl": 495157564,
       "tvl_change_1d": null,
       "tvl_change_7d": null,
-      "tvl_days_bd": 3861.5194024780003,
-      "fees_24h": 87308,
-      "fees_7d": 154170,
-      "fees_30d": 507857,
-      "fees_1y": 10943811,
-      "fees_change_1d": 644.69,
-      "revenue_24h": 87261,
-      "revenue_7d": 153308,
-      "revenue_30d": 502830,
-      "revenue_1y": 10807634,
-      "holders_revenue_24h": 68461,
-      "holders_revenue_7d": 115970,
-      "holders_revenue_30d": 344173,
-      "holders_revenue_1y": 7941692,
-      "holders_revenue_annualized": 4130076,
-      "mcap_to_fees": 24.76499716783793,
-      "fdv_to_fees": 40.02828223955431,
-      "mcap_to_revenue": 25.01258311291424,
-      "fdv_to_revenue": 40.42846157415694,
-      "mcap_to_tvl": 0.29561588413351236,
+      "tvl_days_bd": 3861.5039854840006,
+      "fees_24h": 87084,
+      "fees_7d": 153946,
+      "fees_30d": 507633,
+      "fees_1y": 10943587,
+      "fees_change_1d": 642.78,
+      "revenue_24h": 6247,
+      "revenue_7d": 153087,
+      "revenue_30d": 502609,
+      "revenue_1y": 10807413,
+      "holders_revenue_24h": 3792,
+      "holders_revenue_7d": 115790,
+      "holders_revenue_30d": 343993,
+      "holders_revenue_1y": 7941512,
+      "holders_revenue_annualized": 4127916,
+      "mcap_to_fees": 23.20676978578356,
+      "fdv_to_fees": 37.51809246706446,
+      "mcap_to_revenue": 23.438740982884642,
+      "fdv_to_revenue": 37.8931173801769,
+      "mcap_to_tvl": 0.2854975391227185,
       "tvl_history": [
         {
           "date": 1789776000,
@@ -15298,18 +15298,14 @@
         },
         {
           "date": 1797379200,
-          "value": 511099546
+          "value": 511069022
         },
         {
-          "date": 1797386603,
-          "value": 510544041
+          "date": 1797430559,
+          "value": 495157571
         }
       ],
       "fees_history": [
-        {
-          "date": 1789603200,
-          "value": 10374
-        },
         {
           "date": 1789689600,
           "value": 12130
@@ -15664,93 +15660,97 @@
         },
         {
           "date": 1797292800,
-          "value": 87308
+          "value": 87084
+        },
+        {
+          "date": 1797379200,
+          "value": 6021
         }
       ],
       "token_breakdown": [
         {
           "symbol": "USDAT",
-          "usd": 61032561.34877,
-          "pct": 0.11954416531099035
+          "usd": 61169567.44093,
+          "pct": 0.12353555894827585
         },
         {
           "symbol": "USD3",
-          "usd": 59336772.85189,
-          "pct": 0.1162226330678153
+          "usd": 58714353.41848,
+          "pct": 0.11857710903126603
         },
         {
           "symbol": "REUSD",
-          "usd": 55479980.14418,
-          "pct": 0.10866835294534101
+          "usd": 53139793.74694,
+          "pct": 0.1073189561012289
         },
         {
           "symbol": "APYUSD",
-          "usd": 31243313.73528,
-          "pct": 0.06119611858807756
+          "usd": 31049575.13604,
+          "pct": 0.0627064532251476
         },
         {
           "symbol": "SIUSD",
-          "usd": 30873214.92167,
-          "pct": 0.060471207937469795
-        },
-        {
-          "symbol": "AUSD",
-          "usd": 30785251.7717,
-          "pct": 0.06029891496616225
+          "usd": 30806823.1338,
+          "pct": 0.06221620120053602
         },
         {
           "symbol": "SUSDE",
-          "usd": 28088152.77518,
-          "pct": 0.05501612097595737
+          "usd": 28185262.31635,
+          "pct": 0.05692180409345618
         },
         {
           "symbol": "SUSDAI",
-          "usd": 27426046.83473,
-          "pct": 0.05371925746164021
+          "usd": 27144842.12997,
+          "pct": 0.054820613997749845
         },
         {
           "symbol": "USDG",
-          "usd": 22906031.26983,
-          "pct": 0.044865926125750855
+          "usd": 22985201.41712,
+          "pct": 0.04641997358154688
         },
         {
           "symbol": "STCUSD",
-          "usd": 19481555.99122,
-          "pct": 0.03815842393736689
+          "usd": 19465065.59785,
+          "pct": 0.039310851117548715
         },
         {
           "symbol": "STRCX",
-          "usd": 17420599.27778,
-          "pct": 0.03412163857877187
+          "usd": 17336513.35889,
+          "pct": 0.03501211399071757
+        },
+        {
+          "symbol": "AUSD",
+          "usd": 15735847.14894,
+          "pct": 0.03177947391807453
         },
         {
           "symbol": "USDE",
-          "usd": 13964386.23492,
-          "pct": 0.027351971794109173
+          "usd": 13983015.84435,
+          "pct": 0.02823952743792873
         },
         {
           "symbol": "APXUSD",
-          "usd": 10468047.67821,
-          "pct": 0.020503711370987453
+          "usd": 10421291.35282,
+          "pct": 0.021046414190792898
+        },
+        {
+          "symbol": "SUSDD",
+          "usd": 9065673.27801,
+          "pct": 0.018308663318943787
         },
         {
           "symbol": "REUSDE",
-          "usd": 8124377.96194,
-          "pct": 0.015913177501777835
-        },
-        {
-          "symbol": "SUSDFR",
-          "usd": 7502768.02505,
-          "pct": 0.014695633302217055
+          "usd": 7995360.25161,
+          "pct": 0.016147102864987203
         }
       ],
       "concentration": {
-        "top1_pct": 0.11954416531099035,
-        "top3_pct": 0.34443515132414665,
-        "top5_pct": 0.466102477849694,
-        "hhi": 0.06399099538220834,
-        "token_count": 174,
-        "snapshot_date": 1797386603
+        "top1_pct": 0.12353555894827585,
+        "top3_pct": 0.3494316240807708,
+        "top5_pct": 0.4743542785064544,
+        "hhi": 0.0639813506002871,
+        "token_count": 173,
+        "snapshot_date": 1797430559
       },
       "va_mechanism": "fee-share-lockers",
       "va_status": "executing",
@@ -15759,10 +15759,10 @@
       "va_tracking_source": "dune",
       "va_last_verified": "2026-04-17",
       "va_notes": "80% of swap fees + all YT yield → vePENDLE. Smart contract enforced, no governance discretion. sPENDLE provides liquid staking alternative.",
-      "accrual_annual_est": 4130076,
-      "accrual_yield_mcap": 2.73651020375521,
-      "accrual_yield_fdv": 1.6930446088138689,
-      "dilution_pct": 38.131251609059326
+      "accrual_annual_est": 4127916,
+      "accrual_yield_mcap": 2.920014878231275,
+      "accrual_yield_fdv": 1.8061715986670497,
+      "dilution_pct": 38.14512352493173
     },
     {
       "symbol": "LDO",
@@ -15771,38 +15771,38 @@
       "coingecko_id": "lido-dao",
       "defillama_slug": "lido",
       "image": "https://coin-images.coingecko.com/coins/images/13573/large/Lido_DAO.png?1696513326",
-      "price": 0.186521,
-      "price_change_24h_pct": 2.9601,
-      "volume_24h": 15051965,
-      "market_cap": 153550116,
-      "fdv": 186590766,
+      "price": 0.18211,
+      "price_change_24h_pct": 0.27593,
+      "volume_24h": 13396303,
+      "market_cap": 149862472,
+      "fdv": 182109621,
       "circulating_supply": 822924517.8454174,
       "total_supply": 1000000000,
       "ath": 7.3,
-      "ath_change_pct": -97.44592,
-      "tvl": 13406916184,
+      "ath_change_pct": -97.50633,
+      "tvl": 13214937047,
       "tvl_change_1d": null,
       "tvl_change_7d": null,
-      "tvl_days_bd": 37650.68766847896,
-      "fees_24h": 975612.42,
-      "fees_7d": 6770658,
-      "fees_30d": 35659893.970000006,
-      "fees_1y": 552919396.9700001,
-      "fees_change_1d": 6.25,
-      "revenue_24h": 58305.19,
-      "revenue_7d": 426273.9,
-      "revenue_30d": 2160413.11,
-      "revenue_1y": 30584185.11,
+      "tvl_days_bd": 37650.43451243996,
+      "fees_24h": 981443.42,
+      "fees_7d": 6776489,
+      "fees_30d": 35665724.970000006,
+      "fees_1y": 552925227.9700001,
+      "fees_change_1d": 6.89,
+      "revenue_24h": 57453.99,
+      "revenue_7d": 426622.9,
+      "revenue_30d": 2160762.11,
+      "revenue_1y": 30584534.11,
       "holders_revenue_24h": null,
       "holders_revenue_7d": null,
       "holders_revenue_30d": 1827254,
       "holders_revenue_1y": 8889005,
       "holders_revenue_annualized": 21927048,
-      "mcap_to_fees": 0.3588300910475197,
-      "fdv_to_fees": 0.4360425331909644,
-      "mcap_to_revenue": 5.922868612845994,
-      "fdv_to_revenue": 7.1973412992295716,
-      "mcap_to_tvl": 0.011453052580670926,
+      "mcap_to_fees": 0.3501552076633234,
+      "fdv_to_fees": 0.4255010030712968,
+      "mcap_to_revenue": 5.779691931627463,
+      "fdv_to_revenue": 7.02335610188944,
+      "mcap_to_tvl": 0.011340384858966934,
       "tvl_history": [
         {
           "date": 1789776000,
@@ -16158,18 +16158,14 @@
         },
         {
           "date": 1797379200,
-          "value": 13350470790
+          "value": 13289293888
         },
         {
-          "date": 1797390719,
-          "value": 13406916185
+          "date": 1797432155,
+          "value": 13214937048
         }
       ],
       "fees_history": [
-        {
-          "date": 1789603200,
-          "value": 1624214
-        },
         {
           "date": 1789689600,
           "value": 1739246
@@ -16524,38 +16520,42 @@
         },
         {
           "date": 1797292800,
-          "value": 975612.42
+          "value": 981443.42
+        },
+        {
+          "date": 1797379200,
+          "value": 942744
         }
       ],
       "token_breakdown": [
         {
           "symbol": "WETH",
-          "usd": 13401694250.95295,
-          "pct": 0.9996105043886039
+          "usd": 13209796643.84729,
+          "pct": 0.9996110155596344
         },
         {
           "symbol": "SOL",
-          "usd": 2841758.79202,
-          "pct": 0.00021196215092281133
+          "usd": 2836503.5104,
+          "pct": 0.0002146437398784676
         },
         {
           "symbol": "WSTETH",
-          "usd": 2004897.6752,
-          "pct": 0.00014954204586570876
+          "usd": 1924341.64255,
+          "pct": 0.00014561867646078035
         },
         {
           "symbol": "WMATIC",
-          "usd": 375278.54957,
-          "pct": 0.000027991414607538667
+          "usd": 379559.73942,
+          "pct": 0.000028722024026304347
         }
       ],
       "concentration": {
-        "top1_pct": 0.9996105043886039,
-        "top3_pct": 0.9999720085853925,
+        "top1_pct": 0.9996110155596344,
+        "top3_pct": 0.9999712779759737,
         "top5_pct": 1,
-        "hhi": 0.9992212285583353,
+        "hhi": 0.9992222505298523,
         "token_count": 4,
-        "snapshot_date": 1797390719
+        "snapshot_date": 1797432155
       },
       "va_mechanism": "buyback",
       "va_status": "conditional",
@@ -16576,15 +16576,15 @@
       "coingecko_id": "canton-network",
       "defillama_slug": null,
       "image": "https://coin-images.coingecko.com/coins/images/70468/large/Canton-Ticker_%281%29.png?1762826299",
-      "price": 0.073576,
-      "price_change_24h_pct": 5.02397,
-      "volume_24h": 13126599,
-      "market_cap": 2959653802,
-      "fdv": 2959653802,
-      "circulating_supply": 40228623209.746765,
-      "total_supply": 40228623209.746765,
+      "price": 0.072446,
+      "price_change_24h_pct": -0.64099,
+      "volume_24h": 11809932,
+      "market_cap": 2914572283,
+      "fdv": 2914572283,
+      "circulating_supply": 40231178313.98817,
+      "total_supply": 40231178313.98817,
       "ath": 0.194152,
-      "ath_change_pct": -62.10379,
+      "ath_change_pct": -62.68607,
       "tvl": null,
       "tvl_change_1d": null,
       "tvl_change_7d": null,
@@ -16631,38 +16631,38 @@
       "coingecko_id": "gmx",
       "defillama_slug": "gmx",
       "image": "https://coin-images.coingecko.com/coins/images/18323/large/arbit.png?1696517814",
-      "price": 6.48,
-      "price_change_24h_pct": -2.26105,
-      "volume_24h": 5366510,
-      "market_cap": 69571483,
-      "fdv": 69571483,
-      "circulating_supply": 10753736.560706472,
-      "total_supply": 10753736.560706472,
+      "price": 6.19,
+      "price_change_24h_pct": -4.17164,
+      "volume_24h": 3019083,
+      "market_cap": 66563595,
+      "fdv": 66563595,
+      "circulating_supply": 10753752.697221208,
+      "total_supply": 10753752.697221208,
       "ath": 91.07,
-      "ath_change_pct": -92.88595,
-      "tvl": 159373364,
+      "ath_change_pct": -93.20306,
+      "tvl": 155805097,
       "tvl_change_1d": null,
       "tvl_change_7d": null,
-      "tvl_days_bd": 797.9763347339996,
+      "tvl_days_bd": 797.9721081899996,
       "fees_24h": 111414,
       "fees_7d": 544901,
       "fees_30d": 3469946,
       "fees_1y": 53146697,
       "fees_change_1d": -7.48,
-      "revenue_24h": 92401,
+      "revenue_24h": 99934,
       "revenue_7d": 405963,
       "revenue_30d": 2515550,
       "revenue_1y": 22163505,
-      "holders_revenue_24h": 89908,
+      "holders_revenue_24h": 95402,
       "holders_revenue_7d": 347390,
       "holders_revenue_30d": 2147842,
       "holders_revenue_1y": 14536182,
       "holders_revenue_annualized": 25774104,
-      "mcap_to_fees": 1.670810895424117,
-      "fdv_to_fees": 1.670810895424117,
-      "mcap_to_revenue": 2.304714111559434,
-      "fdv_to_revenue": 2.304714111559434,
-      "mcap_to_tvl": 0.4365314331948217,
+      "mcap_to_fees": 1.598574228532663,
+      "fdv_to_fees": 1.598574228532663,
+      "mcap_to_revenue": 2.2050709586372763,
+      "fdv_to_revenue": 2.2050709586372763,
+      "mcap_to_tvl": 0.42722347523714194,
       "tvl_history": [
         {
           "date": 1789776000,
@@ -17018,18 +17018,14 @@
         },
         {
           "date": 1797379200,
-          "value": 157350288
+          "value": 156692011
         },
         {
-          "date": 1797390923,
-          "value": 159373366
+          "date": 1797432779,
+          "value": 155805099
         }
       ],
       "fees_history": [
-        {
-          "date": 1789603200,
-          "value": 149482
-        },
         {
           "date": 1789689600,
           "value": 191072
@@ -17385,92 +17381,96 @@
         {
           "date": 1797292800,
           "value": 111414
+        },
+        {
+          "date": 1797379200,
+          "value": 50473
         }
       ],
       "token_breakdown": [
         {
           "symbol": "USDC",
-          "usd": 62526616.53475,
-          "pct": 0.39232788820445524
+          "usd": 60558329.369550005,
+          "pct": 0.38868002033164095
         },
         {
           "symbol": "USDG",
-          "usd": 31183203.56176,
-          "pct": 0.19566132119168353
+          "usd": 31486313.39013,
+          "pct": 0.20208782270003836
         },
         {
           "symbol": "WETH",
-          "usd": 27733059.56044,
-          "pct": 0.17401313702539536
+          "usd": 26634211.85406,
+          "pct": 0.1709457000007429
         },
         {
           "symbol": "WBTC",
-          "usd": 24982344.33061,
-          "pct": 0.15675357050829034
+          "usd": 24289793.509810004,
+          "pct": 0.1558985780078574
         },
         {
           "symbol": "AVALANCHEUSDC",
-          "usd": 2987881.99222,
-          "pct": 0.018747686940013955
-        },
-        {
-          "symbol": "WAVAX",
-          "usd": 1662925.2529,
-          "pct": 0.010434147709712233
+          "usd": 2985332.45044,
+          "pct": 0.01916068507195592
         },
         {
           "symbol": "WSOL",
-          "usd": 1660777.24423,
-          "pct": 0.010420669870160854
+          "usd": 1677436.8665,
+          "pct": 0.010766251350786047
+        },
+        {
+          "symbol": "WAVAX",
+          "usd": 1651740.23268,
+          "pct": 0.01060132328457961
         },
         {
           "symbol": "LINK",
-          "usd": 1490180.26816,
-          "pct": 0.009350246503842736
+          "usd": 1452715.90769,
+          "pct": 0.00932393040586356
         },
         {
           "symbol": "GMX",
-          "usd": 1114176.82431,
-          "pct": 0.006990985036347712
+          "usd": 1094805.53067,
+          "pct": 0.007026763128210955
         },
         {
           "symbol": "SOL",
-          "usd": 1099163.15769,
-          "pct": 0.006896780672739508
+          "usd": 1080045.46379,
+          "pct": 0.0069320289577881585
         },
         {
           "symbol": "BTC.B",
-          "usd": 912341.87219,
-          "pct": 0.005724556674802216
+          "usd": 886638.26892,
+          "pct": 0.005690688365718324
         },
         {
           "symbol": "ARB",
-          "usd": 460013.78622,
-          "pct": 0.002886390585237029
+          "usd": 456897.93332,
+          "pct": 0.00293249665010734
         },
         {
           "symbol": "FRAX",
-          "usd": 380026.44294,
-          "pct": 0.0023845040733595363
+          "usd": 379871.26345,
+          "pct": 0.0024381182892306277
         },
         {
           "symbol": "UNI",
-          "usd": 247952.13839,
-          "pct": 0.00155579406373706
+          "usd": 241380.70924999999,
+          "pct": 0.0015492478071254471
         },
         {
           "symbol": "AAVE",
-          "usd": 231404.1162,
-          "pct": 0.0014519622724205568
+          "usd": 236004.0774,
+          "pct": 0.0015147391045484482
         }
       ],
       "concentration": {
-        "top1_pct": 0.39232788820445524,
-        "top3_pct": 0.7620023464215342,
-        "top5_pct": 0.9375036038698386,
-        "hhi": 0.24786361542290788,
+        "top1_pct": 0.38868002033164095,
+        "top3_pct": 0.7617135430324221,
+        "top5_pct": 0.9367728061122353,
+        "hhi": 0.24627258537529348,
         "token_count": 39,
-        "snapshot_date": 1797390923
+        "snapshot_date": 1797432779
       },
       "va_mechanism": "buyback",
       "va_status": "paused",
@@ -17480,8 +17480,8 @@
       "va_last_verified": "2026-04-19",
       "va_notes": "27% of V2 fees (30% V1) → algorithmic weekly Deposit-Buy-Withdraw cycle. Buybacks ARE executing on-chain (2M+ GMX repurchased since end-2024, verified in GMX dApp). PAUSED status = distribution suspended until GMX >= $90 (March 2026 DAO vote). Current price $6.20 = 14.5x below gate. Accumulating in Treasury.",
       "accrual_annual_est": 25774104,
-      "accrual_yield_mcap": 37.04693775177971,
-      "accrual_yield_fdv": 37.04693775177971,
+      "accrual_yield_mcap": 38.72102160347559,
+      "accrual_yield_fdv": 38.72102160347559,
       "dilution_pct": 0
     },
     {
@@ -17491,19 +17491,19 @@
       "coingecko_id": "dydx-chain",
       "defillama_slug": "dydx",
       "image": "https://coin-images.coingecko.com/coins/images/32594/large/dydx.png?1698673495",
-      "price": 0.053069,
-      "price_change_24h_pct": 0.76074,
-      "volume_24h": 2525480,
-      "market_cap": 44859582,
-      "fdv": 50810955,
+      "price": 0.050915,
+      "price_change_24h_pct": -1.51908,
+      "volume_24h": 1957135,
+      "market_cap": 43078990,
+      "fdv": 48794138,
       "circulating_supply": 846094216.4335754,
       "total_supply": 958342751,
       "ath": 4.52,
-      "ath_change_pct": -98.82556,
-      "tvl": 58743300,
+      "ath_change_pct": -98.87322,
+      "tvl": 58611494,
       "tvl_change_1d": null,
       "tvl_change_7d": null,
-      "tvl_days_bd": 847.4384348800002,
+      "tvl_days_bd": 847.4383030740003,
       "fees_24h": 10043,
       "fees_7d": 51728,
       "fees_30d": 199774,
@@ -17518,11 +17518,11 @@
       "holders_revenue_30d": 193838,
       "holders_revenue_1y": 3175247,
       "holders_revenue_annualized": 2326056,
-      "mcap_to_fees": 18.712637780692184,
-      "fdv_to_fees": 21.195181805440146,
-      "mcap_to_revenue": 19.225480212913677,
-      "fdv_to_revenue": 21.776061354110418,
-      "mcap_to_tvl": 0.7636544422938446,
+      "mcap_to_fees": 17.96988513687133,
+      "fdv_to_fees": 20.353890729858072,
+      "mcap_to_revenue": 18.462371536081324,
+      "fdv_to_revenue": 20.911713680818053,
+      "mcap_to_tvl": 0.7349921842975031,
       "tvl_history": [
         {
           "date": 1789776000,
@@ -17881,8 +17881,8 @@
           "value": 58710547
         },
         {
-          "date": 1797390755,
-          "value": 58743300
+          "date": 1797432443,
+          "value": 58611494
         }
       ],
       "fees_history": [
@@ -18250,32 +18250,32 @@
       "token_breakdown": [
         {
           "symbol": "USDC",
-          "usd": 54975910.70412,
-          "pct": 0.9358668938239495
+          "usd": 54929418.23823,
+          "pct": 0.9371782477913196
         },
         {
           "symbol": "WETH",
-          "usd": 2230506.83364,
-          "pct": 0.03797040331512546
+          "usd": 2145338.89098,
+          "pct": 0.03660269864951689
         },
         {
           "symbol": "DAI",
-          "usd": 1536734.01726,
-          "pct": 0.026160157657177944
+          "usd": 1536594.07935,
+          "pct": 0.02621659928394232
         },
         {
           "symbol": "SAI",
-          "usd": 149.51367,
-          "pct": 0.000002545203747150163
+          "usd": 143.84874,
+          "pct": 0.000002454275221257708
         }
       ],
       "concentration": {
-        "top1_pct": 0.9358668938239495,
-        "top3_pct": 0.9999974547962529,
+        "top1_pct": 0.9371782477913196,
+        "top3_pct": 0.9999975457247788,
         "top5_pct": 1,
-        "hhi": 0.8779729483387273,
+        "hhi": 0.8803301357656738,
         "token_count": 4,
-        "snapshot_date": 1797390755
+        "snapshot_date": 1797432443
       },
       "va_mechanism": "buyback",
       "va_status": "executing",
@@ -18285,8 +18285,8 @@
       "va_last_verified": "2026-04-20",
       "va_notes": "75% of fees → TWAP buyback by Treasury SubDAO (on-chain, verifiable). 8.46M DYDX repurchased through Jan 2026. Stakers earn 15% of fees in USDC. WARNING: forward fee run rate $3.9M/yr (84% YoY collapse). Bought tokens are staked to validators, not burned. accrual_pct=0.75 but accrual_annual_est will be severely overstated if DeFi Llama reports TTM fees — use ann_rev_override in DEEP_DIVES.",
       "accrual_annual_est": 2326056,
-      "accrual_yield_mcap": 5.185193210226524,
-      "accrual_yield_fdv": 4.577863179308478,
+      "accrual_yield_mcap": 5.399513776901454,
+      "accrual_yield_fdv": 4.767080832537712,
       "dilution_pct": 11.712775460480795
     },
     {
@@ -18296,19 +18296,19 @@
       "coingecko_id": "gains-network",
       "defillama_slug": "gains-network",
       "image": "https://coin-images.coingecko.com/coins/images/19737/large/logo.png?1696519161",
-      "price": 0.166014,
-      "price_change_24h_pct": 6.91603,
-      "volume_24h": 1026873,
-      "market_cap": 3996281,
-      "fdv": 3996281,
+      "price": 0.156846,
+      "price_change_24h_pct": -5.44269,
+      "volume_24h": 263704,
+      "market_cap": 3775661,
+      "fdv": 3775661,
       "circulating_supply": 24072438,
       "total_supply": 24072438,
       "ath": 12.48,
-      "ath_change_pct": -98.66967,
-      "tvl": 5289257.096890001,
+      "ath_change_pct": -98.74313,
+      "tvl": 5305429.16272,
       "tvl_change_1d": null,
       "tvl_change_7d": null,
-      "tvl_days_bd": 45.110233751999985,
+      "tvl_days_bd": 45.11554282999999,
       "fees_24h": null,
       "fees_7d": null,
       "fees_30d": 222703,
@@ -18323,16 +18323,12 @@
       "holders_revenue_30d": 44786.14,
       "holders_revenue_1y": 2231871.14,
       "holders_revenue_annualized": 537433.6799999999,
-      "mcap_to_fees": 1.4953701416984355,
-      "fdv_to_fees": 1.4953701416984355,
-      "mcap_to_revenue": 1.917454034239214,
-      "fdv_to_revenue": 1.917454034239214,
-      "mcap_to_tvl": 0.7555467482096399,
+      "mcap_to_fees": 1.4128162470495085,
+      "fdv_to_fees": 1.4128162470495085,
+      "mcap_to_revenue": 1.8115984377399048,
+      "fdv_to_revenue": 1.8115984377399048,
+      "mcap_to_tvl": 0.7116598646779942,
       "tvl_history": [
-        {
-          "date": 1789689600,
-          "value": 11854191
-        },
         {
           "date": 1789776000,
           "value": 12619684
@@ -18686,8 +18682,12 @@
           "value": 5555726
         },
         {
-          "date": 1797391079,
-          "value": 5289257
+          "date": 1797379200,
+          "value": 5292906
+        },
+        {
+          "date": 1797432203,
+          "value": 5305429
         }
       ],
       "fees_history": [
@@ -19055,37 +19055,37 @@
       "token_breakdown": [
         {
           "symbol": "USDC",
-          "usd": 3648353.42491,
-          "pct": 0.6897667022189513
+          "usd": 3695279.0417,
+          "pct": 0.6965089775720349
         },
         {
           "symbol": "DAI",
-          "usd": 955560.01471,
-          "pct": 0.1806605345903594
+          "usd": 946308.39083,
+          "pct": 0.17836604010873797
         },
         {
           "symbol": "WETH",
-          "usd": 608729.94,
-          "pct": 0.11508798473001501
+          "usd": 587048.36954,
+          "pct": 0.11065049622491559
         },
         {
           "symbol": "USDM",
-          "usd": 40500.35686,
-          "pct": 0.007657097418050177
+          "usd": 40365.07636,
+          "pct": 0.007608258469213377
         },
         {
           "symbol": "APE",
-          "usd": 36113.36041,
-          "pct": 0.006827681042623941
+          "usd": 36428.28428,
+          "pct": 0.006866227625098008
         }
       ],
       "concentration": {
-        "top1_pct": 0.6897667022189513,
-        "top3_pct": 0.9855152215393259,
+        "top1_pct": 0.6965089775720349,
+        "top3_pct": 0.9855255139056885,
         "top5_pct": 1,
-        "hhi": 0.5217668248469873,
+        "hhi": 0.5292877630960673,
         "token_count": 5,
-        "snapshot_date": 1797391079
+        "snapshot_date": 1797432203
       },
       "va_mechanism": "buyback-burn",
       "va_status": "executing",
@@ -19095,8 +19095,8 @@
       "va_last_verified": "2026-04-16",
       "va_notes": "MODEL CHANGED LATE 2024: SSS (real yield in DAI) discontinued. Now pure BB&B: algorithmic GNS buyback at 1hr TWAP +1% premium, then permanent burn. Stakers earn ZERO cash yield. DeFi Llama confirmed (2026-04-16): fees_1y $5.19M, revenue_1y $3.32M, holdersRevenue_1y $2.37M. Revenue collapsed ~83% from 2024 peak ($24.5M gross → $5.19M). Verdict PASS: Token FV $18.5M ≈ Mcap $16.81M (+10% only), Kelly negative. Upgrade trigger: quarterly fees >$3.75M (→ $15M annualized) for 2 consecutive quarters. accrual_pct=0.46 (holders rev $2.37M / gross fees $5.19M).",
       "accrual_annual_est": 537433.6799999999,
-      "accrual_yield_mcap": 13.448345599320968,
-      "accrual_yield_fdv": 13.448345599320968,
+      "accrual_yield_mcap": 14.234161382602938,
+      "accrual_yield_fdv": 14.234161382602938,
       "dilution_pct": 0
     },
     {
@@ -19106,15 +19106,15 @@
       "coingecko_id": "ether-fi",
       "defillama_slug": "ether-fi",
       "image": "https://coin-images.coingecko.com/coins/images/35958/large/etherfi.jpeg?1710254562",
-      "price": 0.353876,
-      "price_change_24h_pct": 7.12548,
-      "volume_24h": 27187511,
-      "market_cap": 353444177,
-      "fdv": 353444177,
+      "price": 0.352949,
+      "price_change_24h_pct": 4.18461,
+      "volume_24h": 20495403,
+      "market_cap": 352432467,
+      "fdv": 352432467,
       "circulating_supply": 998535999,
       "total_supply": 998535999,
       "ath": 8.53,
-      "ath_change_pct": -95.85087,
+      "ath_change_pct": -95.86173,
       "tvl": null,
       "tvl_change_1d": null,
       "tvl_change_7d": null,
@@ -19124,7 +19124,7 @@
       "fees_30d": null,
       "fees_1y": null,
       "fees_change_1d": null,
-      "revenue_24h": 98427,
+      "revenue_24h": 93865,
       "revenue_7d": 683982,
       "revenue_30d": 3141422,
       "revenue_1y": 42878275,
@@ -19135,8 +19135,8 @@
       "holders_revenue_annualized": 4308947,
       "mcap_to_fees": null,
       "fdv_to_fees": null,
-      "mcap_to_revenue": 9.375907285511678,
-      "fdv_to_revenue": 9.375907285511678,
+      "mcap_to_revenue": 9.349069386411632,
+      "fdv_to_revenue": 9.349069386411632,
       "mcap_to_tvl": null,
       "tvl_history": [],
       "fees_history": [],
@@ -19150,8 +19150,8 @@
       "va_last_verified": "2026-05-29",
       "va_notes": "10% of protocol revenue allocated to ETHFI value accrual: 5% → buyback+burn (open market), 5% → sETHFI staker distributions (DAO Proposal #8). Additional $50M treasury buyback approved Nov 2025 (triggers at price < $3 — ACTIVE at $0.45). $6.5M+ cumulative buybacks verified on-chain, >85% burned. Revenue ~$55-65M/yr at $2,340 ETH (severely ETH-price dependent). NOTE: DL splits ether.fi across 3 sub-protocols (no parent fees endpoint) — our TP buyback proxy aggregates them via scripts/onchain/proxy/fetch-etherfi-buybacks.js. accrual_pct corrected from 1.0 to 0.10 on 2026-05-29.",
       "accrual_annual_est": 4287827.5,
-      "accrual_yield_mcap": 1.213155507722511,
-      "accrual_yield_fdv": 1.213155507722511,
+      "accrual_yield_mcap": 1.2166380516809765,
+      "accrual_yield_fdv": 1.2166380516809765,
       "dilution_pct": 0
     },
     {
@@ -19161,38 +19161,38 @@
       "coingecko_id": "curve-dao-token",
       "defillama_slug": "curve-dex",
       "image": "https://coin-images.coingecko.com/coins/images/12124/large/Curve.png?1696511967",
-      "price": 0.124875,
-      "price_change_24h_pct": 8.13612,
-      "volume_24h": 33978257,
-      "market_cap": 199232805,
-      "fdv": 305085454,
-      "circulating_supply": 1595186254,
-      "total_supply": 2442710791.1745214,
+      "price": 0.120833,
+      "price_change_24h_pct": 0.85931,
+      "volume_24h": 28122670,
+      "market_cap": 192758905,
+      "fdv": 295171507,
+      "circulating_supply": 1595256057,
+      "total_supply": 2442813917.607654,
       "ath": 15.37,
-      "ath_change_pct": -99.18765,
-      "tvl": 857846158.57672,
+      "ath_change_pct": -99.21395,
+      "tvl": 851841567.00728,
       "tvl_change_1d": null,
       "tvl_change_7d": null,
-      "tvl_days_bd": 11056.350814722016,
-      "fees_24h": 166943,
-      "fees_7d": 677827,
-      "fees_30d": 5665404,
-      "fees_1y": 53271185,
-      "fees_change_1d": 93.23,
-      "revenue_24h": 15361,
-      "revenue_7d": 197259,
-      "revenue_30d": 1406404,
-      "revenue_1y": 22053591,
-      "holders_revenue_24h": 13825,
-      "holders_revenue_7d": 189653,
-      "holders_revenue_30d": 1341406,
-      "holders_revenue_1y": 21547938,
-      "holders_revenue_annualized": 16096872,
-      "mcap_to_fees": 2.9305471860435723,
-      "fdv_to_fees": 4.4875507260088305,
-      "mcap_to_revenue": 11.805095655302459,
-      "fdv_to_revenue": 18.07715836511652,
-      "mcap_to_tvl": 0.23224770899546082,
+      "tvl_days_bd": 11056.344810131017,
+      "fees_24h": 88161,
+      "fees_7d": 639167,
+      "fees_30d": 5626744,
+      "fees_1y": 53232525,
+      "fees_change_1d": 2.04,
+      "revenue_24h": 13419,
+      "revenue_7d": 196734,
+      "revenue_30d": 1405879,
+      "revenue_1y": 22053066,
+      "holders_revenue_24h": 12078,
+      "holders_revenue_7d": 189179,
+      "holders_revenue_30d": 1340932,
+      "holders_revenue_1y": 21547464,
+      "holders_revenue_annualized": 16091184,
+      "mcap_to_fees": 2.854802365867957,
+      "fdv_to_fees": 4.371555838213598,
+      "mcap_to_revenue": 11.425764296453204,
+      "fdv_to_revenue": 17.49626076165398,
+      "mcap_to_tvl": 0.2262849248801129,
       "tvl_history": [
         {
           "date": 1789776000,
@@ -19551,15 +19551,11 @@
           "value": 858793183
         },
         {
-          "date": 1797385475,
-          "value": 857846158
+          "date": 1797429527,
+          "value": 851841567
         }
       ],
       "fees_history": [
-        {
-          "date": 1789603200,
-          "value": 45573
-        },
         {
           "date": 1789689600,
           "value": 180793
@@ -19914,93 +19910,97 @@
         },
         {
           "date": 1797292800,
-          "value": 166943
+          "value": 128283
+        },
+        {
+          "date": 1797379200,
+          "value": 88161
         }
       ],
       "token_breakdown": [
         {
           "symbol": "USDT",
-          "usd": 130746833.02828,
-          "pct": 0.15241291427497394
+          "usd": 130241586.70347,
+          "pct": 0.15289414340398375
         },
         {
           "symbol": "USDC",
-          "usd": 92651196.66022,
-          "pct": 0.10800444314390008
+          "usd": 92598535.37165,
+          "pct": 0.10870394091824061
         },
         {
           "symbol": "CRVUSD",
-          "usd": 92078836.857,
-          "pct": 0.10733723749461492
+          "usd": 91770764.85671,
+          "pct": 0.1077321985814018
         },
         {
           "symbol": "CBBTC",
-          "usd": 54698736.54246,
-          "pct": 0.06376287402534735
-        },
-        {
-          "symbol": "STETH",
-          "usd": 47049427.93141,
-          "pct": 0.0548459971068325
+          "usd": 54320704.47334,
+          "pct": 0.06376855342266027
         },
         {
           "symbol": "WETH",
-          "usd": 45565463.12395,
-          "pct": 0.05311612422388811
+          "usd": 46250593.85032,
+          "pct": 0.05429483091886987
+        },
+        {
+          "symbol": "STETH",
+          "usd": 45430436.87037,
+          "pct": 0.05333202631797267
         },
         {
           "symbol": "WBTC",
-          "usd": 34852982.83808,
-          "pct": 0.04062847690068678
+          "usd": 34454238.19146,
+          "pct": 0.040446767950652954
         },
         {
           "symbol": "FRAX",
-          "usd": 29528146.66313,
-          "pct": 0.0344212611642613
+          "usd": 29549045.0577,
+          "pct": 0.034688428226760784
         },
         {
           "symbol": "DOLA",
-          "usd": 28950872.21747,
-          "pct": 0.03374832646625236
+          "usd": 29344034.32007,
+          "pct": 0.03444776054209933
         },
         {
           "symbol": "DAI",
-          "usd": 23029183.51518,
-          "pct": 0.02684535366269702
+          "usd": 23905649.85141,
+          "pct": 0.028063492998350602
         },
         {
           "symbol": "TBTC",
-          "usd": 18898754.07036,
-          "pct": 0.022030470010746435
+          "usd": 18653865.36876,
+          "pct": 0.02189828025685294
         },
         {
           "symbol": "RLUSD",
-          "usd": 14235997.95716,
-          "pct": 0.016595047742334404
+          "usd": 15534542.96736,
+          "pct": 0.0182364227915507
         },
         {
           "symbol": "FRXUSD",
-          "usd": 12683217.61213,
-          "pct": 0.014784955886696627
-        },
-        {
-          "symbol": "PYUSD",
-          "usd": 10623056.74409,
-          "pct": 0.01238340539020911
+          "usd": 12615165.73534,
+          "pct": 0.01480928640247215
         },
         {
           "symbol": "APXUSD",
-          "usd": 10342984.34155,
-          "pct": 0.012056922139407294
+          "usd": 10309010.04645,
+          "pct": 0.012102027472865864
+        },
+        {
+          "symbol": "PYUSD",
+          "usd": 9951564.89734,
+          "pct": 0.011682412883775277
         }
       ],
       "concentration": {
-        "top1_pct": 0.15241291427497394,
-        "top3_pct": 0.36775459491348894,
-        "top5_pct": 0.4863634660456688,
-        "hhi": 0.06348457098809641,
-        "token_count": 632,
-        "snapshot_date": 1797385475
+        "top1_pct": 0.15289414340398375,
+        "top3_pct": 0.36933028290362613,
+        "top5_pct": 0.48739366724515626,
+        "hhi": 0.06393921017207439,
+        "token_count": 629,
+        "snapshot_date": 1797429527
       },
       "va_mechanism": "fee-share-lockers",
       "va_status": "executing",
@@ -20009,10 +20009,10 @@
       "va_tracking_source": "defillama",
       "va_last_verified": "2026-04-19",
       "va_notes": "50% of admin fee (not 50% of total trading fees) → veCRV weekly, swapped to crvUSD. Effective rate: 12.3% of gross user fees (DL holdersRevenue $4.8M / gross fees $39M). Plus crvUSD borrow fees ~$1.35M/yr fwd. Combined veCRV income ~$6M/yr. PASS verdict: Token FV $0.058 vs $0.23 current (-75%). Emissions ~$23-30M/yr >> $6M revenue. Egorov loan overhang largely resolved by early 2025. FDV $546.7M primary (>30% supply not circulating). accrual_pct=0.123 reflects true holdersRevenue/fees ratio — NOT 50%.",
-      "accrual_annual_est": 6552355.755,
-      "accrual_yield_mcap": 3.288793607558755,
-      "accrual_yield_fdv": 2.1477116227901183,
-      "dilution_pct": 34.69606554474706
+      "accrual_annual_est": 6547600.575,
+      "accrual_yield_mcap": 3.3967824080552855,
+      "accrual_yield_fdv": 2.2182359813611683,
+      "dilution_pct": 34.6959649483945
     },
     {
       "symbol": "ORCA",
@@ -20021,38 +20021,38 @@
       "coingecko_id": "orca",
       "defillama_slug": "orca",
       "image": "https://coin-images.coingecko.com/coins/images/17547/large/Orca_Logo.png?1696517083",
-      "price": 0.950188,
-      "price_change_24h_pct": 2.43326,
-      "volume_24h": 6313091,
-      "market_cap": 57811628,
-      "fdv": 71314700,
-      "circulating_supply": 60798724.339735,
-      "total_supply": 74999492.676874,
+      "price": 0.910364,
+      "price_change_24h_pct": -1.97021,
+      "volume_24h": 5831971,
+      "market_cap": 55348992,
+      "fdv": 68276865,
+      "circulating_supply": 60798724.12149301,
+      "total_supply": 74999492.458632,
       "ath": 20.33,
-      "ath_change_pct": -95.32668,
-      "tvl": 193307477,
+      "ath_change_pct": -95.52254,
+      "tvl": 193218601,
       "tvl_change_1d": null,
       "tvl_change_7d": null,
-      "tvl_days_bd": 522.2936917910008,
+      "tvl_days_bd": 522.2936029360009,
       "fees_24h": 104733,
       "fees_7d": 768197,
       "fees_30d": 4686366,
       "fees_1y": 59582031,
       "fees_change_1d": -12.57,
-      "revenue_24h": 13627,
+      "revenue_24h": 16085,
       "revenue_7d": 99864,
       "revenue_30d": 609226,
       "revenue_1y": 7439816,
-      "holders_revenue_24h": 1258,
+      "holders_revenue_24h": 1485,
       "holders_revenue_7d": 9219,
       "holders_revenue_30d": 56236,
       "holders_revenue_1y": 2573526,
       "holders_revenue_annualized": 674832,
-      "mcap_to_fees": 1.0280109719698944,
-      "fdv_to_fees": 1.26812367336795,
-      "mcap_to_revenue": 7.907797215920966,
-      "fdv_to_revenue": 9.754822786070632,
-      "mcap_to_tvl": 0.29906565900707505,
+      "mcap_to_fees": 0.9842201825465616,
+      "fdv_to_fees": 1.2141046495301477,
+      "mcap_to_revenue": 7.5709441159766655,
+      "fdv_to_revenue": 9.339290755811472,
+      "mcap_to_tvl": 0.28645788611211404,
       "tvl_history": [
         {
           "date": 1789776000,
@@ -20408,11 +20408,11 @@
         },
         {
           "date": 1797379200,
-          "value": 193307456
+          "value": 193307477
         },
         {
-          "date": 1797390743,
-          "value": 193307477
+          "date": 1797422831,
+          "value": 193218601
         }
       ],
       "fees_history": [
@@ -20774,7 +20774,7 @@
         },
         {
           "date": 1797379200,
-          "value": 104826
+          "value": 123730
         }
       ],
       "token_breakdown": null,
@@ -20787,9 +20787,9 @@
       "va_last_verified": "2026-04-19",
       "va_notes": "40% of Whirlpool protocol fees → algorithmic xORCA buybacks (increased from 20% in Jan 2026). DL holdersRevenue confirms execution: $77.8K/30d → $933K/yr. 24-month program approved Aug 2025 with ~55K SOL treasury backstop + 30% ongoing fees. DL ratio ~20% (partial-period average since Jan 2026 increase). Deep dive: PASS. Protocol revenue $4.67M/yr fwd (TTM $23.8M, -80%). Token FV $40.9M vs FDV $68.9M (-41%). Upgrade: 30d revenue ≥ $1.67M for 2 consecutive months.",
       "accrual_annual_est": 674832,
-      "accrual_yield_mcap": 1.167294579561053,
-      "accrual_yield_fdv": 0.9462733489729326,
-      "dilution_pct": 18.93448586155275
+      "accrual_yield_mcap": 1.219230875966088,
+      "accrual_yield_fdv": 0.9883757843890459,
+      "dilution_pct": 18.934485916650456
     },
     {
       "symbol": "COW",
@@ -20798,44 +20798,40 @@
       "coingecko_id": "cow-protocol",
       "defillama_slug": "cowswap",
       "image": "https://coin-images.coingecko.com/coins/images/24384/large/CoW-token_logo.png?1719524382",
-      "price": 0.081466,
-      "price_change_24h_pct": 4.08737,
-      "volume_24h": 1375694,
-      "market_cap": 46799975,
-      "fdv": 81463774,
+      "price": 0.078951,
+      "price_change_24h_pct": -0.35477,
+      "volume_24h": 1318361,
+      "market_cap": 45356602,
+      "fdv": 78951324,
       "circulating_supply": 574488169.0034184,
       "total_supply": 1000000000,
       "ath": 2.22,
-      "ath_change_pct": -96.32915,
+      "ath_change_pct": -96.44245,
       "tvl": null,
       "tvl_change_1d": null,
       "tvl_change_7d": null,
       "tvl_days_bd": null,
-      "fees_24h": 49665,
-      "fees_7d": 291898,
-      "fees_30d": 4112028,
-      "fees_1y": 30978138,
-      "fees_change_1d": null,
-      "revenue_24h": 31442,
-      "revenue_7d": 193171,
-      "revenue_30d": 2703172,
-      "revenue_1y": 19998921,
+      "fees_24h": 72351,
+      "fees_7d": 364249,
+      "fees_30d": 4184379,
+      "fees_1y": 31050489,
+      "fees_change_1d": 45.68,
+      "revenue_24h": 52579,
+      "revenue_7d": 245750,
+      "revenue_30d": 2755751,
+      "revenue_1y": 20051500,
       "holders_revenue_24h": null,
       "holders_revenue_7d": null,
       "holders_revenue_30d": null,
       "holders_revenue_1y": null,
       "holders_revenue_annualized": null,
-      "mcap_to_fees": 0.9484366148933486,
-      "fdv_to_fees": 1.6509245154296939,
-      "mcap_to_revenue": 1.4427487102806136,
-      "fdv_to_revenue": 2.5113636251534617,
+      "mcap_to_fees": 0.9032921810699589,
+      "fdv_to_fees": 1.572342514863018,
+      "mcap_to_revenue": 1.3715741492367537,
+      "fdv_to_revenue": 2.3874715095812356,
       "mcap_to_tvl": null,
       "tvl_history": [],
       "fees_history": [
-        {
-          "date": 1789516800,
-          "value": 64700
-        },
         {
           "date": 1789603200,
           "value": 63758
@@ -21191,6 +21187,10 @@
         {
           "date": 1797206400,
           "value": 49665
+        },
+        {
+          "date": 1797292800,
+          "value": 72351
         }
       ],
       "token_breakdown": null,
@@ -21202,9 +21202,9 @@
       "va_tracking_source": "defillama",
       "va_last_verified": "2026-04-17",
       "va_notes": "Net-negative emissions buyback: CIP mandates buybacks ≥ 1.2× weekly token emissions, making supply deflationary. ~80% of DAO revenue estimated to buybacks to maintain the ratio. DL holdersRevenue = $0 (DL does not categorize DAO treasury buybacks as holdersRevenue — cannot confirm execution via API). Protocol revenue $10.4M/yr fwd (TTM $37.6M, -72%). Deep dive: PASS. Token FV $77.7M vs FDV $190.1M primary (-59%). Upgrade: 30d revenue ≥ $1.67M; DL holdersRevenue > $0.",
-      "accrual_annual_est": 15999136.8,
-      "accrual_yield_mcap": 34.186208005453,
-      "accrual_yield_fdv": 19.639572308545393,
+      "accrual_annual_est": 16041200,
+      "accrual_yield_mcap": 35.36684692561405,
+      "accrual_yield_fdv": 20.317835328512032,
       "dilution_pct": 42.551183099658154
     },
     {
@@ -21214,19 +21214,19 @@
       "coingecko_id": "layerzero",
       "defillama_slug": "layerzero",
       "image": "https://coin-images.coingecko.com/coins/images/28206/large/ftxG9_TJ_400x400.jpeg?1696527208",
-      "price": 0.607242,
-      "price_change_24h_pct": 1.89471,
-      "volume_24h": 38848271,
-      "market_cap": 398112504,
-      "fdv": 607419403,
+      "price": 0.610238,
+      "price_change_24h_pct": -1.58638,
+      "volume_24h": 33895468,
+      "market_cap": 399959766,
+      "fdv": 610237861,
       "circulating_supply": 655416178.3426692,
       "total_supply": 1000000000,
       "ath": 7.47,
-      "ath_change_pct": -91.87587,
-      "tvl": 6945648285,
+      "ath_change_pct": -91.83579,
+      "tvl": 6940000947,
       "tvl_change_1d": null,
       "tvl_change_7d": null,
-      "tvl_days_bd": 1658.309905594001,
+      "tvl_days_bd": 1658.264057013001,
       "fees_24h": 11722,
       "fees_7d": 74680,
       "fees_30d": 367442,
@@ -21241,11 +21241,11 @@
       "holders_revenue_30d": 133690,
       "holders_revenue_1y": 2338771,
       "holders_revenue_annualized": 1604280,
-      "mcap_to_fees": 90.28919394081242,
-      "fdv_to_fees": 137.7585675653119,
-      "mcap_to_revenue": 248.15649637220434,
-      "fdv_to_revenue": 378.6243068541651,
-      "mcap_to_tvl": 0.05731826428063943,
+      "mcap_to_fees": 90.70814033235177,
+      "fdv_to_fees": 138.3977745694105,
+      "mcap_to_revenue": 249.30795497045403,
+      "fdv_to_revenue": 380.38114356596105,
+      "mcap_to_tvl": 0.05763108233766066,
       "tvl_history": [
         {
           "date": 1789776000,
@@ -21601,18 +21601,14 @@
         },
         {
           "date": 1797379200,
-          "value": 6985235714
+          "value": 6945034471
         },
         {
-          "date": 1797388331,
-          "value": 6945648312
+          "date": 1797432179,
+          "value": 6940000974
         }
       ],
       "fees_history": [
-        {
-          "date": 1789603200,
-          "value": 10249
-        },
         {
           "date": 1789689600,
           "value": 13987
@@ -21968,92 +21964,96 @@
         {
           "date": 1797292800,
           "value": 11722
+        },
+        {
+          "date": 1797379200,
+          "value": 11070
         }
       ],
       "token_breakdown": [
         {
           "symbol": "USDT",
-          "usd": 3363196716.45356,
-          "pct": 0.4842163848409958
+          "usd": 3377315952.0337,
+          "pct": 0.48664488154515484
         },
         {
           "symbol": "USDE",
-          "usd": 2061506210.06533,
-          "pct": 0.2968054409311208
+          "usd": 2063215631.39346,
+          "pct": 0.297293276910316
         },
         {
           "symbol": "WEETH",
-          "usd": 443418168.49875,
-          "pct": 0.06384114895000523
+          "usd": 427917801.03115,
+          "pct": 0.0616596168529835
         },
         {
           "symbol": "SUSDE",
-          "usd": 130456914.85237,
-          "pct": 0.018782539652909557
+          "usd": 127605787.15355,
+          "pct": 0.018386998449588923
         },
         {
           "symbol": "XAUT",
-          "usd": 115188308.53173,
-          "pct": 0.016584241433251205
+          "usd": 114065601.96009,
+          "pct": 0.01643596339300709
         },
         {
           "symbol": "WSRUSD",
-          "usd": 85824056.10019,
-          "pct": 0.012356521988118041
+          "usd": 86410451.76843,
+          "pct": 0.012451071993956973
         },
         {
           "symbol": "USDC",
-          "usd": 73165841.75942,
-          "pct": 0.010534055060553552
+          "usd": 73294817.62068,
+          "pct": 0.010561211431051102
         },
         {
           "symbol": "THUSD",
-          "usd": 49957091.14249,
-          "pct": 0.007192574241002671
+          "usd": 49993640.41559,
+          "pct": 0.007203693573118532
         },
         {
           "symbol": "APE",
-          "usd": 48809764.5081,
-          "pct": 0.007027387841878823
+          "usd": 48931089.16569,
+          "pct": 0.007050588227190837
         },
         {
           "symbol": "WBTC",
-          "usd": 36189256.46821,
-          "pct": 0.00521034968052611
-        },
-        {
-          "symbol": "PYUSD",
-          "usd": 35181284.98076,
-          "pct": 0.005065226944384018
+          "usd": 35235636.424,
+          "pct": 0.005077180328183439
         },
         {
           "symbol": "USAT",
-          "usd": 34985471.86948,
-          "pct": 0.005037034743676695
+          "usd": 35183558.81864,
+          "pct": 0.005069676351519274
         },
         {
-          "symbol": "RSETH",
-          "usd": 25450896.71123,
-          "pct": 0.003664293895204732
+          "symbol": "PYUSD",
+          "usd": 35164123.91648,
+          "pct": 0.005066875933733724
         },
         {
           "symbol": "O",
-          "usd": 24661630.1948,
-          "pct": 0.003550659216212544
+          "usd": 25850706.32363,
+          "pct": 0.003724885114508226
+        },
+        {
+          "symbol": "RSETH",
+          "usd": 24918084.70716,
+          "pct": 0.003590501615149749
         },
         {
           "symbol": "CAP",
-          "usd": 24268590.21964,
-          "pct": 0.0034940712697094757
+          "usd": 23982273.84183,
+          "pct": 0.0034556585699105392
         }
       ],
       "concentration": {
-        "top1_pct": 0.4842163848409958,
-        "top3_pct": 0.8448629747221218,
-        "top5_pct": 0.8802297558082826,
-        "hhi": 0.3278159360145007,
-        "token_count": 445,
-        "snapshot_date": 1797388331
+        "top1_pct": 0.48664488154515484,
+        "top3_pct": 0.8455977753084544,
+        "top5_pct": 0.8804207371510504,
+        "hhi": 0.3301754036231271,
+        "token_count": 439,
+        "snapshot_date": 1797432179
       },
       "va_mechanism": "buyback-burn",
       "va_status": "executing",
@@ -22063,8 +22063,8 @@
       "va_last_verified": "2026-04-19",
       "va_notes": "Fee switch activated Dec 2025 (97% community vote) — 100% of LZ fees → ZRO burn (DL confirmed: holdersRevenue = fees = $249K/30d). Stargate V2 50% of bridge fees → ZRO buybacks (unverified by DL holdersRevenue). Total ZRO-attributable ~$4.05M/yr. FDV $1.937B primary (74.8% supply not yet circulating). Deep dive: PASS. Token FV $31.6M vs FDV -98.4%. Requires ~$270M/yr in fees to justify FDV (6,500× current). Sept 2025: 50M ZRO buyback from investors at $150M ($3/ZRO).",
       "accrual_annual_est": 1604280,
-      "accrual_yield_mcap": 0.40297151781999796,
-      "accrual_yield_fdv": 0.2641140523461349,
+      "accrual_yield_mcap": 0.4011103456841207,
+      "accrual_yield_fdv": 0.2628942093778085,
       "dilution_pct": 34.45838216573307
     },
     {
@@ -22074,19 +22074,19 @@
       "coingecko_id": "havven",
       "defillama_slug": "synthetix",
       "image": "https://coin-images.coingecko.com/coins/images/3406/large/SNX.png?1696504103",
-      "price": 0.111905,
-      "price_change_24h_pct": 4.38758,
-      "volume_24h": 3102361,
-      "market_cap": 65012314,
-      "fdv": 65059719,
+      "price": 0.106913,
+      "price_change_24h_pct": 0.13196,
+      "volume_24h": 2615832,
+      "market_cap": 62114603,
+      "fdv": 62159895,
       "circulating_supply": 580980590.4572881,
       "total_supply": 581404223.5556631,
       "ath": 28.53,
-      "ath_change_pct": -99.6078,
-      "tvl": 719619,
+      "ath_change_pct": -99.62529,
+      "tvl": 717965,
       "tvl_change_1d": null,
       "tvl_change_7d": null,
-      "tvl_days_bd": 1508.9620310440025,
+      "tvl_days_bd": 1508.9620293900025,
       "fees_24h": 99,
       "fees_7d": 479,
       "fees_30d": 4894,
@@ -22101,11 +22101,11 @@
       "holders_revenue_30d": null,
       "holders_revenue_1y": 6814,
       "holders_revenue_annualized": 6814,
-      "mcap_to_fees": 1107.0071175589158,
-      "fdv_to_fees": 1107.8143134450347,
-      "mcap_to_revenue": 1107.0071175589158,
-      "fdv_to_revenue": 1107.8143134450347,
-      "mcap_to_tvl": 90.34268689403699,
+      "mcap_to_fees": 1057.6659004222859,
+      "fdv_to_fees": 1058.4371168778096,
+      "mcap_to_revenue": 1057.6659004222859,
+      "fdv_to_revenue": 1058.4371168778096,
+      "mcap_to_tvl": 86.51480643206841,
       "tvl_history": [
         {
           "date": 1789776000,
@@ -22464,15 +22464,11 @@
           "value": 719369
         },
         {
-          "date": 1797390743,
-          "value": 719619
+          "date": 1797432155,
+          "value": 717965
         }
       ],
       "fees_history": [
-        {
-          "date": 1789603200,
-          "value": 196
-        },
         {
           "date": 1789689600,
           "value": 615
@@ -22828,32 +22824,36 @@
         {
           "date": 1797292800,
           "value": 99
+        },
+        {
+          "date": 1797379200,
+          "value": 0
         }
       ],
       "token_breakdown": [
         {
           "symbol": "USDT",
-          "usd": 664835.95347,
-          "pct": 0.9238707244723801
+          "usd": 664998.9545,
+          "pct": 0.9262268792298525
         },
         {
           "symbol": "WETH",
-          "usd": 54783.73835,
-          "pct": 0.07612869276180576
+          "usd": 52966.13698,
+          "pct": 0.07377253667523816
         },
         {
           "symbol": "USDC",
-          "usd": 0.41937,
-          "pct": 5.827658141828592e-7
+          "usd": 0.41936,
+          "pct": 5.840949093910657e-7
         }
       ],
       "concentration": {
-        "top1_pct": 0.9238707244723801,
+        "top1_pct": 0.9262268792298525,
         "top3_pct": 1,
         "top5_pct": 1,
-        "hhi": 0.8593326933990815,
+        "hhi": 0.8633386189757122,
         "token_count": 3,
-        "snapshot_date": 1797390743
+        "snapshot_date": 1797432155
       },
       "va_mechanism": "buyback",
       "va_status": "unverified",
@@ -22874,38 +22874,38 @@
       "coingecko_id": "usual",
       "defillama_slug": "usual",
       "image": "https://coin-images.coingecko.com/coins/images/51091/large/USUAL.jpg?1730035787",
-      "price": 0.00994769,
-      "price_change_24h_pct": 5.51051,
-      "volume_24h": 3339819,
-      "market_cap": 19769886,
-      "fdv": 19830783,
-      "circulating_supply": 1987341125.1601467,
-      "total_supply": 1993462715.860649,
+      "price": 0.00964445,
+      "price_change_24h_pct": -0.33775,
+      "volume_24h": 1851714,
+      "market_cap": 19123845,
+      "fdv": 19185793,
+      "circulating_supply": 1982886880.5256581,
+      "total_supply": 1989310074.813359,
       "ath": 1.61,
-      "ath_change_pct": -99.38225,
-      "tvl": 47733843,
+      "ath_change_pct": -99.40108,
+      "tvl": 47713937,
       "tvl_change_1d": null,
       "tvl_change_7d": null,
-      "tvl_days_bd": 290.7364360740001,
+      "tvl_days_bd": 290.7364161680001,
       "fees_24h": 11396,
       "fees_7d": 62212,
       "fees_30d": 545170,
       "fees_1y": 8888213,
       "fees_change_1d": 22.01,
-      "revenue_24h": 11231,
+      "revenue_24h": 51097,
       "revenue_7d": 61068,
       "revenue_30d": 539685,
       "revenue_1y": 8017758,
-      "holders_revenue_24h": 7119,
+      "holders_revenue_24h": 46985,
       "holders_revenue_7d": 31433,
       "holders_revenue_30d": 401885.4,
       "holders_revenue_1y": 1358017.4499999997,
       "holders_revenue_annualized": 4822624.800000001,
-      "mcap_to_fees": 3.0219757139974686,
-      "fdv_to_fees": 3.0312842782985125,
-      "mcap_to_revenue": 3.0526890686233634,
-      "fdv_to_revenue": 3.0620922389912635,
-      "mcap_to_tvl": 0.414169167146253,
+      "mcap_to_fees": 2.9232234899205753,
+      "fdv_to_fees": 2.93269270747351,
+      "mcap_to_revenue": 2.952933192510446,
+      "fdv_to_revenue": 2.9624986489032183,
+      "mcap_to_tvl": 0.4008020759217585,
       "tvl_history": [
         {
           "date": 1789776000,
@@ -23264,15 +23264,11 @@
           "value": 47722292
         },
         {
-          "date": 1797391019,
-          "value": 47733843
+          "date": 1797432323,
+          "value": 47713937
         }
       ],
       "fees_history": [
-        {
-          "date": 1789603200,
-          "value": 8422
-        },
         {
           "date": 1789689600,
           "value": 28513
@@ -23628,52 +23624,56 @@
         {
           "date": 1797292800,
           "value": 11396
+        },
+        {
+          "date": 1797379200,
+          "value": 52367
         }
       ],
       "token_breakdown": [
         {
           "symbol": "USTBL",
           "usd": 36308727.78301,
-          "pct": 0.7606495650870855
+          "pct": 0.7609668903128506
         },
         {
           "symbol": "USYC",
-          "usd": 9757304.09239,
-          "pct": 0.20441060779253825
+          "usd": 9758410.88531,
+          "pct": 0.2045190795493584
         },
         {
           "symbol": "WSTETH",
-          "usd": 1347151.92012,
-          "pct": 0.028222154416134747
+          "usd": 1327448.93583,
+          "pct": 0.02782098824240095
         },
         {
           "symbol": "EUTBL",
-          "usd": 220070.14671,
-          "pct": 0.004610358765088503
+          "usd": 219202.61163,
+          "pct": 0.004594100093988707
         },
         {
           "symbol": "EURC",
-          "usd": 80437.74224,
-          "pct": 0.0016851301983671666
+          "usd": 70104.3011,
+          "pct": 0.001469262495905613
         },
         {
           "symbol": "EUR0",
-          "usd": 20152.4255,
-          "pct": 0.0004221831671887382
+          "usd": 30044.45259,
+          "pct": 0.0006296787316591801
         },
         {
           "symbol": "USDTB",
           "usd": 0.02738,
-          "pct": 5.735972137759622e-10
+          "pct": 5.738365051312906e-10
         }
       ],
       "concentration": {
-        "top1_pct": 0.7606495650870855,
-        "top3_pct": 0.9932823272957585,
-        "top5_pct": 0.9995778162592142,
-        "hhi": 0.6211922207555303,
+        "top1_pct": 0.7609668903128506,
+        "top3_pct": 0.99330695810461,
+        "top5_pct": 0.9993703206945043,
+        "hhi": 0.6216963304221711,
         "token_count": 7,
-        "snapshot_date": 1797391019
+        "snapshot_date": 1797432323
       },
       "va_mechanism": "fee-share",
       "va_status": "executing",
@@ -23683,9 +23683,9 @@
       "va_last_verified": "2026-04-16",
       "va_notes": "Fee switch Jan 7 2025 — up to 100% of protocol revenue to USUALx stakers in USD0. DL holdersRevenue shows near-zero execution: $3.6K/30d (0.16% of $2.22M/30d revenue). TTM distribution rate was 8.4% at peak TVL. TVL collapsed -94% from $1.7B (Jan 2025) to $107.6M. Deep dive: PASS (data gap). Protocol revenue $26.6M/yr is real; if distribution restored to 100%, Token FV $156.9M vs Mcap $23.9M (+556%). Verify USUALx distribution on-chain. Current: near ATL ($0.01049 Oct 2025), current $0.0138.",
       "accrual_annual_est": 8017758,
-      "accrual_yield_mcap": 40.55540836199055,
-      "accrual_yield_fdv": 40.43086952239859,
-      "dilution_pct": 0.3070832803541812
+      "accrual_yield_mcap": 41.92544961538854,
+      "accrual_yield_fdv": 41.790078731694855,
+      "dilution_pct": 0.3228855254404528
     },
     {
       "symbol": "PUMP",
@@ -23694,15 +23694,15 @@
       "coingecko_id": "pump-fun",
       "defillama_slug": "pump.fun",
       "image": "https://coin-images.coingecko.com/coins/images/67164/large/pump.jpg?1751949376",
-      "price": 0.00234959,
-      "price_change_24h_pct": 3.96513,
-      "volume_24h": 78607575,
-      "market_cap": 819832628,
-      "fdv": 1919305271,
-      "circulating_supply": 348864072170.86804,
-      "total_supply": 816723597089.58,
+      "price": 0.00229418,
+      "price_change_24h_pct": 0.32371,
+      "volume_24h": 62040057,
+      "market_cap": 800188594,
+      "fdv": 1873543357,
+      "circulating_supply": 348790417358.3949,
+      "total_supply": 816649942277.1068,
       "ath": 0.00881908,
-      "ath_change_pct": -73.35794,
+      "ath_change_pct": -73.98617,
       "tvl": null,
       "tvl_change_1d": null,
       "tvl_change_7d": null,
@@ -23721,10 +23721,10 @@
       "holders_revenue_30d": 14668067,
       "holders_revenue_1y": 273641136,
       "holders_revenue_annualized": 176016804,
-      "mcap_to_fees": 1.9930832407575962,
-      "fdv_to_fees": 4.665995276206324,
-      "mcap_to_revenue": 2.7023106572411923,
-      "fdv_to_revenue": 6.3263633468397344,
+      "mcap_to_fees": 1.9453269139061204,
+      "fdv_to_fees": 4.554744149155072,
+      "mcap_to_revenue": 2.6375605111547786,
+      "fdv_to_revenue": 6.175524134451185,
       "mcap_to_tvl": null,
       "tvl_history": [],
       "fees_history": [
@@ -24099,9 +24099,9 @@
       "va_last_verified": "2026-04-16",
       "va_notes": "DL confirmed: holdersRevenue $29.1M/30d ≈ fees $22.1M/30d (near-100% of revenue to PUMP buybacks). Protocol revenue = gross fees (100% retention — no LP share). $264.8M/yr fwd (TTM $391.7M, -32%). 23.2% annual buyback yield on Mcap $1.14B. FDV $1.933B primary (41% supply unvested). Deep dive: WATCHLIST. Token FV $1.776B: -8.1% vs FDV, +55.8% vs Mcap. Edge 0.097 bits. ATL Apr 2, 2026 (14 days ago).",
       "accrual_annual_est": 176016804,
-      "accrual_yield_mcap": 21.469846159867643,
-      "accrual_yield_fdv": 9.170860240918913,
-      "dilution_pct": 57.284928044927796
+      "accrual_yield_mcap": 21.996914892291002,
+      "accrual_yield_fdv": 9.394861524947352,
+      "dilution_pct": 57.2900946535495
     },
     {
       "symbol": "RLB",
@@ -24110,15 +24110,15 @@
       "coingecko_id": "rollbit-coin",
       "defillama_slug": null,
       "image": "https://coin-images.coingecko.com/coins/images/24552/large/unziL6wO_400x400.jpg?1696523729",
-      "price": 0.067944,
-      "price_change_24h_pct": 0.51232,
-      "volume_24h": 126369,
-      "market_cap": 102888924,
-      "fdv": 102888924,
-      "circulating_supply": 1514343919.432423,
-      "total_supply": 1514343919.432423,
+      "price": 0.067695,
+      "price_change_24h_pct": 0.99934,
+      "volume_24h": 120552,
+      "market_cap": 102497095,
+      "fdv": 102497095,
+      "circulating_supply": 1514100049.450151,
+      "total_supply": 1514100049.450151,
       "ath": 0.264358,
-      "ath_change_pct": -74.29844,
+      "ath_change_pct": -74.39264,
       "tvl": null,
       "tvl_change_1d": null,
       "tvl_change_7d": null,
@@ -24165,38 +24165,38 @@
       "coingecko_id": "jupiter-exchange-solana",
       "defillama_slug": "jupiter",
       "image": "https://coin-images.coingecko.com/coins/images/34188/large/jup.png?1704266489",
-      "price": 0.185112,
-      "price_change_24h_pct": 2.21166,
-      "volume_24h": 40378103,
-      "market_cap": 614377714,
-      "fdv": 1269983380,
+      "price": 0.179361,
+      "price_change_24h_pct": -1.63342,
+      "volume_24h": 33817170,
+      "market_cap": 595366742,
+      "fdv": 1230685700,
       "circulating_supply": 3319369204.37,
-      "total_supply": 6861485412.894595,
+      "total_supply": 6861485412.891354,
       "ath": 2,
-      "ath_change_pct": -90.74447,
-      "tvl": 1363228493.05804,
+      "ath_change_pct": -91.03199,
+      "tvl": 1351073137.75176,
       "tvl_change_1d": null,
       "tvl_change_7d": null,
-      "tvl_days_bd": 1762.3532135866499,
-      "fees_24h": 297967,
-      "fees_7d": 2590938,
-      "fees_30d": 21362035.97,
-      "fees_1y": 258860476.1100001,
-      "fees_change_1d": -26.43,
-      "revenue_24h": 118772.66,
-      "revenue_7d": 961151.41,
-      "revenue_30d": 7143321.4399999995,
-      "revenue_1y": 86914080.75000001,
+      "tvl_days_bd": 1762.3444358637685,
+      "fees_24h": 367154.89,
+      "fees_7d": 2708382.89,
+      "fees_30d": 21479480.86,
+      "fees_1y": 258977921.0000001,
+      "fees_change_1d": -9.35,
+      "revenue_24h": 118668.66,
+      "revenue_7d": 1011274.41,
+      "revenue_30d": 7193444.4399999995,
+      "revenue_1y": 86964203.75000001,
       "holders_revenue_24h": null,
-      "holders_revenue_7d": 234247,
-      "holders_revenue_30d": 2625854,
-      "holders_revenue_1y": 36196904.54,
-      "holders_revenue_annualized": 31510248,
-      "mcap_to_fees": 2.396688354295161,
-      "fdv_to_fees": 4.954207009198915,
-      "mcap_to_revenue": 7.167274112381723,
-      "fdv_to_revenue": 14.815509734829087,
-      "mcap_to_tvl": 0.4506784571541688,
+      "holders_revenue_7d": 278094,
+      "holders_revenue_30d": 2669701,
+      "holders_revenue_1y": 36240751.54,
+      "holders_revenue_annualized": 32036412,
+      "mcap_to_fees": 2.3098274809359927,
+      "fdv_to_fees": 4.774656442356245,
+      "mcap_to_revenue": 6.897098543054385,
+      "fdv_to_revenue": 14.257028398855148,
+      "mcap_to_tvl": 0.4406621117423104,
       "tvl_history": [
         {
           "date": 1789776000,
@@ -24552,11 +24552,11 @@
         },
         {
           "date": 1797379200,
-          "value": 1355676385.36212
+          "value": 1359054017.7870498
         },
         {
-          "date": 1797391019,
-          "value": 1363228493.05804
+          "date": 1797432155,
+          "value": 1351073137.75176
         }
       ],
       "fees_history": [
@@ -24910,7 +24910,7 @@
         },
         {
           "date": 1797120000,
-          "value": 261366
+          "value": 309623
         },
         {
           "date": 1797206400,
@@ -24918,93 +24918,93 @@
         },
         {
           "date": 1797292800,
-          "value": 297967
+          "value": 367154.89
         }
       ],
       "token_breakdown": [
         {
           "symbol": "SOL",
-          "usd": 560317145.2001201,
-          "pct": 0.3495103272108017
+          "usd": 558192561.91533,
+          "pct": 0.35083500081899377
         },
         {
           "symbol": "USDE",
-          "usd": 257860764.03672,
-          "pct": 0.16084640776271936
+          "usd": 257942072.02006,
+          "pct": 0.16212166414022824
         },
         {
           "symbol": "USDC",
-          "usd": 245240066.92395,
-          "pct": 0.15297396620832565
+          "usd": 237694629.84702,
+          "pct": 0.1493957486121053
         },
         {
           "symbol": "DFDVSOL",
-          "usd": 91472907.73482,
-          "pct": 0.057058268138309255
+          "usd": 91677301.02718,
+          "pct": 0.057620986332370006
         },
         {
           "symbol": "SUSDAI",
-          "usd": 79851043.98132001,
-          "pct": 0.04980887118859716
+          "usd": 79935192.21170999,
+          "pct": 0.05024084005855239
         },
         {
           "symbol": "WBTC",
-          "usd": 73097323.8472,
-          "pct": 0.04559608749245772
+          "usd": 71328640.38935001,
+          "pct": 0.04483145300888334
         },
         {
           "symbol": "PST",
-          "usd": 63342405.44307,
-          "pct": 0.0395112393800116
+          "usd": 63005819.86216,
+          "pct": 0.039600396657193795
         },
         {
           "symbol": "WETH",
-          "usd": 48801324.95399,
-          "pct": 0.030440915826157468
+          "usd": 48432743.23557,
+          "pct": 0.03044093144919897
         },
         {
           "symbol": "USDGO",
-          "usd": 41118675.627299994,
-          "pct": 0.02564869180977787
-        },
-        {
-          "symbol": "USDTB",
-          "usd": 28914382.2666,
-          "pct": 0.018035991391068724
+          "usd": 41286029.5796,
+          "pct": 0.025949081391681235
         },
         {
           "symbol": "INF",
-          "usd": 28895066.40838,
-          "pct": 0.018023942693318418
+          "usd": 28948215.38679,
+          "pct": 0.018194522574941453
+        },
+        {
+          "symbol": "USDTB",
+          "usd": 28918392.05742,
+          "pct": 0.01817577802602083
         },
         {
           "symbol": "JUPUSD",
-          "usd": 14613372.89814,
-          "pct": 0.009115417557780059
+          "usd": 14455578.03743,
+          "pct": 0.009085615034350925
         },
         {
           "symbol": "JAPANSOL",
           "usd": 14389158.39485,
-          "pct": 0.008975558756239538
-        },
-        {
-          "symbol": "CBBTC",
-          "usd": 8387164.1386,
-          "pct": 0.005231680857107851
+          "pct": 0.009043868982990094
         },
         {
           "symbol": "SPYX",
-          "usd": 8294378.69778,
-          "pct": 0.0051738038671581416
+          "usd": 8362590.65445,
+          "pct": 0.005256052658666392
+        },
+        {
+          "symbol": "CBBTC",
+          "usd": 8213542.76139,
+          "pct": 0.005162373127172193
         }
       ],
       "concentration": {
-        "top1_pct": 0.3495103272108017,
-        "top3_pct": 0.6633307011818468,
-        "top5_pct": 0.7701978405087531,
-        "hhi": 0.183320270681026,
-        "token_count": 60,
-        "snapshot_date": 1797391019
+        "top1_pct": 0.35083500081899377,
+        "top3_pct": 0.6623524135713272,
+        "top5_pct": 0.7702142399622497,
+        "hhi": 0.18365055113589404,
+        "token_count": 58,
+        "snapshot_date": 1797432155
       },
       "va_mechanism": "buyback",
       "va_status": "executing",
@@ -25013,10 +25013,10 @@
       "va_tracking_source": "defillama",
       "va_last_verified": "2026-04-16",
       "va_notes": "DL confirmed executing: 30d holdersRevenue $2.44M → $29.3M/yr (50% of protocol revenue). New mechanism active from 2025-02-17 (revenue-funded, not treasury-funded). All-time buybacks $90.9M. Original $70M treasury program exhausted 2024; Feb 2025 replaced with permanent 50% revenue allocation. Current protocol revenue $58.6M/yr (30d × 12). FDV primary ($1.191B, 48% supply unvested per CLAUDE.md). Verify 3-year lock still applies to Feb 2025+ program.",
-      "accrual_annual_est": 31510248,
-      "accrual_yield_mcap": 5.128807129875808,
-      "accrual_yield_fdv": 2.4811543596735888,
-      "dilution_pct": 51.62316896962277
+      "accrual_annual_est": 32036412,
+      "accrual_yield_mcap": 5.380954248868674,
+      "accrual_yield_fdv": 2.603135146528476,
+      "dilution_pct": 51.62316896959991
     },
     {
       "symbol": "MNDE",
@@ -25025,19 +25025,19 @@
       "coingecko_id": "marinade",
       "defillama_slug": "marinade",
       "image": "https://coin-images.coingecko.com/coins/images/18867/large/c1.png?1750668234",
-      "price": 0.0170954,
-      "price_change_24h_pct": 1.0042,
-      "volume_24h": 27299,
-      "market_cap": 9342925,
-      "fdv": 11969285,
+      "price": 0.0168613,
+      "price_change_24h_pct": -0.35779,
+      "volume_24h": 28976,
+      "market_cap": 9213013,
+      "fdv": 11802853,
       "circulating_supply": 546399977,
-      "total_supply": 699996719.1212707,
+      "total_supply": 699996717.8384751,
       "ath": 1.64,
-      "ath_change_pct": -98.95777,
-      "tvl": 310935894,
+      "ath_change_pct": -98.97204,
+      "tvl": 309562369,
       "tvl_change_1d": null,
       "tvl_change_7d": null,
-      "tvl_days_bd": 1725.5193102909998,
+      "tvl_days_bd": 1725.515031614,
       "fees_24h": 50176,
       "fees_7d": 371066,
       "fees_30d": 1941955,
@@ -25052,11 +25052,11 @@
       "holders_revenue_30d": null,
       "holders_revenue_1y": null,
       "holders_revenue_annualized": null,
-      "mcap_to_fees": 0.40092436917093,
-      "fdv_to_fees": 0.5136269463847858,
+      "mcap_to_fees": 0.3953495746983495,
+      "fdv_to_fees": 0.506485002656258,
       "mcap_to_revenue": null,
       "fdv_to_revenue": null,
-      "mcap_to_tvl": 0.03004775318734993,
+      "mcap_to_tvl": 0.029761411342604113,
       "tvl_history": [
         {
           "date": 1789776000,
@@ -25412,11 +25412,11 @@
         },
         {
           "date": 1797379200,
-          "value": 310926666
+          "value": 308021514
         },
         {
-          "date": 1797391019,
-          "value": 310935894
+          "date": 1797432299,
+          "value": 309562369
         }
       ],
       "fees_history": [
@@ -25778,13 +25778,13 @@
         },
         {
           "date": 1797379200,
-          "value": 50199
+          "value": 49791
         }
       ],
       "token_breakdown": [
         {
           "symbol": "SOL",
-          "usd": 310935895.52639997,
+          "usd": 309562370.46216,
           "pct": 1
         }
       ],
@@ -25794,7 +25794,7 @@
         "top5_pct": 1,
         "hhi": 1,
         "token_count": 1,
-        "snapshot_date": 1797391019
+        "snapshot_date": 1797432299
       },
       "va_mechanism": "buyback",
       "va_status": "executing",
@@ -25806,7 +25806,7 @@
       "accrual_annual_est": null,
       "accrual_yield_mcap": null,
       "accrual_yield_fdv": null,
-      "dilution_pct": 21.942494575415406
+      "dilution_pct": 21.942494432369287
     },
     {
       "symbol": "HNT",
@@ -25815,15 +25815,15 @@
       "coingecko_id": "helium",
       "defillama_slug": "helium-network",
       "image": "https://coin-images.coingecko.com/coins/images/4284/large/helium_logo_use.png?1748092589",
-      "price": 0.172921,
-      "price_change_24h_pct": 0.70157,
-      "volume_24h": 1720390,
-      "market_cap": 36010423,
-      "fdv": 36010423,
-      "circulating_supply": 208309190.81605205,
-      "total_supply": 208309190.81605205,
+      "price": 0.170498,
+      "price_change_24h_pct": -1.05284,
+      "volume_24h": 1390619,
+      "market_cap": 35516326,
+      "fdv": 35516326,
+      "circulating_supply": 208308906.10885504,
+      "total_supply": 208308906.10885504,
       "ath": 54.88,
-      "ath_change_pct": -99.68489,
+      "ath_change_pct": -99.68931,
       "tvl": null,
       "tvl_change_1d": null,
       "tvl_change_7d": null,
@@ -26220,8 +26220,8 @@
       "va_last_verified": "2026-04-21",
       "va_notes": "Burn-and-mint equilibrium with 1%-capped net re-emission (HIP-20). DeFi Llama (helium-network) confirmed tracking: fees $17.58M/yr annualized (= revenue = holders revenue for burn-mint model). Q1 2026 annualized net economic earnings $5.7M (gross DC burns $15.5M minus HNT emissions cost $9.8M). Breakeven crossed Q4 2025. 43.9% of Mobile DC burns = carrier offload (AT&T/Movistar/T-Mobile/Wefi/Google Orion external cash). 100%-subscriber-burn program suspended Jan 2, 2026. Current 7D net inflation: -5% (genuinely deflationary). Deep dive: PASS at $1.05 (edge -0.24 bits). Better entry ≤$0.70.",
       "accrual_annual_est": 490978,
-      "accrual_yield_mcap": 1.3634330260435985,
-      "accrual_yield_fdv": 1.3634330260435985,
+      "accrual_yield_mcap": 1.382400871081091,
+      "accrual_yield_fdv": 1.382400871081091,
       "dilution_pct": 0
     },
     {
@@ -26231,19 +26231,19 @@
       "coingecko_id": "lighter",
       "defillama_slug": "lighter",
       "image": "https://coin-images.coingecko.com/coins/images/71121/large/lighter.png?1765888098",
-      "price": 2.18,
-      "price_change_24h_pct": 7.81476,
-      "volume_24h": 44419126,
-      "market_cap": 544791659,
-      "fdv": 2139743943,
+      "price": 2.11,
+      "price_change_24h_pct": 6.91934,
+      "volume_24h": 41956775,
+      "market_cap": 527947695,
+      "fdv": 2073586963,
       "circulating_supply": 250000000,
       "total_supply": 981909280,
       "ath": 7.86,
-      "ath_change_pct": -72.26945,
-      "tvl": 709146494,
+      "ath_change_pct": -73.13175,
+      "tvl": 709710319,
       "tvl_change_1d": null,
       "tvl_change_7d": null,
-      "tvl_days_bd": 386.78950465900004,
+      "tvl_days_bd": 386.80720677900007,
       "fees_24h": 255437,
       "fees_7d": 1156725,
       "fees_30d": 9148690,
@@ -26258,11 +26258,11 @@
       "holders_revenue_30d": 6046862,
       "holders_revenue_1y": 41104895,
       "holders_revenue_annualized": 72562344,
-      "mcap_to_fees": 4.962383129898014,
-      "fdv_to_fees": 19.49044018870461,
-      "mcap_to_revenue": 9.532268149048043,
-      "fdv_to_revenue": 37.4392902277848,
-      "mcap_to_tvl": 0.7682357081497465,
+      "mcap_to_fees": 4.808955298518148,
+      "fdv_to_fees": 18.887831327035165,
+      "mcap_to_revenue": 9.237547811670572,
+      "fdv_to_revenue": 36.281735660138224,
+      "mcap_to_tvl": 0.7438918117238197,
       "tvl_history": [
         {
           "date": 1789776000,
@@ -26618,11 +26618,11 @@
         },
         {
           "date": 1797379200,
-          "value": 691706902
+          "value": 708845196
         },
         {
-          "date": 1797390887,
-          "value": 709146494
+          "date": 1797432179,
+          "value": 709710320
         }
       ],
       "fees_history": [
@@ -26990,87 +26990,87 @@
       "token_breakdown": [
         {
           "symbol": "USDC",
-          "usd": 484689131.70886,
-          "pct": 0.6834823756857424
+          "usd": 485524202.50243,
+          "pct": 0.6841160223725442
         },
         {
           "symbol": "USDT",
           "usd": 113546854.82029,
-          "pct": 0.16011762799507653
+          "pct": 0.15999042328313337
         },
         {
           "symbol": "USDG",
-          "usd": 74255268.52793,
-          "pct": 0.10471075999108194
+          "usd": 74102601.06764,
+          "pct": 0.10441246065297766
         },
         {
           "symbol": "WETH",
-          "usd": 25324743.0074,
-          "pct": 0.03571158167566611
+          "usd": 24828767.218840003,
+          "pct": 0.03498436819960922
         },
         {
           "symbol": "QQQ",
-          "usd": 1477910.61765,
-          "pct": 0.002084069548746063
+          "usd": 1514819.48493,
+          "pct": 0.002134419407521814
         },
         {
           "symbol": "NVDA",
-          "usd": 1212563.61077,
-          "pct": 0.0017098915637682986
+          "usd": 1309572.79132,
+          "pct": 0.0018452215654494884
         },
         {
           "symbol": "SPCX",
-          "usd": 1031127.16527,
-          "pct": 0.0014540397100881847
+          "usd": 1045195.20031,
+          "pct": 0.001472706776209314
         },
         {
           "symbol": "SPY",
-          "usd": 969381.62689,
-          "pct": 0.001366969494358018
-        },
-        {
-          "symbol": "GOOGL",
-          "usd": 534305.32859,
-          "pct": 0.0007534484506361976
+          "usd": 970430.12023,
+          "pct": 0.0013673608656798828
         },
         {
           "symbol": "MU",
-          "usd": 466796.99005,
-          "pct": 0.0006582518460801208
+          "usd": 543399.8158,
+          "pct": 0.000765664242126444
         },
         {
-          "symbol": "TSLA",
-          "usd": 448716.76006,
-          "pct": 0.0006327560844917782
+          "symbol": "GOOGL",
+          "usd": 533773.68149,
+          "pct": 0.0007521007726206203
         },
         {
           "symbol": "AMD",
-          "usd": 439221.81152,
-          "pct": 0.000619366822054115
+          "usd": 473961.17302,
+          "pct": 0.0006678234180176523
+        },
+        {
+          "symbol": "TSLA",
+          "usd": 457584.671,
+          "pct": 0.0006447485077154368
         },
         {
           "symbol": "CRCL",
-          "usd": 391801.16021,
-          "pct": 0.000552496786615828
+          "usd": 391491.32808,
+          "pct": 0.0005516212966913712
         },
         {
           "symbol": "COIN",
-          "usd": 366896.85462,
-          "pct": 0.0005173780830264903
+          "usd": 362427.68175,
+          "pct": 0.0005106698754842636
         },
         {
-          "symbol": "SLV",
-          "usd": 294152.24091,
-          "pct": 0.00041479756668283575
+          "symbol": "INTC",
+          "usd": 306087.01303,
+          "pct": 0.00043128443190827064
         }
       ],
       "concentration": {
-        "top1_pct": 0.6834823756857424,
-        "top3_pct": 0.9483107636719009,
-        "top5_pct": 0.9861064148963132,
-        "hhi": 0.505040870936806,
+        "top1_pct": 0.6841160223725442,
+        "top3_pct": 0.9485189063086553,
+        "top5_pct": 0.9856376939157865,
+        "hhi": 0.5057539780960492,
         "token_count": 42,
-        "snapshot_date": 1797390887
+        "snapshot_date": 1797432179
       },
       "va_mechanism": "buyback",
       "va_status": "executing",
@@ -27080,8 +27080,8 @@
       "va_last_verified": "2026-04-20",
       "va_notes": "DL confirmed executing: Holders Revenue (LIT buybacks from treasury) $25.53M/yr annualized. Q1 2026 Gross Rev $19.65M → $5M to LLP (liquidation fees) → $14.65M earnings → $14.58M buyback (99.5% of earnings). 58.3% of 250M circulating is staked. 866K cumulative accounts. Cost leadership verified: 1.1 bps vs HYPE 4.9 bps for $100K BTC. Deep dive: WATCHLIST at $0.91 for 6-9mo pre-cliff trade. Edge +0.118 bits at conviction 0.40, upside $3.00, downside $0.50. HARD EXIT Oct-Nov 2026 before Jan 2027 cliff (13.5M LIT/mo team+VC unlocks). Classic DyDX-shape rip-before-cliff setup.",
       "accrual_annual_est": 72562344,
-      "accrual_yield_mcap": 13.319283216118402,
-      "accrual_yield_fdv": 3.391169501256534,
+      "accrual_yield_mcap": 13.744229719574777,
+      "accrual_yield_fdv": 3.4993634361502304,
       "dilution_pct": 74.5393994035783
     }
   ]

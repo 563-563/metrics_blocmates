@@ -225382,10 +225382,10 @@
   },
   {
     "date": "2026-12-23",
-    "generated_at": "2026-12-23T11:29:17.887Z",
+    "generated_at": "2026-12-23T19:02:14.275Z",
     "protocols": {
       "HYPE": {
-        "price_usd": 66.59,
+        "price_usd": 69.02,
         "static_reference": {
           "circulating_supply": {
             "date": "2026-12-23",
@@ -225397,19 +225397,19 @@
           },
           "af_balance": {
             "date": "2026-12-23",
-            "amount_tokens": 50503786.954739235,
-            "amount_usd": 3352946415.925138,
-            "price_usd_at_snapshot": 66.39,
+            "amount_tokens": 50509333.42473923,
+            "amount_usd": 3484871255.906513,
+            "price_usd_at_snapshot": 68.9946,
             "source": "hyperliquid_info_api",
             "verification": "onchain"
           },
           "total_staked": {
             "date": "2026-12-23",
-            "total_staked_tokens": 437782544.68278706,
+            "total_staked_tokens": 437971509.2126,
             "validator_count": 35,
             "validators_with_stake_field": 35,
             "validators_missing_stake_field": 0,
-            "delta_tokens": 12671.062852203846,
+            "delta_tokens": 201635.59266513586,
             "delta_basis_date": "2026-12-22",
             "source": "hyperliquid_info_api",
             "verification": "onchain"
@@ -225417,41 +225417,41 @@
         },
         "rollups": {
           "24h": {
-            "net_pressure_tokens": -23171.76285220385,
-            "net_pressure_usd": -1543007.6883282545,
+            "net_pressure_tokens": -217682.76266513587,
+            "net_pressure_usd": -15024464.279147677,
             "unlocks_tokens": 0,
-            "buybacks_tokens": 10500.700000000004,
+            "buybacks_tokens": 16047.170000000007,
             "buyback_coverage_pct": 1,
             "coverage_complete": true
           },
           "7d": {
-            "net_pressure_tokens": -3604126.035795429,
-            "net_pressure_usd": -239998752.7236176,
+            "net_pressure_tokens": -3791686.6956083607,
+            "net_pressure_usd": -261702215.73088905,
             "unlocks_tokens": 0,
-            "buybacks_tokens": 99846.04000000004,
+            "buybacks_tokens": 98442.17000000004,
             "buyback_coverage_pct": 1,
             "coverage_complete": true
           },
           "30d": {
-            "net_pressure_tokens": -745323.8605457589,
-            "net_pressure_usd": -49631115.87374208,
+            "net_pressure_tokens": -932884.5203586909,
+            "net_pressure_usd": -64387689.59515684,
             "unlocks_tokens": 17448000,
-            "buybacks_tokens": 372247.3800000001,
+            "buybacks_tokens": 370843.51000000007,
             "buyback_coverage_pct": 1,
             "coverage_complete": true
           },
           "90d": {
-            "net_pressure_tokens": -1510896.168975135,
-            "net_pressure_usd": -100610575.89205424,
+            "net_pressure_tokens": -1698456.828788067,
+            "net_pressure_usd": -117227490.32295237,
             "unlocks_tokens": 52344000,
-            "buybacks_tokens": 819272.96,
+            "buybacks_tokens": 817869.0900000001,
             "buyback_coverage_pct": 1,
             "coverage_complete": true
           }
         }
       },
       "AAVE": {
-        "price_usd": 90.84,
+        "price_usd": 91.89,
         "static_reference": {
           "treasury": {
             "date": "2026-12-23",
@@ -225485,7 +225485,7 @@
           },
           "7d": {
             "net_pressure_tokens": -11703.043718951289,
-            "net_pressure_usd": -1063104.4914295352,
+            "net_pressure_usd": -1075392.687334434,
             "unlocks_tokens": 0,
             "buybacks_tokens": 0,
             "buyback_coverage_pct": 0,
@@ -225493,7 +225493,7 @@
           },
           "30d": {
             "net_pressure_tokens": -33079.81678611539,
-            "net_pressure_usd": -3004970.5568507225,
+            "net_pressure_usd": -3039704.3644761434,
             "unlocks_tokens": 0,
             "buybacks_tokens": 6672.64,
             "buyback_coverage_pct": 0.03333333333333333,
@@ -225501,7 +225501,7 @@
           },
           "90d": {
             "net_pressure_tokens": -101354.23005364403,
-            "net_pressure_usd": -9207018.258073024,
+            "net_pressure_usd": -9313440.19962935,
             "unlocks_tokens": 0,
             "buybacks_tokens": 6672.64,
             "buyback_coverage_pct": 0.011111111111111112,
@@ -225510,7 +225510,7 @@
         }
       },
       "SKY": {
-        "price_usd": 0.04320865,
+        "price_usd": 0.04410647,
         "static_reference": {
           "lockstake": {
             "date": "2026-12-23",
@@ -225531,7 +225531,7 @@
         "rollups": {
           "24h": {
             "net_pressure_tokens": -17027911.197925568,
-            "net_pressure_usd": -735753.0551822466,
+            "net_pressure_usd": -751041.0544139681,
             "unlocks_tokens": 0,
             "buybacks_tokens": 0,
             "buyback_coverage_pct": 0,
@@ -225539,7 +225539,7 @@
           },
           "7d": {
             "net_pressure_tokens": -17027911.197925568,
-            "net_pressure_usd": -735753.0551822466,
+            "net_pressure_usd": -751041.0544139681,
             "unlocks_tokens": 0,
             "buybacks_tokens": 0,
             "buyback_coverage_pct": 0,
@@ -225547,7 +225547,7 @@
           },
           "30d": {
             "net_pressure_tokens": -122075173.45392895,
-            "net_pressure_usd": -5274703.443460107,
+            "net_pressure_usd": -5384304.975690514,
             "unlocks_tokens": 0,
             "buybacks_tokens": 0,
             "buyback_coverage_pct": 0,
@@ -225555,7 +225555,7 @@
           },
           "90d": {
             "net_pressure_tokens": -250710304.4340067,
-            "net_pressure_usd": -10832853.795682443,
+            "net_pressure_usd": -11057946.521209383,
             "unlocks_tokens": 0,
             "buybacks_tokens": 0,
             "buyback_coverage_pct": 0,
@@ -225564,7 +225564,7 @@
         }
       },
       "LIT": {
-        "price_usd": 2.2,
+        "price_usd": 2.34,
         "static_reference": {
           "l1_supply": {
             "date": "2026-12-23",
@@ -225670,7 +225670,7 @@
         }
       },
       "PENDLE": {
-        "price_usd": 0.922159,
+        "price_usd": 0.939149,
         "static_reference": {},
         "rollups": {
           "24h": {
@@ -225708,7 +225708,7 @@
         }
       },
       "JTO": {
-        "price_usd": 0.15188,
+        "price_usd": 0.158706,
         "static_reference": {},
         "rollups": {
           "24h": {
@@ -225729,7 +225729,7 @@
           },
           "30d": {
             "net_pressure_tokens": 2785909.402272084,
-            "net_pressure_usd": 423123.92001708405,
+            "net_pressure_usd": 442140.5375969934,
             "unlocks_tokens": 8140647.5716411,
             "buybacks_tokens": 0,
             "buyback_coverage_pct": 0,
@@ -225737,7 +225737,7 @@
           },
           "90d": {
             "net_pressure_tokens": 15643952.797373997,
-            "net_pressure_usd": 2376003.5508651626,
+            "net_pressure_usd": 2482789.172660038,
             "unlocks_tokens": 45712867.13306163,
             "buybacks_tokens": 0,
             "buyback_coverage_pct": 0,
@@ -225746,7 +225746,7 @@
         }
       },
       "JUP": {
-        "price_usd": 0.192541,
+        "price_usd": 0.19316,
         "static_reference": {},
         "rollups": {
           "24h": {
@@ -225784,12 +225784,12 @@
         }
       },
       "FLUID": {
-        "price_usd": 1.12,
+        "price_usd": 1.14,
         "static_reference": {},
         "rollups": {
           "24h": {
             "net_pressure_tokens": 2739.72602739726,
-            "net_pressure_usd": 3068.4931506849316,
+            "net_pressure_usd": 3123.287671232876,
             "unlocks_tokens": 9132.4200913242,
             "buybacks_tokens": 0,
             "buyback_coverage_pct": 0,
@@ -225797,7 +225797,7 @@
           },
           "7d": {
             "net_pressure_tokens": 19178.08219178082,
-            "net_pressure_usd": 21479.45205479452,
+            "net_pressure_usd": 21863.013698630133,
             "unlocks_tokens": 63926.94063926941,
             "buybacks_tokens": 0,
             "buyback_coverage_pct": 0,
@@ -225805,7 +225805,7 @@
           },
           "30d": {
             "net_pressure_tokens": 232191.78082191787,
-            "net_pressure_usd": 260054.79452054805,
+            "net_pressure_usd": 264698.6301369863,
             "unlocks_tokens": 773972.6027397269,
             "buybacks_tokens": 0,
             "buyback_coverage_pct": 0,
@@ -225813,7 +225813,7 @@
           },
           "90d": {
             "net_pressure_tokens": 696575.3424657527,
-            "net_pressure_usd": 780164.3835616432,
+            "net_pressure_usd": 794095.8904109581,
             "unlocks_tokens": 2321917.8082191776,
             "buybacks_tokens": 0,
             "buyback_coverage_pct": 0,
@@ -225822,7 +225822,7 @@
         }
       },
       "CARDS": {
-        "price_usd": 0.144473,
+        "price_usd": 0.143013,
         "static_reference": {},
         "rollups": {
           "24h": {
@@ -225843,7 +225843,7 @@
           },
           "30d": {
             "net_pressure_tokens": 11293104.112084398,
-            "net_pressure_usd": 1627852.0696385,
+            "net_pressure_usd": 1610424.2328685,
             "unlocks_tokens": 44672916,
             "buybacks_tokens": 643770.3879156043,
             "buyback_coverage_pct": 0.6666666666666666,
@@ -225851,7 +225851,7 @@
           },
           "90d": {
             "net_pressure_tokens": 25256789.420084458,
-            "net_pressure_usd": 4332279.912411319,
+            "net_pressure_usd": 4297424.238871319,
             "unlocks_tokens": 134018748,
             "buybacks_tokens": 10553834.079915548,
             "buyback_coverage_pct": 0.7555555555555555,
@@ -225860,12 +225860,12 @@
         }
       },
       "PUMP": {
-        "price_usd": 0.00259477,
+        "price_usd": 0.00267699,
         "static_reference": {},
         "rollups": {
           "24h": {
             "net_pressure_tokens": 160308043.2974182,
-            "net_pressure_usd": 415962.50150684186,
+            "net_pressure_usd": 429143.0288267556,
             "unlocks_tokens": 359911034.0670781,
             "buybacks_tokens": 0,
             "buyback_coverage_pct": 0,
@@ -225873,7 +225873,7 @@
           },
           "7d": {
             "net_pressure_tokens": 325874665.23098874,
-            "net_pressure_usd": 869796.0099052698,
+            "net_pressure_usd": 896157.0645450973,
             "unlocks_tokens": 2519377238.469547,
             "buybacks_tokens": 796281637.8509388,
             "buyback_coverage_pct": 0.7142857142857143,
@@ -225881,7 +225881,7 @@
           },
           "30d": {
             "net_pressure_tokens": 2704912483.820438,
-            "net_pressure_usd": 6398972.169880175,
+            "net_pressure_usd": 6425333.2245200025,
             "unlocks_tokens": 20797331022.012337,
             "buybacks_tokens": 5104328815.102109,
             "buyback_coverage_pct": 0.9333333333333333,
@@ -225889,7 +225889,7 @@
           },
           "90d": {
             "net_pressure_tokens": 7178069828.927418,
-            "net_pressure_usd": 26921693.876887083,
+            "net_pressure_usd": 26948054.931526907,
             "unlocks_tokens": 62391993066.036995,
             "buybacks_tokens": 16249654067.840227,
             "buyback_coverage_pct": 0.9777777777777777,
@@ -225898,7 +225898,7 @@
         }
       },
       "ZRO": {
-        "price_usd": 0.620249,
+        "price_usd": 0.620464,
         "static_reference": {},
         "rollups": {
           "24h": {
@@ -225911,7 +225911,7 @@
           },
           "7d": {
             "net_pressure_tokens": 11463000,
-            "net_pressure_usd": 7109914.2870000005,
+            "net_pressure_usd": 7112378.832,
             "unlocks_tokens": 23630000,
             "buybacks_tokens": 0,
             "buyback_coverage_pct": 0,
@@ -225919,7 +225919,7 @@
           },
           "30d": {
             "net_pressure_tokens": 11337490.003054196,
-            "net_pressure_usd": 6976224.2870000005,
+            "net_pressure_usd": 6978688.832,
             "unlocks_tokens": 23630000,
             "buybacks_tokens": 125509.99694580378,
             "buyback_coverage_pct": 0.03333333333333333,
@@ -225927,7 +225927,7 @@
           },
           "90d": {
             "net_pressure_tokens": 34074751.81689295,
-            "net_pressure_usd": 20895797.861,
+            "net_pressure_usd": 20903191.496,
             "unlocks_tokens": 70890000,
             "buybacks_tokens": 314248.18310704536,
             "buyback_coverage_pct": 0.022222222222222223,
@@ -225936,12 +225936,12 @@
         }
       },
       "ENA": {
-        "price_usd": 0.119901,
+        "price_usd": 0.128815,
         "static_reference": {},
         "rollups": {
           "24h": {
             "net_pressure_tokens": 4109924.841658697,
-            "net_pressure_usd": 492784.0984397194,
+            "net_pressure_usd": 529419.9684782651,
             "unlocks_tokens": 10746239.900636857,
             "buybacks_tokens": 0,
             "buyback_coverage_pct": 0,
@@ -225949,7 +225949,7 @@
           },
           "7d": {
             "net_pressure_tokens": 28769473.89161088,
-            "net_pressure_usd": 3449488.6890780358,
+            "net_pressure_usd": 3705939.7793478556,
             "unlocks_tokens": 75223679.304458,
             "buybacks_tokens": 0,
             "buyback_coverage_pct": 0,
@@ -225957,7 +225957,7 @@
           },
           "30d": {
             "net_pressure_tokens": 123297745.24976091,
-            "net_pressure_usd": 14783522.953191582,
+            "net_pressure_usd": 15882599.054347953,
             "unlocks_tokens": 322387197.0191056,
             "buybacks_tokens": 0,
             "buyback_coverage_pct": 0,
@@ -225965,7 +225965,7 @@
           },
           "90d": {
             "net_pressure_tokens": 369893235.74928355,
-            "net_pressure_usd": 44350568.85957485,
+            "net_pressure_usd": 47647797.16304397,
             "unlocks_tokens": 967161591.0573192,
             "buybacks_tokens": 0,
             "buyback_coverage_pct": 0,
@@ -225974,7 +225974,7 @@
         }
       },
       "AERO": {
-        "price_usd": 0.37392,
+        "price_usd": 0.381583,
         "static_reference": {},
         "rollups": {
           "24h": {
@@ -226012,7 +226012,7 @@
         }
       },
       "DYDX": {
-        "price_usd": 0.053784,
+        "price_usd": 0.053888,
         "static_reference": {},
         "rollups": {
           "24h": {
@@ -226050,12 +226050,12 @@
         }
       },
       "MET": {
-        "price_usd": 0.154101,
+        "price_usd": 0.154774,
         "static_reference": {},
         "rollups": {
           "24h": {
             "net_pressure_tokens": 110132.88207304062,
-            "net_pressure_usd": 16971.58726033763,
+            "net_pressure_usd": 17045.706689972787,
             "unlocks_tokens": 291257.6658316653,
             "buybacks_tokens": 0,
             "buyback_coverage_pct": 0,
@@ -226063,7 +226063,7 @@
           },
           "7d": {
             "net_pressure_tokens": 770930.1745112842,
-            "net_pressure_usd": 118801.1108223634,
+            "net_pressure_usd": 119319.9468298095,
             "unlocks_tokens": 2038803.660821657,
             "buybacks_tokens": 0,
             "buyback_coverage_pct": 0,
@@ -226071,7 +226071,7 @@
           },
           "30d": {
             "net_pressure_tokens": 3303986.462191218,
-            "net_pressure_usd": 509147.61781012884,
+            "net_pressure_usd": 511371.20069918357,
             "unlocks_tokens": 8737729.974949962,
             "buybacks_tokens": 0,
             "buyback_coverage_pct": 0,
@@ -226079,7 +226079,7 @@
           },
           "90d": {
             "net_pressure_tokens": 9911959.386573676,
-            "net_pressure_usd": 1527442.85343039,
+            "net_pressure_usd": 1534113.6020975541,
             "unlocks_tokens": 26213189.924849898,
             "buybacks_tokens": 0,
             "buyback_coverage_pct": 0,
@@ -226088,12 +226088,12 @@
         }
       },
       "CLOUD": {
-        "price_usd": 0.04026019,
+        "price_usd": 0.04184958,
         "static_reference": {},
         "rollups": {
           "24h": {
             "net_pressure_tokens": 118078.14911080712,
-            "net_pressure_usd": 4753.848718049426,
+            "net_pressure_usd": 4941.520947464651,
             "unlocks_tokens": 347823.5294117647,
             "buybacks_tokens": 0,
             "buyback_coverage_pct": 0,
@@ -226101,7 +226101,7 @@
           },
           "7d": {
             "net_pressure_tokens": 826547.0437756499,
-            "net_pressure_usd": 33276.94102634598,
+            "net_pressure_usd": 34590.64663225256,
             "unlocks_tokens": 2434764.7058823532,
             "buybacks_tokens": 0,
             "buyback_coverage_pct": 0,
@@ -226109,7 +226109,7 @@
           },
           "30d": {
             "net_pressure_tokens": 3542344.4733242136,
-            "net_pressure_usd": 142615.46154148277,
+            "net_pressure_usd": 148245.62842393955,
             "unlocks_tokens": 10434705.882352943,
             "buybacks_tokens": 0,
             "buyback_coverage_pct": 0,
@@ -226117,7 +226117,7 @@
           },
           "90d": {
             "net_pressure_tokens": 15127033.41997264,
-            "net_pressure_usd": 609017.2396244482,
+            "net_pressure_usd": 633059.9952718185,
             "unlocks_tokens": 46304117.64705871,
             "buybacks_tokens": 0,
             "buyback_coverage_pct": 0,
@@ -226126,12 +226126,12 @@
         }
       },
       "DRIFT": {
-        "price_usd": 0.00624663,
+        "price_usd": 0.00629648,
         "static_reference": {},
         "rollups": {
           "24h": {
             "net_pressure_tokens": 302754.0672129114,
-            "net_pressure_usd": 1891.1926388741888,
+            "net_pressure_usd": 1906.2849291247524,
             "unlocks_tokens": 644238.2882648951,
             "buybacks_tokens": 0,
             "buyback_coverage_pct": 0,
@@ -226139,7 +226139,7 @@
           },
           "7d": {
             "net_pressure_tokens": 2119278.4704903797,
-            "net_pressure_usd": 13238.348472119322,
+            "net_pressure_usd": 13343.994503873266,
             "unlocks_tokens": 4509668.017854265,
             "buybacks_tokens": 0,
             "buyback_coverage_pct": 0,
@@ -226147,7 +226147,7 @@
           },
           "30d": {
             "net_pressure_tokens": 9082622.016387342,
-            "net_pressure_usd": 56735.779166225664,
+            "net_pressure_usd": 57188.54787374257,
             "unlocks_tokens": 19327148.647946853,
             "buybacks_tokens": 0,
             "buyback_coverage_pct": 0,
@@ -226155,7 +226155,7 @@
           },
           "90d": {
             "net_pressure_tokens": 27247866.049162086,
-            "net_pressure_usd": 170207.33749867737,
+            "net_pressure_usd": 171565.64362122808,
             "unlocks_tokens": 57981445.94384052,
             "buybacks_tokens": 0,
             "buyback_coverage_pct": 0,
@@ -226164,7 +226164,7 @@
         }
       },
       "UNI": {
-        "price_usd": 4.22,
+        "price_usd": 4.41,
         "static_reference": {},
         "rollups": {
           "24h": {
@@ -226202,7 +226202,7 @@
         }
       },
       "RAY": {
-        "price_usd": 1.2,
+        "price_usd": 1.24,
         "static_reference": {},
         "rollups": {
           "24h": {
@@ -226240,7 +226240,7 @@
         }
       },
       "EUL": {
-        "price_usd": 0.685191,
+        "price_usd": 0.690215,
         "static_reference": {},
         "rollups": {
           "24h": {
@@ -226278,7 +226278,7 @@
         }
       },
       "GNS": {
-        "price_usd": 0.147602,
+        "price_usd": 0.165475,
         "static_reference": {},
         "rollups": {
           "24h": {
@@ -226316,7 +226316,7 @@
         }
       },
       "ORCA": {
-        "price_usd": 0.946003,
+        "price_usd": 0.958248,
         "static_reference": {},
         "rollups": {
           "24h": {
@@ -226354,7 +226354,7 @@
         }
       },
       "MNDE": {
-        "price_usd": 0.01796027,
+        "price_usd": 0.0178743,
         "static_reference": {},
         "rollups": {
           "24h": {
@@ -226392,7 +226392,7 @@
         }
       },
       "ETHFI": {
-        "price_usd": 0.33956,
+        "price_usd": 0.353153,
         "static_reference": {},
         "rollups": {
           "24h": {
@@ -226430,7 +226430,7 @@
         }
       },
       "COW": {
-        "price_usd": 0.100958,
+        "price_usd": 0.101377,
         "static_reference": {},
         "rollups": {
           "24h": {

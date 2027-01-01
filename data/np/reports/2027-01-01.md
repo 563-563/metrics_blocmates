@@ -1,6 +1,6 @@
 # Net Pressure (TP) — Cohort Snapshot
 
-**Generated:** 2027-01-01T01:33:56.340Z
+**Generated:** 2027-01-01T12:45:26.232Z
 **As-of:** 2027-01-01
 
 Formula:
@@ -15,16 +15,16 @@ Unlocks are **sell-probability weighted** (team 0.10, foundation/emissions 0.30-
 
 ## Hyperliquid (HYPE)
 
-**Price:** $69.65    **Circulating:** 624.93M HYPE    **AF balance:** 50.70M HYPE    **Total staked:** 438.64M HYPE (70.2% of circ)
+**Price:** $71.75    **Circulating:** 624.93M HYPE    **AF balance:** 50.74M HYPE    **Total staked:** 438.24M HYPE (70.1% of circ)
 
 ### Net Pressure roll-ups
 
 | Window | Buyback coverage | Unlocks (source) | Buybacks (sink) | Net Pressure (tokens) | Net Pressure (USD) | USD method | % of supply |
 |---|---|---|---|---|---|---|---|
-| 24h | 1/1d | 0 | 18.2K | 🟢 −254.5K HYPE | −$17.73M | today @ $69.65 | -0.0255% |
-| 7d | 7/7d | 7.53M | 89.6K | 🔴 +2.28M HYPE | +$158.76M | today @ $69.65 | 0.2279% |
-| 30d | 30/30d | 17.45M | 266.1K | 🟢 −1.49M HYPE | −$103.58M | today @ $69.65 | -0.1487% |
-| 90d | 90/90d | 52.34M | 790.0K | 🟢 −1.70M HYPE | −$118.41M | today @ $69.65 | -0.1700% |
+| 24h | 1/1d | 0 | 59.2K | 🟢 −59.2K HYPE | −$4.24M | today @ $71.75 | -0.0059% |
+| 7d | 7/7d | 7.53M | 111.4K | 🔴 +2.49M HYPE | +$178.94M | today @ $71.75 | 0.2494% |
+| 30d | 30/30d | 17.45M | 287.9K | 🟢 −1.27M HYPE | −$91.31M | today @ $71.75 | -0.1273% |
+| 90d | 90/90d | 52.34M | 811.7K | 🟢 −1.49M HYPE | −$106.59M | today @ $71.75 | -0.1486% |
 
 Sign convention: positive = supply hitting market (net seller); negative = protocol absorbing more than it emits (net buyer). 🟢 = net buyer, 🔴 = net seller.
 
@@ -43,49 +43,49 @@ Sign convention: positive = supply hitting market (net seller); negative = proto
 
 | Date | Unlocks (source) | Buybacks (sink) | Net Pressure (tokens) | Net Pressure (USD) |
 |---|---|---|---|---|
-| 2026-12-19 | 0 | 6.7K | −3.30M | −$229.51M |
-| 2026-12-20 | 0 | 451 | −98.8K | −$6.88M |
-| 2026-12-21 | 0 | 1.0K | −1.0K | −$73.1K |
-| 2026-12-22 | 0 | 12.0K | −12.0K | −$838.4K |
-| 2026-12-23 | 0 | 1.9K | −203.6K | −$14.18M |
-| 2026-12-24 | 0 | 4.7K | −93.9K | −$6.54M |
-| 2026-12-25 | 0 | 4.8K | −152.1K | −$10.59M |
-| 2026-12-26 | 0 | 4.5K | −63.8K | −$4.45M |
-| 2026-12-27 | 0 | 269 | −44.3K | −$3.09M |
-| 2026-12-28 | 0 | 3.5K | −3.5K | −$246.7K |
-| 2026-12-29 | 7.53M | 16.6K | +2.82M | +$196.14M |
-| 2026-12-30 | 0 | 15.9K | −15.9K | −$1.11M |
-| 2026-12-31 | 0 | 30.5K | −154.5K | −$10.76M |
-| 2027-01-01 | 0 | 18.2K | −254.5K | −$17.73M |
+| 2026-12-19 | 0 | 6.7K | −3.30M | −$236.43M |
+| 2026-12-20 | 0 | 451 | −98.8K | −$7.09M |
+| 2026-12-21 | 0 | 1.0K | −1.0K | −$75.3K |
+| 2026-12-22 | 0 | 12.0K | −12.0K | −$863.7K |
+| 2026-12-23 | 0 | 1.9K | −203.6K | −$14.61M |
+| 2026-12-24 | 0 | 4.7K | −93.9K | −$6.74M |
+| 2026-12-25 | 0 | 4.8K | −152.1K | −$10.91M |
+| 2026-12-26 | 0 | 4.5K | −63.8K | −$4.58M |
+| 2026-12-27 | 0 | 269 | −44.3K | −$3.18M |
+| 2026-12-28 | 0 | 3.5K | −3.5K | −$254.2K |
+| 2026-12-29 | 7.53M | 16.6K | +2.82M | +$202.05M |
+| 2026-12-30 | 0 | 15.9K | −15.9K | −$1.14M |
+| 2026-12-31 | 0 | 11.3K | −135.3K | −$9.71M |
+| 2027-01-01 | 0 | 59.2K | −59.2K | −$4.24M |
 
 ### Next 8 projected unlocks
 
 | Date | Unlocks (tokens) | Unlocks @ today's price |
 |---|---|---|
-| 2027-01-06 | 9.92M | $690.70M |
-| 2027-01-29 | 7.53M | $524.56M |
-| 2027-02-06 | 9.92M | $690.70M |
-| 2027-03-01 | 7.53M | $524.56M |
-| 2027-03-06 | 9.92M | $690.70M |
-| 2027-03-29 | 7.53M | $524.56M |
-| 2027-04-06 | 9.92M | $690.70M |
-| 2027-04-29 | 7.53M | $524.56M |
+| 2027-01-06 | 9.92M | $711.52M |
+| 2027-01-29 | 7.53M | $540.37M |
+| 2027-02-06 | 9.92M | $711.52M |
+| 2027-03-01 | 7.53M | $540.37M |
+| 2027-03-06 | 9.92M | $711.52M |
+| 2027-03-29 | 7.53M | $540.37M |
+| 2027-04-06 | 9.92M | $711.52M |
+| 2027-04-29 | 7.53M | $540.37M |
 
 
 ---
 
 ## Aave (AAVE)
 
-**Price:** $93.75    **Circulating:** 0 AAVE    **AF balance:** 0 AAVE    **Total staked:** 0 AAVE
+**Price:** $96.42    **Circulating:** 0 AAVE    **AF balance:** 0 AAVE    **Total staked:** 0 AAVE
 
 ### Net Pressure roll-ups
 
 | Window | Buyback coverage | Unlocks (source) | Buybacks (sink) | Net Pressure (tokens) | Net Pressure (USD) | USD method | % of supply |
 |---|---|---|---|---|---|---|---|
-| 24h | ⚠ 0/1d partial | 0 | 0 | 🟢 −791 AAVE | −$74.2K | today @ $93.75 | 0.0000% |
-| 7d | ⚠ 0/7d partial | 0 | 0 | 🟢 −2.4K AAVE | −$221.5K | today @ $93.75 | 0.0000% |
-| 30d | ⚠ 1/30d partial | 0 | 6.7K | 🟢 −27.0K AAVE | −$2.53M | today @ $93.75 | 0.0000% |
-| 90d | ⚠ 1/90d partial | 0 | 6.7K | 🟢 −64.6K AAVE | −$6.06M | today @ $93.75 | 0.0000% |
+| 24h | ⚠ 0/1d partial | 0 | 0 | 🟢 −791 AAVE | −$76.3K | today @ $96.42 | 0.0000% |
+| 7d | ⚠ 0/7d partial | 0 | 0 | 🟢 −2.4K AAVE | −$227.9K | today @ $96.42 | 0.0000% |
+| 30d | ⚠ 1/30d partial | 0 | 6.7K | 🟢 −27.0K AAVE | −$2.60M | today @ $96.42 | 0.0000% |
+| 90d | ⚠ 1/90d partial | 0 | 6.7K | 🟢 −64.6K AAVE | −$6.23M | today @ $96.42 | 0.0000% |
 
 Sign convention: positive = supply hitting market (net seller); negative = protocol absorbing more than it emits (net buyer). 🟢 = net buyer, 🔴 = net seller.
 
@@ -106,18 +106,18 @@ Sign convention: positive = supply hitting market (net seller); negative = proto
 |---|---|---|---|---|
 | 2026-11-26 | 0 | 0 | 0 | $0 |
 | 2026-11-27 | 0 | 0 | 0 | $0 |
-| 2026-11-28 | 0 | 0 | −7.3K | −$687.8K |
-| 2026-11-29 | 0 | 0 | −1.2K | −$107.9K |
-| 2026-12-04 | 0 | 6.7K | −6.7K | −$625.6K |
-| 2026-12-06 | 0 | 0 | −5.9K | −$557.5K |
+| 2026-11-28 | 0 | 0 | −7.3K | −$707.3K |
+| 2026-11-29 | 0 | 0 | −1.2K | −$111.0K |
+| 2026-12-04 | 0 | 6.7K | −6.7K | −$643.4K |
+| 2026-12-06 | 0 | 0 | −5.9K | −$573.4K |
 | 2026-12-10 | 0 | 0 | 0 | $0 |
 | 2026-12-13 | 0 | 0 | 0 | $0 |
-| 2026-12-16 | 0 | 0 | −270 | −$25.3K |
-| 2026-12-22 | 0 | 0 | −11.7K | −$1.10M |
+| 2026-12-16 | 0 | 0 | −270 | −$26.0K |
+| 2026-12-22 | 0 | 0 | −11.7K | −$1.13M |
 | 2026-12-23 | 0 | 0 | 0 | $0 |
 | 2026-12-24 | 0 | 0 | 0 | $0 |
-| 2026-12-29 | 0 | 0 | −1.6K | −$147.4K |
-| 2027-01-01 | 0 | 0 | −791 | −$74.2K |
+| 2026-12-29 | 0 | 0 | −1.6K | −$151.6K |
+| 2027-01-01 | 0 | 0 | −791 | −$76.3K |
 
 
 ---
@@ -131,9 +131,9 @@ Sign convention: positive = supply hitting market (net seller); negative = proto
 | Window | Buyback coverage | Unlocks (source) | Buybacks (sink) | Net Pressure (tokens) | Net Pressure (USD) | USD method | % of supply |
 |---|---|---|---|---|---|---|---|
 | 24h | ⚠ 0/1d partial | 0 | 0 | · 0 SKY | $0 | today @ $0.04 | 0.0000% |
-| 7d | ⚠ 0/7d partial | 0 | 0 | 🟢 −54.73M SKY | −$2.33M | today @ $0.04 | 0.0000% |
-| 30d | ⚠ 0/30d partial | 0 | 0 | 🟢 −169.63M SKY | −$7.22M | today @ $0.04 | 0.0000% |
-| 90d | ⚠ 0/90d partial | 0 | 0 | 🟢 −250.50M SKY | −$10.66M | today @ $0.04 | 0.0000% |
+| 7d | ⚠ 0/7d partial | 0 | 0 | 🟢 −54.73M SKY | −$2.43M | today @ $0.04 | 0.0000% |
+| 30d | ⚠ 0/30d partial | 0 | 0 | 🟢 −169.63M SKY | −$7.54M | today @ $0.04 | 0.0000% |
+| 90d | ⚠ 0/90d partial | 0 | 0 | 🟢 −250.50M SKY | −$11.13M | today @ $0.04 | 0.0000% |
 
 Sign convention: positive = supply hitting market (net seller); negative = protocol absorbing more than it emits (net buyer). 🟢 = net buyer, 🔴 = net seller.
 
@@ -153,18 +153,18 @@ Sign convention: positive = supply hitting market (net seller); negative = proto
 | Date | Unlocks (source) | Buybacks (sink) | Net Pressure (tokens) | Net Pressure (USD) |
 |---|---|---|---|---|
 | 2026-11-25 | 0 | 0 | 0 | $0 |
-| 2026-11-26 | 0 | 0 | −7.43M | −$316.3K |
+| 2026-11-26 | 0 | 0 | −7.43M | −$330.3K |
 | 2026-11-27 | 0 | 0 | 0 | $0 |
 | 2026-11-28 | 0 | 0 | 0 | $0 |
 | 2026-11-29 | 0 | 0 | 0 | $0 |
-| 2026-12-06 | 0 | 0 | −73.62M | −$3.13M |
+| 2026-12-06 | 0 | 0 | −73.62M | −$3.27M |
 | 2026-12-10 | 0 | 0 | 0 | $0 |
-| 2026-12-13 | 0 | 0 | −10.71M | −$455.5K |
-| 2026-12-16 | 0 | 0 | −13.29M | −$565.4K |
+| 2026-12-13 | 0 | 0 | −10.71M | −$475.7K |
+| 2026-12-16 | 0 | 0 | −13.29M | −$590.5K |
 | 2026-12-22 | 0 | 0 | 0 | $0 |
-| 2026-12-23 | 0 | 0 | −17.03M | −$724.4K |
-| 2026-12-24 | 0 | 0 | −252.9K | −$10.8K |
-| 2026-12-29 | 0 | 0 | −54.73M | −$2.33M |
+| 2026-12-23 | 0 | 0 | −17.03M | −$756.6K |
+| 2026-12-24 | 0 | 0 | −252.9K | −$11.2K |
+| 2026-12-29 | 0 | 0 | −54.73M | −$2.43M |
 | 2027-01-01 | 0 | 0 | 0 | $0 |
 
 
@@ -172,13 +172,13 @@ Sign convention: positive = supply hitting market (net seller); negative = proto
 
 ## Lighter (LIT)
 
-**Price:** $2.40    **Circulating:** 0 LIT    **AF balance:** 0 LIT    **Total staked:** 0 LIT
+**Price:** $2.45    **Circulating:** 0 LIT    **AF balance:** 0 LIT    **Total staked:** 0 LIT
 
 ### Net Pressure roll-ups
 
 | Window | Buyback coverage | Unlocks (source) | Buybacks (sink) | Net Pressure (tokens) | Net Pressure (USD) | USD method | % of supply |
 |---|---|---|---|---|---|---|---|
-| 24h | ⚠ 0/1d partial | 0 | 0 | · 0 LIT | $0 | today @ $2.40 | 0.0000% |
+| 24h | ⚠ 0/1d partial | 0 | 0 | · 0 LIT | $0 | today @ $2.45 | 0.0000% |
 | 7d | ⚠ 5/7d partial | 0 | 177.2K | 🟢 −177.2K LIT | −$447.4K | per-day (100%) | 0.0000% |
 | 30d | 28/30d | 0 | 2.53M | 🟢 −2.53M LIT | −$5.57M | per-day (100%) | 0.0000% |
 | 90d | 88/90d | 0 | 5.10M | 🟢 −5.10M LIT | −$13.33M | per-day (100%) | 0.0000% |
@@ -220,16 +220,16 @@ Sign convention: positive = supply hitting market (net seller); negative = proto
 
 ## Morpho (MORPHO)
 
-**Price:** $1.46    **Circulating:** 0 MORPHO    **AF balance:** 0 MORPHO    **Total staked:** 0 MORPHO
+**Price:** $1.50    **Circulating:** 0 MORPHO    **AF balance:** 0 MORPHO    **Total staked:** 0 MORPHO
 
 ### Net Pressure roll-ups
 
 | Window | Buyback coverage | Unlocks (source) | Buybacks (sink) | Net Pressure (tokens) | Net Pressure (USD) | USD method | % of supply |
 |---|---|---|---|---|---|---|---|
-| 24h | ⚠ 0/1d partial | 202.7K | 0 | 🔴 +97.4K MORPHO | +$142.2K | today @ $1.46 | 0.0000% |
-| 7d | ⚠ 0/7d partial | 1.42M | 0 | 🔴 +681.5K MORPHO | +$995.1K | today @ $1.46 | 0.0000% |
-| 30d | ⚠ 0/30d partial | 6.08M | 0 | 🔴 +2.92M MORPHO | +$4.26M | today @ $1.46 | 0.0000% |
-| 90d | ⚠ 0/90d partial | 19.24M | 0 | 🔴 +8.96M MORPHO | +$13.09M | today @ $1.46 | 0.0000% |
+| 24h | ⚠ 0/1d partial | 202.7K | 0 | 🔴 +97.4K MORPHO | +$146.0K | today @ $1.50 | 0.0000% |
+| 7d | ⚠ 0/7d partial | 1.42M | 0 | 🔴 +681.5K MORPHO | +$1.02M | today @ $1.50 | 0.0000% |
+| 30d | ⚠ 0/30d partial | 6.08M | 0 | 🔴 +2.92M MORPHO | +$4.38M | today @ $1.50 | 0.0000% |
+| 90d | ⚠ 0/90d partial | 19.24M | 0 | 🔴 +8.96M MORPHO | +$13.44M | today @ $1.50 | 0.0000% |
 
 Sign convention: positive = supply hitting market (net seller); negative = protocol absorbing more than it emits (net buyer). 🟢 = net buyer, 🔴 = net seller.
 
@@ -248,49 +248,49 @@ Sign convention: positive = supply hitting market (net seller); negative = proto
 
 | Date | Unlocks (source) | Buybacks (sink) | Net Pressure (tokens) | Net Pressure (USD) |
 |---|---|---|---|---|
-| 2026-12-19 | 202.7K | 0 | +97.4K | +$142.2K |
-| 2026-12-20 | 202.7K | 0 | +97.4K | +$142.2K |
-| 2026-12-21 | 202.7K | 0 | +97.4K | +$142.2K |
-| 2026-12-22 | 202.7K | 0 | +97.4K | +$142.2K |
-| 2026-12-23 | 202.7K | 0 | +97.4K | +$142.2K |
-| 2026-12-24 | 202.7K | 0 | +97.4K | +$142.2K |
-| 2026-12-25 | 202.7K | 0 | +97.4K | +$142.2K |
-| 2026-12-26 | 202.7K | 0 | +97.4K | +$142.2K |
-| 2026-12-27 | 202.7K | 0 | +97.4K | +$142.2K |
-| 2026-12-28 | 202.7K | 0 | +97.4K | +$142.2K |
-| 2026-12-29 | 202.7K | 0 | +97.4K | +$142.2K |
-| 2026-12-30 | 202.7K | 0 | +97.4K | +$142.2K |
-| 2026-12-31 | 202.7K | 0 | +97.4K | +$142.2K |
-| 2027-01-01 | 202.7K | 0 | +97.4K | +$142.2K |
+| 2026-12-19 | 202.7K | 0 | +97.4K | +$146.0K |
+| 2026-12-20 | 202.7K | 0 | +97.4K | +$146.0K |
+| 2026-12-21 | 202.7K | 0 | +97.4K | +$146.0K |
+| 2026-12-22 | 202.7K | 0 | +97.4K | +$146.0K |
+| 2026-12-23 | 202.7K | 0 | +97.4K | +$146.0K |
+| 2026-12-24 | 202.7K | 0 | +97.4K | +$146.0K |
+| 2026-12-25 | 202.7K | 0 | +97.4K | +$146.0K |
+| 2026-12-26 | 202.7K | 0 | +97.4K | +$146.0K |
+| 2026-12-27 | 202.7K | 0 | +97.4K | +$146.0K |
+| 2026-12-28 | 202.7K | 0 | +97.4K | +$146.0K |
+| 2026-12-29 | 202.7K | 0 | +97.4K | +$146.0K |
+| 2026-12-30 | 202.7K | 0 | +97.4K | +$146.0K |
+| 2026-12-31 | 202.7K | 0 | +97.4K | +$146.0K |
+| 2027-01-01 | 202.7K | 0 | +97.4K | +$146.0K |
 
 ### Next 8 projected unlocks
 
 | Date | Unlocks (tokens) | Unlocks @ today's price |
 |---|---|---|
-| 2027-01-02 | 202.7K | $295.9K |
-| 2027-01-03 | 202.7K | $295.9K |
-| 2027-01-04 | 202.7K | $295.9K |
-| 2027-01-05 | 202.7K | $295.9K |
-| 2027-01-06 | 202.7K | $295.9K |
-| 2027-01-07 | 202.7K | $295.9K |
-| 2027-01-08 | 202.7K | $295.9K |
-| 2027-01-09 | 202.7K | $295.9K |
+| 2027-01-02 | 202.7K | $304.0K |
+| 2027-01-03 | 202.7K | $304.0K |
+| 2027-01-04 | 202.7K | $304.0K |
+| 2027-01-05 | 202.7K | $304.0K |
+| 2027-01-06 | 202.7K | $304.0K |
+| 2027-01-07 | 202.7K | $304.0K |
+| 2027-01-08 | 202.7K | $304.0K |
+| 2027-01-09 | 202.7K | $304.0K |
 
 
 ---
 
 ## Pendle (PENDLE)
 
-**Price:** $0.98    **Circulating:** 0 PENDLE    **AF balance:** 0 PENDLE    **Total staked:** 0 PENDLE
+**Price:** $1.00    **Circulating:** 0 PENDLE    **AF balance:** 0 PENDLE    **Total staked:** 0 PENDLE
 
 ### Net Pressure roll-ups
 
 | Window | Buyback coverage | Unlocks (source) | Buybacks (sink) | Net Pressure (tokens) | Net Pressure (USD) | USD method | % of supply |
 |---|---|---|---|---|---|---|---|
-| 24h | ⚠ 0/1d partial | 0 | 0 | · 0 PENDLE | $0 | today @ $0.98 | 0.0000% |
-| 7d | ⚠ 0/7d partial | 0 | 0 | · 0 PENDLE | $0 | today @ $0.98 | 0.0000% |
-| 30d | ⚠ 0/30d partial | 0 | 0 | · 0 PENDLE | $0 | today @ $0.98 | 0.0000% |
-| 90d | ⚠ 0/90d partial | 0 | 0 | · 0 PENDLE | $0 | today @ $0.98 | 0.0000% |
+| 24h | ⚠ 0/1d partial | 0 | 0 | · 0 PENDLE | $0 | today @ $1.00 | 0.0000% |
+| 7d | ⚠ 0/7d partial | 0 | 0 | · 0 PENDLE | $0 | today @ $1.00 | 0.0000% |
+| 30d | ⚠ 0/30d partial | 0 | 0 | · 0 PENDLE | $0 | today @ $1.00 | 0.0000% |
+| 90d | ⚠ 0/90d partial | 0 | 0 | · 0 PENDLE | $0 | today @ $1.00 | 0.0000% |
 
 Sign convention: positive = supply hitting market (net seller); negative = protocol absorbing more than it emits (net buyer). 🟢 = net buyer, 🔴 = net seller.
 
@@ -318,8 +318,8 @@ Sign convention: positive = supply hitting market (net seller); negative = proto
 |---|---|---|---|---|---|---|---|
 | 24h | ⚠ 0/1d partial | 0 | 0 | · 0 JTO | $0 | today @ $0.17 | 0.0000% |
 | 7d | ⚠ 0/7d partial | 0 | 0 | · 0 JTO | $0 | today @ $0.17 | 0.0000% |
-| 30d | ⚠ 0/30d partial | 2.50M | 0 | 🔴 +857.2K JTO | +$147.8K | today @ $0.17 | 0.0000% |
-| 90d | ⚠ 0/90d partial | 40.08M | 0 | 🔴 +13.72M JTO | +$2.37M | today @ $0.17 | 0.0000% |
+| 30d | ⚠ 0/30d partial | 2.50M | 0 | 🔴 +857.2K JTO | +$149.9K | today @ $0.17 | 0.0000% |
+| 90d | ⚠ 0/90d partial | 40.08M | 0 | 🔴 +13.72M JTO | +$2.40M | today @ $0.17 | 0.0000% |
 
 Sign convention: positive = supply hitting market (net seller); negative = protocol absorbing more than it emits (net buyer). 🟢 = net buyer, 🔴 = net seller.
 
@@ -338,33 +338,33 @@ Sign convention: positive = supply hitting market (net seller); negative = proto
 
 | Date | Unlocks (source) | Buybacks (sink) | Net Pressure (tokens) | Net Pressure (USD) |
 |---|---|---|---|---|
-| 2026-11-23 | 626.2K | 0 | +214.3K | +$37.0K |
-| 2026-11-24 | 626.2K | 0 | +214.3K | +$37.0K |
-| 2026-11-25 | 626.2K | 0 | +214.3K | +$37.0K |
-| 2026-11-26 | 626.2K | 0 | +214.3K | +$37.0K |
-| 2026-11-27 | 626.2K | 0 | +214.3K | +$37.0K |
-| 2026-11-28 | 626.2K | 0 | +214.3K | +$37.0K |
-| 2026-11-29 | 626.2K | 0 | +214.3K | +$37.0K |
-| 2026-11-30 | 626.2K | 0 | +214.3K | +$37.0K |
-| 2026-12-01 | 626.2K | 0 | +214.3K | +$37.0K |
-| 2026-12-02 | 626.2K | 0 | +214.3K | +$37.0K |
-| 2026-12-03 | 626.2K | 0 | +214.3K | +$37.0K |
-| 2026-12-04 | 626.2K | 0 | +214.3K | +$37.0K |
-| 2026-12-05 | 626.2K | 0 | +214.3K | +$37.0K |
-| 2026-12-06 | 626.2K | 0 | +214.3K | +$37.0K |
+| 2026-11-23 | 626.2K | 0 | +214.3K | +$37.5K |
+| 2026-11-24 | 626.2K | 0 | +214.3K | +$37.5K |
+| 2026-11-25 | 626.2K | 0 | +214.3K | +$37.5K |
+| 2026-11-26 | 626.2K | 0 | +214.3K | +$37.5K |
+| 2026-11-27 | 626.2K | 0 | +214.3K | +$37.5K |
+| 2026-11-28 | 626.2K | 0 | +214.3K | +$37.5K |
+| 2026-11-29 | 626.2K | 0 | +214.3K | +$37.5K |
+| 2026-11-30 | 626.2K | 0 | +214.3K | +$37.5K |
+| 2026-12-01 | 626.2K | 0 | +214.3K | +$37.5K |
+| 2026-12-02 | 626.2K | 0 | +214.3K | +$37.5K |
+| 2026-12-03 | 626.2K | 0 | +214.3K | +$37.5K |
+| 2026-12-04 | 626.2K | 0 | +214.3K | +$37.5K |
+| 2026-12-05 | 626.2K | 0 | +214.3K | +$37.5K |
+| 2026-12-06 | 626.2K | 0 | +214.3K | +$37.5K |
 
 
 ---
 
 ## Jupiter (JUP)
 
-**Price:** $0.19    **Circulating:** 0 JUP    **AF balance:** 0 JUP    **Total staked:** 0 JUP
+**Price:** $0.20    **Circulating:** 0 JUP    **AF balance:** 0 JUP    **Total staked:** 0 JUP
 
 ### Net Pressure roll-ups
 
 | Window | Buyback coverage | Unlocks (source) | Buybacks (sink) | Net Pressure (tokens) | Net Pressure (USD) | USD method | % of supply |
 |---|---|---|---|---|---|---|---|
-| 24h | ⚠ 0/1d partial | 0 | 0 | · 0 JUP | $0 | today @ $0.19 | 0.0000% |
+| 24h | ⚠ 0/1d partial | 0 | 0 | · 0 JUP | $0 | today @ $0.20 | 0.0000% |
 | 7d | ⚠ 4/7d partial | 53.47M | 572.3K | 🔴 +14.98M JUP | +$2.95M | per-day (100%) | 0.0000% |
 | 30d | 27/30d | 53.47M | 9.54M | 🔴 +6.02M JUP | +$1.13M | per-day (100%) | 0.0000% |
 | 90d | 87/90d | 160.41M | 32.09M | 🔴 +14.57M JUP | +$3.14M | per-day (100%) | 0.0000% |
@@ -405,30 +405,30 @@ Sign convention: positive = supply hitting market (net seller); negative = proto
 
 | Date | Unlocks (tokens) | Unlocks @ today's price |
 |---|---|---|
-| 2027-01-27 | 53.47M | $10.17M |
-| 2027-02-27 | 53.47M | $10.17M |
-| 2027-03-27 | 53.47M | $10.17M |
-| 2027-04-27 | 53.47M | $10.17M |
-| 2027-05-27 | 53.47M | $10.17M |
-| 2027-06-27 | 53.47M | $10.17M |
-| 2027-07-27 | 53.47M | $10.17M |
-| 2027-08-27 | 53.47M | $10.17M |
+| 2027-01-27 | 53.47M | $10.67M |
+| 2027-02-27 | 53.47M | $10.67M |
+| 2027-03-27 | 53.47M | $10.67M |
+| 2027-04-27 | 53.47M | $10.67M |
+| 2027-05-27 | 53.47M | $10.67M |
+| 2027-06-27 | 53.47M | $10.67M |
+| 2027-07-27 | 53.47M | $10.67M |
+| 2027-08-27 | 53.47M | $10.67M |
 
 
 ---
 
 ## Fluid (FLUID)
 
-**Price:** $1.34    **Circulating:** 0 FLUID    **AF balance:** 0 FLUID    **Total staked:** 0 FLUID
+**Price:** $1.42    **Circulating:** 0 FLUID    **AF balance:** 0 FLUID    **Total staked:** 0 FLUID
 
 ### Net Pressure roll-ups
 
 | Window | Buyback coverage | Unlocks (source) | Buybacks (sink) | Net Pressure (tokens) | Net Pressure (USD) | USD method | % of supply |
 |---|---|---|---|---|---|---|---|
-| 24h | ⚠ 0/1d partial | 9.1K | 0 | 🔴 +2.7K FLUID | +$3.7K | today @ $1.34 | 0.0000% |
-| 7d | ⚠ 0/7d partial | 63.9K | 0 | 🔴 +19.2K FLUID | +$25.7K | today @ $1.34 | 0.0000% |
-| 30d | ⚠ 0/30d partial | 774.0K | 0 | 🔴 +232.2K FLUID | +$311.1K | today @ $1.34 | 0.0000% |
-| 90d | ⚠ 0/90d partial | 2.32M | 0 | 🔴 +696.6K FLUID | +$933.4K | today @ $1.34 | 0.0000% |
+| 24h | ⚠ 0/1d partial | 9.1K | 0 | 🔴 +2.7K FLUID | +$3.9K | today @ $1.42 | 0.0000% |
+| 7d | ⚠ 0/7d partial | 63.9K | 0 | 🔴 +19.2K FLUID | +$27.2K | today @ $1.42 | 0.0000% |
+| 30d | ⚠ 0/30d partial | 774.0K | 0 | 🔴 +232.2K FLUID | +$329.7K | today @ $1.42 | 0.0000% |
+| 90d | ⚠ 0/90d partial | 2.32M | 0 | 🔴 +696.6K FLUID | +$989.1K | today @ $1.42 | 0.0000% |
 
 Sign convention: positive = supply hitting market (net seller); negative = protocol absorbing more than it emits (net buyer). 🟢 = net buyer, 🔴 = net seller.
 
@@ -447,33 +447,33 @@ Sign convention: positive = supply hitting market (net seller); negative = proto
 
 | Date | Unlocks (source) | Buybacks (sink) | Net Pressure (tokens) | Net Pressure (USD) |
 |---|---|---|---|---|
-| 2026-12-19 | 9.1K | 0 | +2.7K | +$3.7K |
-| 2026-12-20 | 9.1K | 0 | +2.7K | +$3.7K |
-| 2026-12-21 | 9.1K | 0 | +2.7K | +$3.7K |
-| 2026-12-22 | 9.1K | 0 | +2.7K | +$3.7K |
-| 2026-12-23 | 9.1K | 0 | +2.7K | +$3.7K |
-| 2026-12-24 | 9.1K | 0 | +2.7K | +$3.7K |
-| 2026-12-25 | 9.1K | 0 | +2.7K | +$3.7K |
-| 2026-12-26 | 9.1K | 0 | +2.7K | +$3.7K |
-| 2026-12-27 | 9.1K | 0 | +2.7K | +$3.7K |
-| 2026-12-28 | 9.1K | 0 | +2.7K | +$3.7K |
-| 2026-12-29 | 9.1K | 0 | +2.7K | +$3.7K |
-| 2026-12-30 | 9.1K | 0 | +2.7K | +$3.7K |
-| 2026-12-31 | 9.1K | 0 | +2.7K | +$3.7K |
-| 2027-01-01 | 9.1K | 0 | +2.7K | +$3.7K |
+| 2026-12-19 | 9.1K | 0 | +2.7K | +$3.9K |
+| 2026-12-20 | 9.1K | 0 | +2.7K | +$3.9K |
+| 2026-12-21 | 9.1K | 0 | +2.7K | +$3.9K |
+| 2026-12-22 | 9.1K | 0 | +2.7K | +$3.9K |
+| 2026-12-23 | 9.1K | 0 | +2.7K | +$3.9K |
+| 2026-12-24 | 9.1K | 0 | +2.7K | +$3.9K |
+| 2026-12-25 | 9.1K | 0 | +2.7K | +$3.9K |
+| 2026-12-26 | 9.1K | 0 | +2.7K | +$3.9K |
+| 2026-12-27 | 9.1K | 0 | +2.7K | +$3.9K |
+| 2026-12-28 | 9.1K | 0 | +2.7K | +$3.9K |
+| 2026-12-29 | 9.1K | 0 | +2.7K | +$3.9K |
+| 2026-12-30 | 9.1K | 0 | +2.7K | +$3.9K |
+| 2026-12-31 | 9.1K | 0 | +2.7K | +$3.9K |
+| 2027-01-01 | 9.1K | 0 | +2.7K | +$3.9K |
 
 ### Next 8 projected unlocks
 
 | Date | Unlocks (tokens) | Unlocks @ today's price |
 |---|---|---|
-| 2027-01-02 | 9.1K | $12.2K |
-| 2027-01-03 | 9.1K | $12.2K |
-| 2027-01-04 | 9.1K | $12.2K |
-| 2027-01-05 | 509.1K | $682.2K |
-| 2027-01-06 | 9.1K | $12.2K |
-| 2027-01-07 | 9.1K | $12.2K |
-| 2027-01-08 | 9.1K | $12.2K |
-| 2027-01-09 | 9.1K | $12.2K |
+| 2027-01-02 | 9.1K | $13.0K |
+| 2027-01-03 | 9.1K | $13.0K |
+| 2027-01-04 | 9.1K | $13.0K |
+| 2027-01-05 | 509.1K | $723.0K |
+| 2027-01-06 | 9.1K | $13.0K |
+| 2027-01-07 | 9.1K | $13.0K |
+| 2027-01-08 | 9.1K | $13.0K |
+| 2027-01-09 | 9.1K | $13.0K |
 
 
 ---
@@ -486,10 +486,10 @@ Sign convention: positive = supply hitting market (net seller); negative = proto
 
 | Window | Buyback coverage | Unlocks (source) | Buybacks (sink) | Net Pressure (tokens) | Net Pressure (USD) | USD method | % of supply |
 |---|---|---|---|---|---|---|---|
-| 24h | ⚠ 0/1d partial | 44.67M | 0 | 🔴 +11.94M CARDS | +$1.83M | today @ $0.15 | 0.0000% |
-| 7d | 6/7d | 44.67M | 199.6K | 🔴 +11.74M CARDS | +$1.80M | per-day (86%) | 0.0000% |
-| 30d | 28/30d | 44.67M | 889.6K | 🔴 +11.05M CARDS | +$1.70M | per-day (97%) | 0.0000% |
-| 90d | 73/90d | 134.02M | 3.18M | 🔴 +32.63M CARDS | +$5.84M | per-day (97%) | 0.0000% |
+| 24h | ⚠ 0/1d partial | 44.67M | 0 | 🔴 +11.94M CARDS | +$1.80M | today @ $0.15 | 0.0000% |
+| 7d | 6/7d | 44.67M | 199.6K | 🔴 +11.74M CARDS | +$1.77M | per-day (86%) | 0.0000% |
+| 30d | 28/30d | 44.67M | 889.6K | 🔴 +11.05M CARDS | +$1.66M | per-day (97%) | 0.0000% |
+| 90d | 73/90d | 134.02M | 3.18M | 🔴 +32.63M CARDS | +$5.78M | per-day (97%) | 0.0000% |
 
 Sign convention: positive = supply hitting market (net seller); negative = protocol absorbing more than it emits (net buyer). 🟢 = net buyer, 🔴 = net seller.
 
@@ -521,19 +521,19 @@ Sign convention: positive = supply hitting market (net seller); negative = proto
 | 2026-12-29 | 0 | 45.5K | −45.5K | −$6.5K |
 | 2026-12-30 | 0 | 40.3K | −40.3K | −$5.9K |
 | 2026-12-31 | 0 | 52.2K | −52.2K | −$7.7K |
-| 2027-01-01 | 44.67M | 0 | +11.94M | +$1.83M |
+| 2027-01-01 | 44.67M | 0 | +11.94M | +$1.80M |
 
 ### Next 7 projected unlocks
 
 | Date | Unlocks (tokens) | Unlocks @ today's price |
 |---|---|---|
-| 2027-02-01 | 44.67M | $6.85M |
-| 2027-03-01 | 44.67M | $6.85M |
-| 2027-04-01 | 44.67M | $6.85M |
-| 2027-05-01 | 44.67M | $6.85M |
-| 2027-06-01 | 44.67M | $6.85M |
-| 2027-07-01 | 44.67M | $6.85M |
-| 2027-08-01 | 44.67M | $6.85M |
+| 2027-02-01 | 44.67M | $6.73M |
+| 2027-03-01 | 44.67M | $6.73M |
+| 2027-04-01 | 44.67M | $6.73M |
+| 2027-05-01 | 44.67M | $6.73M |
+| 2027-06-01 | 44.67M | $6.73M |
+| 2027-07-01 | 44.67M | $6.73M |
+| 2027-08-01 | 44.67M | $6.73M |
 
 
 ---
@@ -546,10 +546,10 @@ Sign convention: positive = supply hitting market (net seller); negative = proto
 
 | Window | Buyback coverage | Unlocks (source) | Buybacks (sink) | Net Pressure (tokens) | Net Pressure (USD) | USD method | % of supply |
 |---|---|---|---|---|---|---|---|
-| 24h | ⚠ 0/1d partial | 359.91M | 0 | 🔴 +160.31M PUMP | +$578.7K | today @ $0.00 | 0.0000% |
-| 7d | ⚠ 5/7d partial | 2.52B | 680.69M | 🔴 +441.46M PUMP | +$1.56M | per-day (71%) | 0.0000% |
-| 30d | 28/30d | 20.80B | 4.65B | 🔴 +3.16B PUMP | +$8.00M | per-day (93%) | 0.0000% |
-| 90d | 88/90d | 62.39B | 15.46B | 🔴 +7.97B PUMP | +$30.81M | per-day (98%) | 0.0000% |
+| 24h | ⚠ 0/1d partial | 359.91M | 0 | 🔴 +160.31M PUMP | +$602.2K | today @ $0.00 | 0.0000% |
+| 7d | ⚠ 5/7d partial | 2.52B | 680.69M | 🔴 +441.46M PUMP | +$1.60M | per-day (71%) | 0.0000% |
+| 30d | 28/30d | 20.80B | 4.65B | 🔴 +3.16B PUMP | +$8.04M | per-day (93%) | 0.0000% |
+| 90d | 88/90d | 62.39B | 15.46B | 🔴 +7.97B PUMP | +$30.86M | per-day (98%) | 0.0000% |
 
 Sign convention: positive = supply hitting market (net seller); negative = protocol absorbing more than it emits (net buyer). 🟢 = net buyer, 🔴 = net seller.
 
@@ -580,37 +580,37 @@ Sign convention: positive = supply hitting market (net seller); negative = proto
 | 2026-12-28 | 359.91M | 134.20M | +26.11M | +$87.5K |
 | 2026-12-29 | 359.91M | 127.17M | +33.14M | +$115.8K |
 | 2026-12-30 | 359.91M | 149.59M | +10.71M | +$36.5K |
-| 2026-12-31 | 359.91M | 0 | +160.31M | +$578.7K |
-| 2027-01-01 | 359.91M | 0 | +160.31M | +$578.7K |
+| 2026-12-31 | 359.91M | 0 | +160.31M | +$602.2K |
+| 2027-01-01 | 359.91M | 0 | +160.31M | +$602.2K |
 
 ### Next 8 projected unlocks
 
 | Date | Unlocks (tokens) | Unlocks @ today's price |
 |---|---|---|
-| 2027-01-02 | 359.91M | $1.30M |
-| 2027-01-03 | 359.91M | $1.30M |
-| 2027-01-04 | 359.91M | $1.30M |
-| 2027-01-05 | 359.91M | $1.30M |
-| 2027-01-06 | 359.91M | $1.30M |
-| 2027-01-07 | 359.91M | $1.30M |
-| 2027-01-08 | 359.91M | $1.30M |
-| 2027-01-09 | 359.91M | $1.30M |
+| 2027-01-02 | 359.91M | $1.35M |
+| 2027-01-03 | 359.91M | $1.35M |
+| 2027-01-04 | 359.91M | $1.35M |
+| 2027-01-05 | 359.91M | $1.35M |
+| 2027-01-06 | 359.91M | $1.35M |
+| 2027-01-07 | 359.91M | $1.35M |
+| 2027-01-08 | 359.91M | $1.35M |
+| 2027-01-09 | 359.91M | $1.35M |
 
 
 ---
 
 ## LayerZero (ZRO)
 
-**Price:** $0.57    **Circulating:** 0 ZRO    **AF balance:** 0 ZRO    **Total staked:** 0 ZRO
+**Price:** $0.59    **Circulating:** 0 ZRO    **AF balance:** 0 ZRO    **Total staked:** 0 ZRO
 
 ### Net Pressure roll-ups
 
 | Window | Buyback coverage | Unlocks (source) | Buybacks (sink) | Net Pressure (tokens) | Net Pressure (USD) | USD method | % of supply |
 |---|---|---|---|---|---|---|---|
-| 24h | ⚠ 0/1d partial | 0 | 0 | · 0 ZRO | $0 | today @ $0.57 | 0.0000% |
-| 7d | ⚠ 0/7d partial | 0 | 0 | · 0 ZRO | $0 | today @ $0.57 | 0.0000% |
-| 30d | ⚠ 2/30d partial | 23.63M | 126.6K | 🔴 +11.34M ZRO | +$6.38M | per-day (67%) | 0.0000% |
-| 90d | ⚠ 3/90d partial | 70.89M | 315.3K | 🔴 +34.07M ZRO | +$19.09M | per-day (50%) | 0.0000% |
+| 24h | ⚠ 0/1d partial | 0 | 0 | · 0 ZRO | $0 | today @ $0.59 | 0.0000% |
+| 7d | ⚠ 0/7d partial | 0 | 0 | · 0 ZRO | $0 | today @ $0.59 | 0.0000% |
+| 30d | ⚠ 2/30d partial | 23.63M | 126.6K | 🔴 +11.34M ZRO | +$6.65M | per-day (67%) | 0.0000% |
+| 90d | ⚠ 3/90d partial | 70.89M | 315.3K | 🔴 +34.07M ZRO | +$19.90M | per-day (50%) | 0.0000% |
 
 Sign convention: positive = supply hitting market (net seller); negative = protocol absorbing more than it emits (net buyer). 🟢 = net buyer, 🔴 = net seller.
 
@@ -630,47 +630,47 @@ Sign convention: positive = supply hitting market (net seller); negative = proto
 | Date | Unlocks (source) | Buybacks (sink) | Net Pressure (tokens) | Net Pressure (USD) |
 |---|---|---|---|---|
 | 2026-06-03 | 0 | 120.5K | −120.5K | −$154.0K |
-| 2026-06-20 | 23.63M | 0 | +11.46M | +$6.51M |
+| 2026-06-20 | 23.63M | 0 | +11.46M | +$6.78M |
 | 2026-07-08 | 0 | 143.8K | −143.8K | −$134.5K |
-| 2026-07-20 | 23.63M | 0 | +11.46M | +$6.51M |
+| 2026-07-20 | 23.63M | 0 | +11.46M | +$6.78M |
 | 2026-08-06 | 0 | 170.3K | −170.3K | −$131.6K |
-| 2026-08-20 | 23.63M | 0 | +11.46M | +$6.51M |
+| 2026-08-20 | 23.63M | 0 | +11.46M | +$6.78M |
 | 2026-09-04 | 0 | 169.3K | −169.3K | −$191.1K |
-| 2026-09-20 | 23.63M | 0 | +11.46M | +$6.51M |
-| 2026-10-20 | 23.63M | 0 | +11.46M | +$6.51M |
+| 2026-09-20 | 23.63M | 0 | +11.46M | +$6.78M |
+| 2026-10-20 | 23.63M | 0 | +11.46M | +$6.78M |
 | 2026-11-06 | 0 | 188.7K | −188.7K | −$300.3K |
-| 2026-11-20 | 23.63M | 0 | +11.46M | +$6.51M |
+| 2026-11-20 | 23.63M | 0 | +11.46M | +$6.78M |
 | 2026-12-03 | 0 | 125.5K | −125.5K | −$133.7K |
-| 2026-12-20 | 23.63M | 0 | +11.46M | +$6.51M |
+| 2026-12-20 | 23.63M | 0 | +11.46M | +$6.78M |
 | 2026-12-24 | 0 | 1.1K | −1.1K | −$653.00 |
 
 ### Next 7 projected unlocks
 
 | Date | Unlocks (tokens) | Unlocks @ today's price |
 |---|---|---|
-| 2027-01-20 | 23.63M | $13.42M |
-| 2027-02-20 | 23.63M | $13.42M |
-| 2027-03-20 | 23.63M | $13.42M |
-| 2027-04-20 | 23.63M | $13.42M |
-| 2027-05-20 | 23.63M | $13.42M |
-| 2027-06-20 | 23.63M | $13.42M |
-| 2027-07-20 | 23.63M | $13.42M |
+| 2027-01-20 | 23.63M | $13.98M |
+| 2027-02-20 | 23.63M | $13.98M |
+| 2027-03-20 | 23.63M | $13.98M |
+| 2027-04-20 | 23.63M | $13.98M |
+| 2027-05-20 | 23.63M | $13.98M |
+| 2027-06-20 | 23.63M | $13.98M |
+| 2027-07-20 | 23.63M | $13.98M |
 
 
 ---
 
 ## Ethena (ENA)
 
-**Price:** $0.12    **Circulating:** 0 ENA    **AF balance:** 0 ENA    **Total staked:** 0 ENA
+**Price:** $0.13    **Circulating:** 0 ENA    **AF balance:** 0 ENA    **Total staked:** 0 ENA
 
 ### Net Pressure roll-ups
 
 | Window | Buyback coverage | Unlocks (source) | Buybacks (sink) | Net Pressure (tokens) | Net Pressure (USD) | USD method | % of supply |
 |---|---|---|---|---|---|---|---|
-| 24h | ⚠ 0/1d partial | 10.75M | 0 | 🔴 +4.11M ENA | +$500.4K | today @ $0.12 | 0.0000% |
-| 7d | ⚠ 0/7d partial | 75.22M | 0 | 🔴 +28.77M ENA | +$3.50M | today @ $0.12 | 0.0000% |
-| 30d | ⚠ 0/30d partial | 322.39M | 0 | 🔴 +123.30M ENA | +$15.01M | today @ $0.12 | 0.0000% |
-| 90d | ⚠ 0/90d partial | 967.16M | 0 | 🔴 +369.89M ENA | +$45.03M | today @ $0.12 | 0.0000% |
+| 24h | ⚠ 0/1d partial | 10.75M | 0 | 🔴 +4.11M ENA | +$529.8K | today @ $0.13 | 0.0000% |
+| 7d | ⚠ 0/7d partial | 75.22M | 0 | 🔴 +28.77M ENA | +$3.71M | today @ $0.13 | 0.0000% |
+| 30d | ⚠ 0/30d partial | 322.39M | 0 | 🔴 +123.30M ENA | +$15.89M | today @ $0.13 | 0.0000% |
+| 90d | ⚠ 0/90d partial | 967.16M | 0 | 🔴 +369.89M ENA | +$47.68M | today @ $0.13 | 0.0000% |
 
 Sign convention: positive = supply hitting market (net seller); negative = protocol absorbing more than it emits (net buyer). 🟢 = net buyer, 🔴 = net seller.
 
@@ -689,49 +689,49 @@ Sign convention: positive = supply hitting market (net seller); negative = proto
 
 | Date | Unlocks (source) | Buybacks (sink) | Net Pressure (tokens) | Net Pressure (USD) |
 |---|---|---|---|---|
-| 2026-12-19 | 10.75M | 0 | +4.11M | +$500.4K |
-| 2026-12-20 | 10.75M | 0 | +4.11M | +$500.4K |
-| 2026-12-21 | 10.75M | 0 | +4.11M | +$500.4K |
-| 2026-12-22 | 10.75M | 0 | +4.11M | +$500.4K |
-| 2026-12-23 | 10.75M | 0 | +4.11M | +$500.4K |
-| 2026-12-24 | 10.75M | 0 | +4.11M | +$500.4K |
-| 2026-12-25 | 10.75M | 0 | +4.11M | +$500.4K |
-| 2026-12-26 | 10.75M | 0 | +4.11M | +$500.4K |
-| 2026-12-27 | 10.75M | 0 | +4.11M | +$500.4K |
-| 2026-12-28 | 10.75M | 0 | +4.11M | +$500.4K |
-| 2026-12-29 | 10.75M | 0 | +4.11M | +$500.4K |
-| 2026-12-30 | 10.75M | 0 | +4.11M | +$500.4K |
-| 2026-12-31 | 10.75M | 0 | +4.11M | +$500.4K |
-| 2027-01-01 | 10.75M | 0 | +4.11M | +$500.4K |
+| 2026-12-19 | 10.75M | 0 | +4.11M | +$529.8K |
+| 2026-12-20 | 10.75M | 0 | +4.11M | +$529.8K |
+| 2026-12-21 | 10.75M | 0 | +4.11M | +$529.8K |
+| 2026-12-22 | 10.75M | 0 | +4.11M | +$529.8K |
+| 2026-12-23 | 10.75M | 0 | +4.11M | +$529.8K |
+| 2026-12-24 | 10.75M | 0 | +4.11M | +$529.8K |
+| 2026-12-25 | 10.75M | 0 | +4.11M | +$529.8K |
+| 2026-12-26 | 10.75M | 0 | +4.11M | +$529.8K |
+| 2026-12-27 | 10.75M | 0 | +4.11M | +$529.8K |
+| 2026-12-28 | 10.75M | 0 | +4.11M | +$529.8K |
+| 2026-12-29 | 10.75M | 0 | +4.11M | +$529.8K |
+| 2026-12-30 | 10.75M | 0 | +4.11M | +$529.8K |
+| 2026-12-31 | 10.75M | 0 | +4.11M | +$529.8K |
+| 2027-01-01 | 10.75M | 0 | +4.11M | +$529.8K |
 
 ### Next 8 projected unlocks
 
 | Date | Unlocks (tokens) | Unlocks @ today's price |
 |---|---|---|
-| 2027-01-02 | 10.75M | $1.31M |
-| 2027-01-03 | 10.75M | $1.31M |
-| 2027-01-04 | 10.75M | $1.31M |
-| 2027-01-05 | 10.75M | $1.31M |
-| 2027-01-06 | 10.75M | $1.31M |
-| 2027-01-07 | 10.75M | $1.31M |
-| 2027-01-08 | 10.75M | $1.31M |
-| 2027-01-09 | 10.75M | $1.31M |
+| 2027-01-02 | 10.75M | $1.39M |
+| 2027-01-03 | 10.75M | $1.39M |
+| 2027-01-04 | 10.75M | $1.39M |
+| 2027-01-05 | 10.75M | $1.39M |
+| 2027-01-06 | 10.75M | $1.39M |
+| 2027-01-07 | 10.75M | $1.39M |
+| 2027-01-08 | 10.75M | $1.39M |
+| 2027-01-09 | 10.75M | $1.39M |
 
 
 ---
 
 ## Aerodrome (AERO)
 
-**Price:** $0.39    **Circulating:** 0 AERO    **AF balance:** 0 AERO    **Total staked:** 0 AERO
+**Price:** $0.41    **Circulating:** 0 AERO    **AF balance:** 0 AERO    **Total staked:** 0 AERO
 
 ### Net Pressure roll-ups
 
 | Window | Buyback coverage | Unlocks (source) | Buybacks (sink) | Net Pressure (tokens) | Net Pressure (USD) | USD method | % of supply |
 |---|---|---|---|---|---|---|---|
-| 24h | ⚠ 0/1d partial | 0 | 0 | · 0 AERO | $0 | today @ $0.39 | 0.0000% |
-| 7d | ⚠ 0/7d partial | 0 | 0 | · 0 AERO | $0 | today @ $0.39 | 0.0000% |
-| 30d | ⚠ 0/30d partial | 0 | 0 | · 0 AERO | $0 | today @ $0.39 | 0.0000% |
-| 90d | ⚠ 0/90d partial | 0 | 0 | · 0 AERO | $0 | today @ $0.39 | 0.0000% |
+| 24h | ⚠ 0/1d partial | 0 | 0 | · 0 AERO | $0 | today @ $0.41 | 0.0000% |
+| 7d | ⚠ 0/7d partial | 0 | 0 | · 0 AERO | $0 | today @ $0.41 | 0.0000% |
+| 30d | ⚠ 0/30d partial | 0 | 0 | · 0 AERO | $0 | today @ $0.41 | 0.0000% |
+| 90d | ⚠ 0/90d partial | 0 | 0 | · 0 AERO | $0 | today @ $0.41 | 0.0000% |
 
 Sign convention: positive = supply hitting market (net seller); negative = protocol absorbing more than it emits (net buyer). 🟢 = net buyer, 🔴 = net seller.
 
@@ -805,10 +805,10 @@ Sign convention: positive = supply hitting market (net seller); negative = proto
 
 | Window | Buyback coverage | Unlocks (source) | Buybacks (sink) | Net Pressure (tokens) | Net Pressure (USD) | USD method | % of supply |
 |---|---|---|---|---|---|---|---|
-| 24h | ⚠ 0/1d partial | 291.3K | 0 | 🔴 +110.1K MET | +$18.7K | today @ $0.17 | 0.0000% |
-| 7d | ⚠ 0/7d partial | 2.04M | 0 | 🔴 +770.9K MET | +$130.6K | today @ $0.17 | 0.0000% |
-| 30d | ⚠ 0/30d partial | 8.74M | 0 | 🔴 +3.30M MET | +$559.7K | today @ $0.17 | 0.0000% |
-| 90d | ⚠ 0/90d partial | 26.21M | 0 | 🔴 +9.91M MET | +$1.68M | today @ $0.17 | 0.0000% |
+| 24h | ⚠ 0/1d partial | 291.3K | 0 | 🔴 +110.1K MET | +$18.8K | today @ $0.17 | 0.0000% |
+| 7d | ⚠ 0/7d partial | 2.04M | 0 | 🔴 +770.9K MET | +$131.9K | today @ $0.17 | 0.0000% |
+| 30d | ⚠ 0/30d partial | 8.74M | 0 | 🔴 +3.30M MET | +$565.2K | today @ $0.17 | 0.0000% |
+| 90d | ⚠ 0/90d partial | 26.21M | 0 | 🔴 +9.91M MET | +$1.70M | today @ $0.17 | 0.0000% |
 
 Sign convention: positive = supply hitting market (net seller); negative = protocol absorbing more than it emits (net buyer). 🟢 = net buyer, 🔴 = net seller.
 
@@ -827,33 +827,33 @@ Sign convention: positive = supply hitting market (net seller); negative = proto
 
 | Date | Unlocks (source) | Buybacks (sink) | Net Pressure (tokens) | Net Pressure (USD) |
 |---|---|---|---|---|
-| 2026-12-19 | 291.3K | 0 | +110.1K | +$18.7K |
-| 2026-12-20 | 291.3K | 0 | +110.1K | +$18.7K |
-| 2026-12-21 | 291.3K | 0 | +110.1K | +$18.7K |
-| 2026-12-22 | 291.3K | 0 | +110.1K | +$18.7K |
-| 2026-12-23 | 291.3K | 0 | +110.1K | +$18.7K |
-| 2026-12-24 | 291.3K | 0 | +110.1K | +$18.7K |
-| 2026-12-25 | 291.3K | 0 | +110.1K | +$18.7K |
-| 2026-12-26 | 291.3K | 0 | +110.1K | +$18.7K |
-| 2026-12-27 | 291.3K | 0 | +110.1K | +$18.7K |
-| 2026-12-28 | 291.3K | 0 | +110.1K | +$18.7K |
-| 2026-12-29 | 291.3K | 0 | +110.1K | +$18.7K |
-| 2026-12-30 | 291.3K | 0 | +110.1K | +$18.7K |
-| 2026-12-31 | 291.3K | 0 | +110.1K | +$18.7K |
-| 2027-01-01 | 291.3K | 0 | +110.1K | +$18.7K |
+| 2026-12-19 | 291.3K | 0 | +110.1K | +$18.8K |
+| 2026-12-20 | 291.3K | 0 | +110.1K | +$18.8K |
+| 2026-12-21 | 291.3K | 0 | +110.1K | +$18.8K |
+| 2026-12-22 | 291.3K | 0 | +110.1K | +$18.8K |
+| 2026-12-23 | 291.3K | 0 | +110.1K | +$18.8K |
+| 2026-12-24 | 291.3K | 0 | +110.1K | +$18.8K |
+| 2026-12-25 | 291.3K | 0 | +110.1K | +$18.8K |
+| 2026-12-26 | 291.3K | 0 | +110.1K | +$18.8K |
+| 2026-12-27 | 291.3K | 0 | +110.1K | +$18.8K |
+| 2026-12-28 | 291.3K | 0 | +110.1K | +$18.8K |
+| 2026-12-29 | 291.3K | 0 | +110.1K | +$18.8K |
+| 2026-12-30 | 291.3K | 0 | +110.1K | +$18.8K |
+| 2026-12-31 | 291.3K | 0 | +110.1K | +$18.8K |
+| 2027-01-01 | 291.3K | 0 | +110.1K | +$18.8K |
 
 ### Next 8 projected unlocks
 
 | Date | Unlocks (tokens) | Unlocks @ today's price |
 |---|---|---|
-| 2027-01-02 | 291.3K | $49.3K |
-| 2027-01-03 | 291.3K | $49.3K |
-| 2027-01-04 | 291.3K | $49.3K |
-| 2027-01-05 | 291.3K | $49.3K |
-| 2027-01-06 | 291.3K | $49.3K |
-| 2027-01-07 | 291.3K | $49.3K |
-| 2027-01-08 | 291.3K | $49.3K |
-| 2027-01-09 | 291.3K | $49.3K |
+| 2027-01-02 | 291.3K | $49.8K |
+| 2027-01-03 | 291.3K | $49.8K |
+| 2027-01-04 | 291.3K | $49.8K |
+| 2027-01-05 | 291.3K | $49.8K |
+| 2027-01-06 | 291.3K | $49.8K |
+| 2027-01-07 | 291.3K | $49.8K |
+| 2027-01-08 | 291.3K | $49.8K |
+| 2027-01-09 | 291.3K | $49.8K |
 
 
 ---
@@ -866,10 +866,10 @@ Sign convention: positive = supply hitting market (net seller); negative = proto
 
 | Window | Buyback coverage | Unlocks (source) | Buybacks (sink) | Net Pressure (tokens) | Net Pressure (USD) | USD method | % of supply |
 |---|---|---|---|---|---|---|---|
-| 24h | ⚠ 0/1d partial | 347.8K | 0 | 🔴 +118.1K CLOUD | +$5.0K | today @ $0.04 | 0.0000% |
-| 7d | ⚠ 0/7d partial | 2.43M | 0 | 🔴 +826.5K CLOUD | +$35.1K | today @ $0.04 | 0.0000% |
-| 30d | ⚠ 0/30d partial | 10.43M | 0 | 🔴 +3.54M CLOUD | +$150.4K | today @ $0.04 | 0.0000% |
-| 90d | ⚠ 0/90d partial | 46.30M | 0 | 🔴 +15.13M CLOUD | +$642.5K | today @ $0.04 | 0.0000% |
+| 24h | ⚠ 0/1d partial | 347.8K | 0 | 🔴 +118.1K CLOUD | +$5.1K | today @ $0.04 | 0.0000% |
+| 7d | ⚠ 0/7d partial | 2.43M | 0 | 🔴 +826.5K CLOUD | +$35.5K | today @ $0.04 | 0.0000% |
+| 30d | ⚠ 0/30d partial | 10.43M | 0 | 🔴 +3.54M CLOUD | +$152.1K | today @ $0.04 | 0.0000% |
+| 90d | ⚠ 0/90d partial | 46.30M | 0 | 🔴 +15.13M CLOUD | +$649.7K | today @ $0.04 | 0.0000% |
 
 Sign convention: positive = supply hitting market (net seller); negative = protocol absorbing more than it emits (net buyer). 🟢 = net buyer, 🔴 = net seller.
 
@@ -888,33 +888,33 @@ Sign convention: positive = supply hitting market (net seller); negative = proto
 
 | Date | Unlocks (source) | Buybacks (sink) | Net Pressure (tokens) | Net Pressure (USD) |
 |---|---|---|---|---|
-| 2026-12-19 | 347.8K | 0 | +118.1K | +$5.0K |
-| 2026-12-20 | 347.8K | 0 | +118.1K | +$5.0K |
-| 2026-12-21 | 347.8K | 0 | +118.1K | +$5.0K |
-| 2026-12-22 | 347.8K | 0 | +118.1K | +$5.0K |
-| 2026-12-23 | 347.8K | 0 | +118.1K | +$5.0K |
-| 2026-12-24 | 347.8K | 0 | +118.1K | +$5.0K |
-| 2026-12-25 | 347.8K | 0 | +118.1K | +$5.0K |
-| 2026-12-26 | 347.8K | 0 | +118.1K | +$5.0K |
-| 2026-12-27 | 347.8K | 0 | +118.1K | +$5.0K |
-| 2026-12-28 | 347.8K | 0 | +118.1K | +$5.0K |
-| 2026-12-29 | 347.8K | 0 | +118.1K | +$5.0K |
-| 2026-12-30 | 347.8K | 0 | +118.1K | +$5.0K |
-| 2026-12-31 | 347.8K | 0 | +118.1K | +$5.0K |
-| 2027-01-01 | 347.8K | 0 | +118.1K | +$5.0K |
+| 2026-12-19 | 347.8K | 0 | +118.1K | +$5.1K |
+| 2026-12-20 | 347.8K | 0 | +118.1K | +$5.1K |
+| 2026-12-21 | 347.8K | 0 | +118.1K | +$5.1K |
+| 2026-12-22 | 347.8K | 0 | +118.1K | +$5.1K |
+| 2026-12-23 | 347.8K | 0 | +118.1K | +$5.1K |
+| 2026-12-24 | 347.8K | 0 | +118.1K | +$5.1K |
+| 2026-12-25 | 347.8K | 0 | +118.1K | +$5.1K |
+| 2026-12-26 | 347.8K | 0 | +118.1K | +$5.1K |
+| 2026-12-27 | 347.8K | 0 | +118.1K | +$5.1K |
+| 2026-12-28 | 347.8K | 0 | +118.1K | +$5.1K |
+| 2026-12-29 | 347.8K | 0 | +118.1K | +$5.1K |
+| 2026-12-30 | 347.8K | 0 | +118.1K | +$5.1K |
+| 2026-12-31 | 347.8K | 0 | +118.1K | +$5.1K |
+| 2027-01-01 | 347.8K | 0 | +118.1K | +$5.1K |
 
 ### Next 8 projected unlocks
 
 | Date | Unlocks (tokens) | Unlocks @ today's price |
 |---|---|---|
-| 2027-01-02 | 347.8K | $14.8K |
-| 2027-01-03 | 347.8K | $14.8K |
-| 2027-01-04 | 347.8K | $14.8K |
-| 2027-01-05 | 347.8K | $14.8K |
-| 2027-01-06 | 347.8K | $14.8K |
-| 2027-01-07 | 347.8K | $14.8K |
-| 2027-01-08 | 347.8K | $14.8K |
-| 2027-01-09 | 347.8K | $14.8K |
+| 2027-01-02 | 347.8K | $14.9K |
+| 2027-01-03 | 347.8K | $14.9K |
+| 2027-01-04 | 347.8K | $14.9K |
+| 2027-01-05 | 347.8K | $14.9K |
+| 2027-01-06 | 347.8K | $14.9K |
+| 2027-01-07 | 347.8K | $14.9K |
+| 2027-01-08 | 347.8K | $14.9K |
+| 2027-01-09 | 347.8K | $14.9K |
 
 
 ---
@@ -927,10 +927,10 @@ Sign convention: positive = supply hitting market (net seller); negative = proto
 
 | Window | Buyback coverage | Unlocks (source) | Buybacks (sink) | Net Pressure (tokens) | Net Pressure (USD) | USD method | % of supply |
 |---|---|---|---|---|---|---|---|
-| 24h | ⚠ 0/1d partial | 644.2K | 0 | 🔴 +302.8K DRIFT | +$1.8K | today @ $0.01 | 0.0000% |
-| 7d | ⚠ 0/7d partial | 4.51M | 0 | 🔴 +2.12M DRIFT | +$12.9K | today @ $0.01 | 0.0000% |
-| 30d | ⚠ 0/30d partial | 19.33M | 0 | 🔴 +9.08M DRIFT | +$55.2K | today @ $0.01 | 0.0000% |
-| 90d | ⚠ 0/90d partial | 57.98M | 0 | 🔴 +27.25M DRIFT | +$165.6K | today @ $0.01 | 0.0000% |
+| 24h | ⚠ 0/1d partial | 644.2K | 0 | 🔴 +302.8K DRIFT | +$2.0K | today @ $0.01 | 0.0000% |
+| 7d | ⚠ 0/7d partial | 4.51M | 0 | 🔴 +2.12M DRIFT | +$13.9K | today @ $0.01 | 0.0000% |
+| 30d | ⚠ 0/30d partial | 19.33M | 0 | 🔴 +9.08M DRIFT | +$59.6K | today @ $0.01 | 0.0000% |
+| 90d | ⚠ 0/90d partial | 57.98M | 0 | 🔴 +27.25M DRIFT | +$178.9K | today @ $0.01 | 0.0000% |
 
 Sign convention: positive = supply hitting market (net seller); negative = protocol absorbing more than it emits (net buyer). 🟢 = net buyer, 🔴 = net seller.
 
@@ -949,46 +949,46 @@ Sign convention: positive = supply hitting market (net seller); negative = proto
 
 | Date | Unlocks (source) | Buybacks (sink) | Net Pressure (tokens) | Net Pressure (USD) |
 |---|---|---|---|---|
-| 2026-12-19 | 644.2K | 0 | +302.8K | +$1.8K |
-| 2026-12-20 | 644.2K | 0 | +302.8K | +$1.8K |
-| 2026-12-21 | 644.2K | 0 | +302.8K | +$1.8K |
-| 2026-12-22 | 644.2K | 0 | +302.8K | +$1.8K |
-| 2026-12-23 | 644.2K | 0 | +302.8K | +$1.8K |
-| 2026-12-24 | 644.2K | 0 | +302.8K | +$1.8K |
-| 2026-12-25 | 644.2K | 0 | +302.8K | +$1.8K |
-| 2026-12-26 | 644.2K | 0 | +302.8K | +$1.8K |
-| 2026-12-27 | 644.2K | 0 | +302.8K | +$1.8K |
-| 2026-12-28 | 644.2K | 0 | +302.8K | +$1.8K |
-| 2026-12-29 | 644.2K | 0 | +302.8K | +$1.8K |
-| 2026-12-30 | 644.2K | 0 | +302.8K | +$1.8K |
-| 2026-12-31 | 644.2K | 0 | +302.8K | +$1.8K |
-| 2027-01-01 | 644.2K | 0 | +302.8K | +$1.8K |
+| 2026-12-19 | 644.2K | 0 | +302.8K | +$2.0K |
+| 2026-12-20 | 644.2K | 0 | +302.8K | +$2.0K |
+| 2026-12-21 | 644.2K | 0 | +302.8K | +$2.0K |
+| 2026-12-22 | 644.2K | 0 | +302.8K | +$2.0K |
+| 2026-12-23 | 644.2K | 0 | +302.8K | +$2.0K |
+| 2026-12-24 | 644.2K | 0 | +302.8K | +$2.0K |
+| 2026-12-25 | 644.2K | 0 | +302.8K | +$2.0K |
+| 2026-12-26 | 644.2K | 0 | +302.8K | +$2.0K |
+| 2026-12-27 | 644.2K | 0 | +302.8K | +$2.0K |
+| 2026-12-28 | 644.2K | 0 | +302.8K | +$2.0K |
+| 2026-12-29 | 644.2K | 0 | +302.8K | +$2.0K |
+| 2026-12-30 | 644.2K | 0 | +302.8K | +$2.0K |
+| 2026-12-31 | 644.2K | 0 | +302.8K | +$2.0K |
+| 2027-01-01 | 644.2K | 0 | +302.8K | +$2.0K |
 
 ### Next 8 projected unlocks
 
 | Date | Unlocks (tokens) | Unlocks @ today's price |
 |---|---|---|
-| 2027-01-02 | 644.2K | $3.9K |
-| 2027-01-03 | 644.2K | $3.9K |
-| 2027-01-04 | 644.2K | $3.9K |
-| 2027-01-05 | 644.2K | $3.9K |
-| 2027-01-06 | 644.2K | $3.9K |
-| 2027-01-07 | 644.2K | $3.9K |
-| 2027-01-08 | 644.2K | $3.9K |
-| 2027-01-09 | 644.2K | $3.9K |
+| 2027-01-02 | 644.2K | $4.2K |
+| 2027-01-03 | 644.2K | $4.2K |
+| 2027-01-04 | 644.2K | $4.2K |
+| 2027-01-05 | 644.2K | $4.2K |
+| 2027-01-06 | 644.2K | $4.2K |
+| 2027-01-07 | 644.2K | $4.2K |
+| 2027-01-08 | 644.2K | $4.2K |
+| 2027-01-09 | 644.2K | $4.2K |
 
 
 ---
 
 ## Uniswap (UNI)
 
-**Price:** $4.79    **Circulating:** 0 UNI    **AF balance:** 0 UNI    **Total staked:** 0 UNI
+**Price:** $4.88    **Circulating:** 0 UNI    **AF balance:** 0 UNI    **Total staked:** 0 UNI
 
 ### Net Pressure roll-ups
 
 | Window | Buyback coverage | Unlocks (source) | Buybacks (sink) | Net Pressure (tokens) | Net Pressure (USD) | USD method | % of supply |
 |---|---|---|---|---|---|---|---|
-| 24h | ⚠ 0/1d partial | 0 | 0 | · 0 UNI | $0 | today @ $4.79 | 0.0000% |
+| 24h | ⚠ 0/1d partial | 0 | 0 | · 0 UNI | $0 | today @ $4.88 | 0.0000% |
 | 7d | 6/7d | 0 | 161.3K | 🟢 −161.3K UNI | −$746.0K | per-day (100%) | 0.0000% |
 | 30d | 29/30d | 0 | 1.49M | 🟢 −1.49M UNI | −$6.19M | per-day (100%) | 0.0000% |
 | 90d | 89/90d | 0 | 3.75M | 🟢 −3.75M UNI | −$20.71M | per-day (100%) | 0.0000% |
@@ -1030,13 +1030,13 @@ Sign convention: positive = supply hitting market (net seller); negative = proto
 
 ## Raydium (RAY)
 
-**Price:** $1.25    **Circulating:** 0 RAY    **AF balance:** 0 RAY    **Total staked:** 0 RAY
+**Price:** $1.27    **Circulating:** 0 RAY    **AF balance:** 0 RAY    **Total staked:** 0 RAY
 
 ### Net Pressure roll-ups
 
 | Window | Buyback coverage | Unlocks (source) | Buybacks (sink) | Net Pressure (tokens) | Net Pressure (USD) | USD method | % of supply |
 |---|---|---|---|---|---|---|---|
-| 24h | ⚠ 0/1d partial | 0 | 0 | · 0 RAY | $0 | today @ $1.25 | 0.0000% |
+| 24h | ⚠ 0/1d partial | 0 | 0 | · 0 RAY | $0 | today @ $1.27 | 0.0000% |
 | 7d | 6/7d | 0 | 88.5K | 🟢 −88.5K RAY | −$115.3K | per-day (100%) | 0.0000% |
 | 30d | 29/30d | 0 | 562.7K | 🟢 −562.7K RAY | −$677.2K | per-day (100%) | 0.0000% |
 | 90d | 89/90d | 0 | 1.98M | 🟢 −1.98M RAY | −$3.10M | per-day (100%) | 0.0000% |
@@ -1174,13 +1174,13 @@ Sign convention: positive = supply hitting market (net seller); negative = proto
 
 ## Orca (ORCA)
 
-**Price:** $1.01    **Circulating:** 0 ORCA    **AF balance:** 0 ORCA    **Total staked:** 0 ORCA
+**Price:** $1.02    **Circulating:** 0 ORCA    **AF balance:** 0 ORCA    **Total staked:** 0 ORCA
 
 ### Net Pressure roll-ups
 
 | Window | Buyback coverage | Unlocks (source) | Buybacks (sink) | Net Pressure (tokens) | Net Pressure (USD) | USD method | % of supply |
 |---|---|---|---|---|---|---|---|
-| 24h | ⚠ 0/1d partial | 0 | 0 | · 0 ORCA | $0 | today @ $1.01 | 0.0000% |
+| 24h | ⚠ 0/1d partial | 0 | 0 | · 0 ORCA | $0 | today @ $1.02 | 0.0000% |
 | 7d | 6/7d | 0 | 9.7K | 🟢 −9.7K ORCA | −$10.0K | per-day (100%) | 0.0000% |
 | 30d | 29/30d | 0 | 53.1K | 🟢 −53.1K ORCA | −$55.3K | per-day (100%) | 0.0000% |
 | 90d | 89/90d | 0 | 248.7K | 🟢 −248.7K ORCA | −$409.5K | per-day (100%) | 0.0000% |
@@ -1270,13 +1270,13 @@ Sign convention: positive = supply hitting market (net seller); negative = proto
 
 ## ether.fi (ETHFI)
 
-**Price:** $0.32    **Circulating:** 0 ETHFI    **AF balance:** 0 ETHFI    **Total staked:** 0 ETHFI
+**Price:** $0.33    **Circulating:** 0 ETHFI    **AF balance:** 0 ETHFI    **Total staked:** 0 ETHFI
 
 ### Net Pressure roll-ups
 
 | Window | Buyback coverage | Unlocks (source) | Buybacks (sink) | Net Pressure (tokens) | Net Pressure (USD) | USD method | % of supply |
 |---|---|---|---|---|---|---|---|
-| 24h | ⚠ 0/1d partial | 0 | 0 | · 0 ETHFI | $0 | today @ $0.32 | 0.0000% |
+| 24h | ⚠ 0/1d partial | 0 | 0 | · 0 ETHFI | $0 | today @ $0.33 | 0.0000% |
 | 7d | 6/7d | 0 | 128.7K | 🟢 −128.7K ETHFI | −$43.5K | per-day (100%) | 0.0000% |
 | 30d | 29/30d | 0 | 619.9K | 🟢 −619.9K ETHFI | −$223.6K | per-day (100%) | 0.0000% |
 | 90d | 89/90d | 0 | 1.37M | 🟢 −1.37M ETHFI | −$652.8K | per-day (100%) | 0.0000% |
@@ -1318,13 +1318,13 @@ Sign convention: positive = supply hitting market (net seller); negative = proto
 
 ## CoW Protocol (COW)
 
-**Price:** $0.13    **Circulating:** 0 COW    **AF balance:** 0 COW    **Total staked:** 0 COW
+**Price:** $0.14    **Circulating:** 0 COW    **AF balance:** 0 COW    **Total staked:** 0 COW
 
 ### Net Pressure roll-ups
 
 | Window | Buyback coverage | Unlocks (source) | Buybacks (sink) | Net Pressure (tokens) | Net Pressure (USD) | USD method | % of supply |
 |---|---|---|---|---|---|---|---|
-| 24h | ⚠ 0/1d partial | 0 | 0 | · 0 COW | $0 | today @ $0.13 | 0.0000% |
+| 24h | ⚠ 0/1d partial | 0 | 0 | · 0 COW | $0 | today @ $0.14 | 0.0000% |
 | 7d | ⚠ 5/7d partial | 0 | 1.58M | 🟢 −1.58M COW | −$178.6K | per-day (100%) | 0.0000% |
 | 30d | 28/30d | 0 | 21.43M | 🟢 −21.43M COW | −$1.96M | per-day (100%) | 0.0000% |
 | 90d | 88/90d | 0 | 43.77M | 🟢 −43.77M COW | −$4.41M | per-day (100%) | 0.0000% |
